@@ -1,0 +1,18 @@
+{
+  "render_engine": "BLENDER_EEVEE",
+  "camera_presets": {
+    "establishing_wide": {"fov_mm": 28, "distance": 9.5, "height": 3.4, "pitch_deg": 74},
+    "medium_action": {"fov_mm": 40, "distance": 5.2, "height": 1.65, "pitch_deg": 86},
+    "closeup_face": {"fov_mm": 60, "distance": 2.3, "height": 1.72, "pitch_deg": 90},
+    "low_angle_dramatic": {"fov_mm": 35, "distance": 4.2, "height": 0.7, "pitch_deg": 98},
+    "over_shoulder": {"fov_mm": 45, "distance": 3.6, "height": 1.7, "pitch_deg": 87},
+    "top_down_clue": {"fov_mm": 35, "distance": 4.5, "height": 4.8, "pitch_deg": 18}
+  },
+  "lighting_presets": {
+    "sunny_day": {"sun_energy": 3.2, "sun_color": [1.0, 0.96, 0.88], "ambient": [0.45, 0.58, 0.82]},
+    "tense_dusk": {"sun_energy": 1.8, "sun_color": [1.0, 0.62, 0.38], "ambient": [0.22, 0.24, 0.38]},
+    "dark_secret": {"sun_energy": 0.6, "sun_color": [0.45, 0.55, 0.95], "ambient": [0.06, 0.08, 0.14]},
+    "warm_interior": {"sun_energy": 1.4, "sun_color": [1.0, 0.88, 0.72], "ambient": [0.35, 0.32, 0.28]},
+    "triumphant_dawn": {"sun_energy": 3.6, "sun_color": [1.0, 0.92, 0.74], "ambient": [0.48, 0.54, 0.78]}
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "story_id": "midnight_question",
+  "environments": [
+    "residential_street",
+    "house"
+  ],
+  "props": [
+    "rule_sign",
+    "spotlight",
+    "charter_stone",
+    "mailbox",
+    "table",
+    "chair",
+    "glitch_sparks"
+  ],
+  "characters": [
+    "Noah",
+    "Monster",
+    "Chloe",
+    "Leo"
+  ],
+  "newly_generated_assets": [],
+  "missing_assets": []
+}

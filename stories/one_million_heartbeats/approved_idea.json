@@ -1,0 +1,55 @@
+{
+  "story_id": "one_million_heartbeats",
+  "approved": true,
+  "idea": {
+    "idea_id": "one_million_heartbeats",
+    "story_title": "In This Town, You Only Have 1 Million Heartbeats",
+    "town_name": "Pulsehaven",
+    "strange_rule": "Everyone is born with exactly one million heartbeats\u2014and when your counter hits zero, you die.",
+    "rule_exact_wording": "Every citizen receives one million heartbeats at birth, and reaching zero ends your life.",
+    "rule_explanation": "People never run, never dance, and never get excited; even falling in love wastes precious heartbeats.",
+    "consequences": "When your wrist counter reaches zero, your heart stops forever.",
+    "protagonist": "Ethan, a protective older brother",
+    "affected_person": "Lily, Ethan's little sister born with a weak heart",
+    "antagonist": "Dr. Thorne, the strict town clinic director",
+    "emotional_conflict": "Lily's heartbeat counter drops twice as fast as everyone else's, leaving her only one day to live.",
+    "hidden_secret": "The town's oldest charter says everyone gets one million heartbeats, but never forbids transferring or sharing them between two people.",
+    "clever_loophole": "The law states everyone gets one million heartbeats\u2014it never says those heartbeats belong to only one person, so connecting two wrist counters transfers half!",
+    "ending": "Ethan connects their wrist counters, transfers half his heartbeats to save Lily, looks down at his own wrist reading ZERO, and hears her heart beating for both of them.",
+    "opening_narration_hook": "In this town, everyone is born with exactly one million heartbeats. And when your heart stops\u2026 you die.",
+    "loophole_keywords": [
+      "one million",
+      "heartbeats",
+      "one person",
+      "half",
+      "law"
+    ],
+    "environments": [
+      "residential_street",
+      "park",
+      "hospital",
+      "town_hall",
+      "secret_room"
+    ],
+    "props": [
+      "wrist_counter",
+      "heartbeat_monitor",
+      "bed",
+      "archive_book",
+      "heartbeat_monitor_zero"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 10,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 70,
+      "average_score": 10.0
+    },
+    "rank": 1,
+    "recommended": true
+  }
+}

@@ -1,0 +1,453 @@
+{
+  "story_id": "lucky_toffee",
+  "idea": {
+    "idea_id": "lucky_toffee",
+    "story_title": "In This Town, One Toffee Makes You The Luckiest Person Alive",
+    "town_name": "Luckford",
+    "strange_rule": "One magical golden toffee makes you the luckiest person alive\u2014but only for one hour.",
+    "rule_exact_wording": "Eat this golden toffee, and nothing bad will happen to you for sixty minutes.",
+    "rule_explanation": "For sixty minutes, cars miss you, money falls into your hands, and every game turns into a jackpot.",
+    "consequences": "The toffee doesn't stop bad luck\u2014it transfers all your bad luck onto everyone standing around you.",
+    "protagonist": "Alex, a poor teenager in a bright cyan hoodie",
+    "affected_person": "Bystander, an innocent neighbor standing behind Alex",
+    "antagonist": "Stranger, a mysterious dark-coated figure offering another golden toffee",
+    "emotional_conflict": "As Alex's sixty minutes run down to two minutes, his invincible streak turns deadly for those around him.",
+    "hidden_secret": "The golden toffee never erases bad luck\u2014it redirects every disaster onto the people behind you.",
+    "clever_loophole": "HORROR_TWIST: A falling billboard misses Alex by inches and crushes the bystander behind him right before his watch hits 00:00.",
+    "ending": "His watch hits 00:00 and a smiling stranger offers him another golden toffee: Want to be lucky too?",
+    "opening_narration_hook": "In this town, there is one magical toffee that makes you the luckiest person alive\u2026 but only for one hour.",
+    "loophole_keywords": [
+      "toffee",
+      "luck",
+      "sixty",
+      "minutes",
+      "lucky"
+    ],
+    "environments": [
+      "residential_street",
+      "park",
+      "rooftop_pool",
+      "casino"
+    ],
+    "props": [
+      "rule_sign",
+      "golden_toffee",
+      "mysterious_note",
+      "wallet_money",
+      "lottery_ticket",
+      "heart_prop",
+      "slot_machine",
+      "lucky_watch",
+      "falling_billboard",
+      "billboard_crash",
+      "bad_luck_waves",
+      "watch_zero"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 9,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 69,
+      "average_score": 9.86
+    },
+    "rank": 1,
+    "recommended": true
+  },
+  "lines": [
+    {
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In this town, there is one magical toffee that makes you the luckiest person alive\u2026 but only for one hour.",
+      "visual_instruction": "Vibrant sunny town square as Alex stares in awe at a spinning glowing Golden Toffee floating beside the rule sign.",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "surprised"
+      },
+      "actions": {
+        "Alex": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee",
+        "rule_sign"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "sparkle_chime",
+      "music_mood": "quirky",
+      "estimated_duration_sec": 5.56,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "line_number": 2,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "One day, a poor boy named Alex finds a golden toffee outside his house. A mysterious note says: Eat this, and nothing bad will ever happen to you for the next sixty minutes.",
+      "visual_instruction": "Alex's blue house door swings open as Alex spots the glowing golden toffee and floating mysterious note on his porch.",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "happy"
+      },
+      "actions": {
+        "Alex": "pickup"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee",
+        "mysterious_note"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "lightbulb_ding",
+      "music_mood": "playful",
+      "estimated_duration_sec": 9.17,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {}
+    },
+    {
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Alex eats it. Suddenly, a car almost hits him, but misses by an inch.",
+      "visual_instruction": "Alex pops the toffee into his mouth and dodges smugly as a speeding red car swerves past him by an inch!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "smiling"
+      },
+      "actions": {
+        "Alex": "eat_toffee"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "whoosh",
+      "music_mood": "upbeat",
+      "estimated_duration_sec": 3.89,
+      "env_actions": [
+        "car_swerve"
+      ],
+      "body_states": {}
+    },
+    {
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "He finds a wallet full of money. He wins the lottery. Even his crush asks him out!",
+      "visual_instruction": "Flying cash bills and a spinning Jackpot lottery ticket float as Crush walks up smiling with glowing pink hearts!",
+      "characters": [
+        "Alex",
+        "Crush"
+      ],
+      "expressions": {
+        "Alex": "happy",
+        "Crush": "happy"
+      },
+      "actions": {
+        "Alex": "victory_leap",
+        "Crush": "wave"
+      },
+      "environment": "park",
+      "props": [
+        "wallet_money",
+        "lottery_ticket",
+        "heart_prop"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "power_up_chime",
+      "music_mood": "upbeat",
+      "estimated_duration_sec": 4.72,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Alex realizes he is practically invincible. He jumps off a building and lands perfectly inside a swimming pool.",
+      "visual_instruction": "Alex leaps off the tall rooftop tower in a dramatic dive and splashes into the glowing turquoise swimming pool!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "happy"
+      },
+      "actions": {
+        "Alex": "dive_pool"
+      },
+      "environment": "rooftop_pool",
+      "props": [
+        "lottery_ticket"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "whoosh",
+      "music_mood": "upbeat",
+      "estimated_duration_sec": 5.0,
+      "env_actions": [
+        "pool_splash"
+      ],
+      "body_states": {}
+    },
+    {
+      "line_number": 6,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "He walks through traffic without getting hurt.",
+      "visual_instruction": "Alex struts confidently right down the middle of busy traffic as two speeding cars zoom past in both directions!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "smiling"
+      },
+      "actions": {
+        "Alex": "confident_strut"
+      },
+      "environment": "residential_street",
+      "props": [
+        "wallet_money"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "footsteps_fast",
+      "music_mood": "upbeat",
+      "estimated_duration_sec": 1.94,
+      "env_actions": [
+        "traffic_cars"
+      ],
+      "body_states": {}
+    },
+    {
+      "line_number": 7,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "He even enters a casino and wins every single game.",
+      "visual_instruction": "Inside the neon-lit casino, Alex yanks the spinning slot machine lever as golden jackpot coins rain down!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "happy"
+      },
+      "actions": {
+        "Alex": "pull_lever"
+      },
+      "environment": "casino",
+      "props": [
+        "slot_machine"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "victory_fanfare",
+      "music_mood": "upbeat",
+      "estimated_duration_sec": 2.78,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "line_number": 8,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "But then he checks his watch. Only two minutes remain.",
+      "visual_instruction": "Alex raises his wrist in sudden alarm beside the pulsing 02:00 REMAINING watch display.",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "surprised"
+      },
+      "actions": {
+        "Alex": "check_watch"
+      },
+      "environment": "residential_street",
+      "props": [
+        "lucky_watch"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "tick_tock",
+      "music_mood": "tense",
+      "estimated_duration_sec": 2.78,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "line_number": 9,
+      "beat": "PRICE",
+      "narration_text": "Suddenly, a giant billboard falls towards him. He smiles because he knows he is still lucky.",
+      "visual_instruction": "A towering billboard snaps and plunges from overhead as Alex stands below grinning confidently.",
+      "characters": [
+        "Alex",
+        "Bystander"
+      ],
+      "expressions": {
+        "Alex": "smiling",
+        "Bystander": "scared"
+      },
+      "actions": {
+        "Alex": "smug_dodge",
+        "Bystander": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "falling_billboard"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "suspense_riser",
+      "music_mood": "tense",
+      "estimated_duration_sec": 4.44,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "line_number": 10,
+      "beat": "DARK_SECRET",
+      "narration_text": "But the billboard misses him\u2026 And crushes the person standing behind him.",
+      "visual_instruction": "The giant billboard slams violently into the street right behind Alex, knocking Bystander flat as Alex spins around in shock!",
+      "characters": [
+        "Alex",
+        "Bystander"
+      ],
+      "expressions": {
+        "Alex": "surprised",
+        "Bystander": "scared"
+      },
+      "actions": {
+        "Alex": "turn_shock",
+        "Bystander": "crushed_fall"
+      },
+      "environment": "residential_street",
+      "props": [
+        "billboard_crash"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "impact_boom",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 3.33,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "line_number": 11,
+      "beat": "LOOPHOLE",
+      "narration_text": "Alex realizes something terrifying. The toffee does not prevent bad luck. It transfers his bad luck to everyone around him.",
+      "visual_instruction": "Under flickering streetlamps, Alex panics as glowing crimson bad-luck waves radiate outward from him!",
+      "characters": [
+        "Alex",
+        "Bystander"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Bystander": "crying"
+      },
+      "actions": {
+        "Alex": "panic_look",
+        "Bystander": "react_sad"
+      },
+      "environment": "residential_street",
+      "props": [
+        "bad_luck_waves",
+        "lucky_watch"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "heartbeat",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 5.56,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "line_number": 12,
+      "beat": "SAVE",
+      "narration_text": "His watch hits zero zero zero zero. A stranger walks up to him and offers him another golden toffee.",
+      "visual_instruction": "The watch flashes 00:00 EXPIRED as a dark-coated Stranger walks up under flickering light holding out a glowing golden toffee!",
+      "characters": [
+        "Alex",
+        "Stranger"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Stranger": "smiling"
+      },
+      "actions": {
+        "Alex": "react_shock",
+        "Stranger": "walk_offer"
+      },
+      "environment": "residential_street",
+      "props": [
+        "watch_zero",
+        "golden_toffee"
+      ],
+      "camera_hint": "over_shoulder",
+      "sfx_hint": "gasp_sting",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 5.28,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "line_number": 13,
+      "beat": "SAVE",
+      "narration_text": "He smiles and says: Want to be lucky too?",
+      "visual_instruction": "Chilling close-up of the Stranger leaning in with an eerie grin beside the glowing golden toffee.",
+      "characters": [
+        "Stranger",
+        "Alex"
+      ],
+      "expressions": {
+        "Stranger": "smiling",
+        "Alex": "scared"
+      },
+      "actions": {
+        "Stranger": "whisper_lean",
+        "Alex": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "impact_boom",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 2.5,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    }
+  ],
+  "total_words": 205,
+  "estimated_duration_sec": 56.95,
+  "validation_report": {
+    "valid": true,
+    "beats_found": [
+      "RULE",
+      "NORMAL_LIFE",
+      "PERSONAL_STAKES",
+      "PRICE",
+      "DARK_SECRET",
+      "LOOPHOLE",
+      "SAVE"
+    ],
+    "missing_beats": [],
+    "matched_loophole_keywords": [
+      "toffee",
+      "luck",
+      "lucky"
+    ],
+    "total_words": 205,
+    "estimated_duration_sec": 56.95,
+    "issues": []
+  },
+  "approved": true
+}

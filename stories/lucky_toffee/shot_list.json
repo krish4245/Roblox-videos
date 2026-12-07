@@ -1,0 +1,1169 @@
+{
+  "story_id": "lucky_toffee",
+  "story_title": "In This Town, One Toffee Makes You The Luckiest Person Alive",
+  "total_shots": 33,
+  "total_duration_sec": 58.66,
+  "shots": [
+    {
+      "shot_number": 1,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In this town, there is one",
+      "visual_description": "Vibrant sunny town square as Alex stares in awe at a spinning glowing Golden Toffee floating beside the rule sign.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee",
+        "rule_sign"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "sparkle_chime"
+      ],
+      "music_mood": "quirky",
+      "duration_sec": 1.839,
+      "start_time_sec": 0.0,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 2,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "magical toffee that makes you the",
+      "visual_description": "Vibrant sunny town square as Alex stares in awe at a spinning glowing Golden Toffee floating beside the rule sign. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee",
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "quirky",
+      "duration_sec": 1.839,
+      "start_time_sec": 1.84,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 3,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "luckiest person alive\u2026 but only for one hour.",
+      "visual_description": "Vibrant sunny town square as Alex stares in awe at a spinning glowing Golden Toffee floating beside the rule sign. (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee",
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "quirky",
+      "duration_sec": 1.839,
+      "start_time_sec": 3.68,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 4,
+      "line_number": 2,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "One day, a poor boy named Alex finds a golden toffee",
+      "visual_description": "Alex's blue house door swings open as Alex spots the glowing golden toffee and floating mysterious note on his porch.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Alex": "pickup"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee",
+        "mysterious_note"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_right",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "lightbulb_ding"
+      ],
+      "music_mood": "playful",
+      "duration_sec": 3.084,
+      "start_time_sec": 5.52,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 5,
+      "line_number": 2,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "outside his house. A mysterious note says: Eat this, and nothing",
+      "visual_description": "Alex's blue house door swings open as Alex spots the glowing golden toffee and floating mysterious note on his porch. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Alex": "pickup"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee",
+        "mysterious_note"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "playful",
+      "duration_sec": 3.084,
+      "start_time_sec": 8.6,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 6,
+      "line_number": 2,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "bad will ever happen to you for the next sixty minutes.",
+      "visual_description": "Alex's blue house door swings open as Alex spots the glowing golden toffee and floating mysterious note on his porch. (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Alex": "pickup"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee",
+        "mysterious_note"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "playful",
+      "duration_sec": 3.084,
+      "start_time_sec": 11.68,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 7,
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Alex eats it. Suddenly,",
+      "visual_description": "Alex pops the toffee into his mouth and dodges smugly as a speeding red car swerves past him by an inch!",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Alex": "eat_toffee"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "whoosh"
+      ],
+      "music_mood": "upbeat",
+      "duration_sec": 1.221,
+      "start_time_sec": 14.77,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "car_swerve"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 8,
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "a car almost hits",
+      "visual_description": "Alex pops the toffee into his mouth and dodges smugly as a speeding red car swerves past him by an inch! (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Alex": "eat_toffee"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "handheld_tense",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "upbeat",
+      "duration_sec": 1.221,
+      "start_time_sec": 15.99,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "car_swerve"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 9,
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "him, but misses by an inch.",
+      "visual_description": "Alex pops the toffee into his mouth and dodges smugly as a speeding red car swerves past him by an inch! (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Alex": "eat_toffee"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "upbeat",
+      "duration_sec": 1.221,
+      "start_time_sec": 17.21,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "car_swerve"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 10,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "He finds a wallet full",
+      "visual_description": "Flying cash bills and a spinning Jackpot lottery ticket float as Crush walks up smiling with glowing pink hearts!",
+      "characters": [
+        "Alex",
+        "Crush"
+      ],
+      "character_expressions": {
+        "Alex": "happy",
+        "Crush": "happy"
+      },
+      "character_actions": {
+        "Alex": "victory_leap",
+        "Crush": "wave"
+      },
+      "environment": "park",
+      "props": [
+        "wallet_money",
+        "lottery_ticket",
+        "heart_prop"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "power_up_chime"
+      ],
+      "music_mood": "upbeat",
+      "duration_sec": 1.392,
+      "start_time_sec": 18.43,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 11,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "of money. He wins the",
+      "visual_description": "Flying cash bills and a spinning Jackpot lottery ticket float as Crush walks up smiling with glowing pink hearts! (Focus on action & reaction)",
+      "characters": [
+        "Alex",
+        "Crush"
+      ],
+      "character_expressions": {
+        "Alex": "happy",
+        "Crush": "happy"
+      },
+      "character_actions": {
+        "Alex": "victory_leap",
+        "Crush": "wave"
+      },
+      "environment": "park",
+      "props": [
+        "wallet_money",
+        "lottery_ticket",
+        "heart_prop"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "upbeat",
+      "duration_sec": 1.392,
+      "start_time_sec": 19.82,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 12,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "lottery. Even his crush asks him out!",
+      "visual_description": "Flying cash bills and a spinning Jackpot lottery ticket float as Crush walks up smiling with glowing pink hearts! (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex",
+        "Crush"
+      ],
+      "character_expressions": {
+        "Alex": "happy",
+        "Crush": "happy"
+      },
+      "character_actions": {
+        "Alex": "victory_leap",
+        "Crush": "wave"
+      },
+      "environment": "park",
+      "props": [
+        "wallet_money",
+        "lottery_ticket",
+        "heart_prop"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "upbeat",
+      "duration_sec": 1.392,
+      "start_time_sec": 21.22,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 13,
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Alex realizes he is practically invincible.",
+      "visual_description": "Alex leaps off the tall rooftop tower in a dramatic dive and splashes into the glowing turquoise swimming pool!",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Alex": "dive_pool"
+      },
+      "environment": "rooftop_pool",
+      "props": [
+        "lottery_ticket"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "orbit_right",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "whoosh"
+      ],
+      "music_mood": "upbeat",
+      "duration_sec": 1.866,
+      "start_time_sec": 22.61,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "pool_splash"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 14,
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "He jumps off a building and",
+      "visual_description": "Alex leaps off the tall rooftop tower in a dramatic dive and splashes into the glowing turquoise swimming pool! (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Alex": "dive_pool"
+      },
+      "environment": "rooftop_pool",
+      "props": [
+        "lottery_ticket"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "upbeat",
+      "duration_sec": 1.866,
+      "start_time_sec": 24.47,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "pool_splash"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 15,
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "lands perfectly inside a swimming pool.",
+      "visual_description": "Alex leaps off the tall rooftop tower in a dramatic dive and splashes into the glowing turquoise swimming pool! (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Alex": "dive_pool"
+      },
+      "environment": "rooftop_pool",
+      "props": [
+        "lottery_ticket"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "upbeat",
+      "duration_sec": 1.866,
+      "start_time_sec": 26.34,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "pool_splash"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 16,
+      "line_number": 6,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "He walks through traffic without getting hurt.",
+      "visual_description": "Alex struts confidently right down the middle of busy traffic as two speeding cars zoom past in both directions!",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Alex": "confident_strut"
+      },
+      "environment": "residential_street",
+      "props": [
+        "wallet_money"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "footsteps_fast"
+      ],
+      "music_mood": "upbeat",
+      "duration_sec": 1.937,
+      "start_time_sec": 28.21,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "traffic_cars"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 17,
+      "line_number": 7,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "He even enters a casino",
+      "visual_description": "Inside the neon-lit casino, Alex yanks the spinning slot machine lever as golden jackpot coins rain down!",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Alex": "pull_lever"
+      },
+      "environment": "casino",
+      "props": [
+        "slot_machine"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "handheld_tense",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "victory_fanfare"
+      ],
+      "music_mood": "upbeat",
+      "duration_sec": 1.303,
+      "start_time_sec": 30.14,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 18,
+      "line_number": 7,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "and wins every single game.",
+      "visual_description": "Inside the neon-lit casino, Alex yanks the spinning slot machine lever as golden jackpot coins rain down! (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Alex": "pull_lever"
+      },
+      "environment": "casino",
+      "props": [
+        "slot_machine"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "upbeat",
+      "duration_sec": 1.303,
+      "start_time_sec": 31.45,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 19,
+      "line_number": 8,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "But then he checks his",
+      "visual_description": "Alex raises his wrist in sudden alarm beside the pulsing 02:00 REMAINING watch display.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "check_watch"
+      },
+      "environment": "residential_street",
+      "props": [
+        "lucky_watch"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "tick_tock"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.361,
+      "start_time_sec": 32.75,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 20,
+      "line_number": 8,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "watch. Only two minutes remain.",
+      "visual_description": "Alex raises his wrist in sudden alarm beside the pulsing 02:00 REMAINING watch display. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "check_watch"
+      },
+      "environment": "residential_street",
+      "props": [
+        "lucky_watch"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.361,
+      "start_time_sec": 34.11,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 21,
+      "line_number": 9,
+      "beat": "PRICE",
+      "narration_text": "Suddenly, a giant billboard falls",
+      "visual_description": "A towering billboard snaps and plunges from overhead as Alex stands below grinning confidently.",
+      "characters": [
+        "Alex",
+        "Bystander"
+      ],
+      "character_expressions": {
+        "Alex": "smiling",
+        "Bystander": "scared"
+      },
+      "character_actions": {
+        "Alex": "smug_dodge",
+        "Bystander": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "falling_billboard"
+      ],
+      "camera_angle": "over_shoulder",
+      "camera_movement": "orbit_left",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "suspense_riser"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.668,
+      "start_time_sec": 35.47,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 22,
+      "line_number": 9,
+      "beat": "PRICE",
+      "narration_text": "towards him. He smiles because",
+      "visual_description": "A towering billboard snaps and plunges from overhead as Alex stands below grinning confidently. (Focus on action & reaction)",
+      "characters": [
+        "Alex",
+        "Bystander"
+      ],
+      "character_expressions": {
+        "Alex": "smiling",
+        "Bystander": "scared"
+      },
+      "character_actions": {
+        "Alex": "smug_dodge",
+        "Bystander": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "falling_billboard"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.668,
+      "start_time_sec": 37.14,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 23,
+      "line_number": 9,
+      "beat": "PRICE",
+      "narration_text": "he knows he is still lucky.",
+      "visual_description": "A towering billboard snaps and plunges from overhead as Alex stands below grinning confidently. (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex",
+        "Bystander"
+      ],
+      "character_expressions": {
+        "Alex": "smiling",
+        "Bystander": "scared"
+      },
+      "character_actions": {
+        "Alex": "smug_dodge",
+        "Bystander": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "falling_billboard"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.668,
+      "start_time_sec": 38.81,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 24,
+      "line_number": 10,
+      "beat": "DARK_SECRET",
+      "narration_text": "But the billboard misses",
+      "visual_description": "The giant billboard slams violently into the street right behind Alex, knocking Bystander flat as Alex spins around in shock!",
+      "characters": [
+        "Alex",
+        "Bystander"
+      ],
+      "character_expressions": {
+        "Alex": "surprised",
+        "Bystander": "scared"
+      },
+      "character_actions": {
+        "Alex": "turn_shock",
+        "Bystander": "crushed_fall"
+      },
+      "environment": "residential_street",
+      "props": [
+        "billboard_crash"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "whip_tilt",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.316,
+      "start_time_sec": 40.47,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 25,
+      "line_number": 10,
+      "beat": "DARK_SECRET",
+      "narration_text": "him\u2026 And crushes the",
+      "visual_description": "The giant billboard slams violently into the street right behind Alex, knocking Bystander flat as Alex spins around in shock! (Focus on action & reaction)",
+      "characters": [
+        "Alex",
+        "Bystander"
+      ],
+      "character_expressions": {
+        "Alex": "surprised",
+        "Bystander": "scared"
+      },
+      "character_actions": {
+        "Alex": "turn_shock",
+        "Bystander": "crushed_fall"
+      },
+      "environment": "residential_street",
+      "props": [
+        "billboard_crash"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.316,
+      "start_time_sec": 41.79,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 26,
+      "line_number": 10,
+      "beat": "DARK_SECRET",
+      "narration_text": "person standing behind him.",
+      "visual_description": "The giant billboard slams violently into the street right behind Alex, knocking Bystander flat as Alex spins around in shock! (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex",
+        "Bystander"
+      ],
+      "character_expressions": {
+        "Alex": "surprised",
+        "Bystander": "scared"
+      },
+      "character_actions": {
+        "Alex": "turn_shock",
+        "Bystander": "crushed_fall"
+      },
+      "environment": "residential_street",
+      "props": [
+        "billboard_crash"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.316,
+      "start_time_sec": 43.11,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 27,
+      "line_number": 11,
+      "beat": "LOOPHOLE",
+      "narration_text": "Alex realizes something terrifying. The toffee",
+      "visual_description": "Under flickering streetlamps, Alex panics as glowing crimson bad-luck waves radiate outward from him!",
+      "characters": [
+        "Alex",
+        "Bystander"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Bystander": "crying"
+      },
+      "character_actions": {
+        "Alex": "panic_look",
+        "Bystander": "react_sad"
+      },
+      "environment": "residential_street",
+      "props": [
+        "bad_luck_waves",
+        "lucky_watch"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "snap_zoom",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "heartbeat"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 2.299,
+      "start_time_sec": 44.42,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 28,
+      "line_number": 11,
+      "beat": "LOOPHOLE",
+      "narration_text": "does not prevent bad luck. It",
+      "visual_description": "Under flickering streetlamps, Alex panics as glowing crimson bad-luck waves radiate outward from him! (Focus on action & reaction)",
+      "characters": [
+        "Alex",
+        "Bystander"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Bystander": "crying"
+      },
+      "character_actions": {
+        "Alex": "panic_look",
+        "Bystander": "react_sad"
+      },
+      "environment": "residential_street",
+      "props": [
+        "bad_luck_waves",
+        "lucky_watch"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "dolly_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 2.299,
+      "start_time_sec": 46.72,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 29,
+      "line_number": 11,
+      "beat": "LOOPHOLE",
+      "narration_text": "transfers his bad luck to everyone around him.",
+      "visual_description": "Under flickering streetlamps, Alex panics as glowing crimson bad-luck waves radiate outward from him! (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex",
+        "Bystander"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Bystander": "crying"
+      },
+      "character_actions": {
+        "Alex": "panic_look",
+        "Bystander": "react_sad"
+      },
+      "environment": "residential_street",
+      "props": [
+        "bad_luck_waves",
+        "lucky_watch"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 2.299,
+      "start_time_sec": 49.02,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 30,
+      "line_number": 12,
+      "beat": "SAVE",
+      "narration_text": "His watch hits zero zero zero",
+      "visual_description": "The watch flashes 00:00 EXPIRED as a dark-coated Stranger walks up under flickering light holding out a glowing golden toffee!",
+      "characters": [
+        "Alex",
+        "Stranger"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Stranger": "smiling"
+      },
+      "character_actions": {
+        "Alex": "react_shock",
+        "Stranger": "walk_offer"
+      },
+      "environment": "residential_street",
+      "props": [
+        "watch_zero",
+        "golden_toffee"
+      ],
+      "camera_angle": "over_shoulder",
+      "camera_movement": "orbit_left",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "gasp_sting"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.813,
+      "start_time_sec": 51.32,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 31,
+      "line_number": 12,
+      "beat": "SAVE",
+      "narration_text": "zero. A stranger walks up to",
+      "visual_description": "The watch flashes 00:00 EXPIRED as a dark-coated Stranger walks up under flickering light holding out a glowing golden toffee! (Focus on action & reaction)",
+      "characters": [
+        "Alex",
+        "Stranger"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Stranger": "smiling"
+      },
+      "character_actions": {
+        "Alex": "react_shock",
+        "Stranger": "walk_offer"
+      },
+      "environment": "residential_street",
+      "props": [
+        "watch_zero",
+        "golden_toffee"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.813,
+      "start_time_sec": 53.13,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 32,
+      "line_number": 12,
+      "beat": "SAVE",
+      "narration_text": "him and offers him another golden toffee.",
+      "visual_description": "The watch flashes 00:00 EXPIRED as a dark-coated Stranger walks up under flickering light holding out a glowing golden toffee! (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex",
+        "Stranger"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Stranger": "smiling"
+      },
+      "character_actions": {
+        "Alex": "react_shock",
+        "Stranger": "walk_offer"
+      },
+      "environment": "residential_street",
+      "props": [
+        "watch_zero",
+        "golden_toffee"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.813,
+      "start_time_sec": 54.95,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 33,
+      "line_number": 13,
+      "beat": "SAVE",
+      "narration_text": "He smiles and says: Want to be lucky too?",
+      "visual_description": "Chilling close-up of the Stranger leaning in with an eerie grin beside the glowing golden toffee.",
+      "characters": [
+        "Stranger",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Stranger": "smiling",
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Stranger": "whisper_lean",
+        "Alex": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "golden_toffee"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "whip_tilt",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.896,
+      "start_time_sec": 56.76,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    }
+  ]
+}

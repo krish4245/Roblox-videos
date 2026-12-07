@@ -1,0 +1,75 @@
+creative_formula:
+  required_beats:
+    - "RULE"
+    - "NORMAL_LIFE"
+    - "PERSONAL_STAKES"
+    - "PRICE"
+    - "DARK_SECRET"
+    - "LOOPHOLE"
+    - "SAVE"
+  protagonist_rule: "Must win through intelligence, observation, and clever interpretation of the exact wording of the town rule — never superpowers."
+  opening_alignment: "The opening hook sentence, story title, and Shot 1 visual must all communicate the exact same town rule."
+  target_word_count_min: 340
+  target_word_count_max: 520
+
+scoring_dimensions:
+  - "hook_strength"
+  - "originality"
+  - "curiosity"
+  - "emotional_impact"
+  - "loophole_creativity"
+  - "visual_potential"
+  - "ending_satisfaction"
+
+supported_expressions:
+  - "happy"
+  - "sad"
+  - "angry"
+  - "scared"
+  - "surprised"
+  - "confused"
+  - "crying"
+  - "smiling"
+  - "suspicious"
+
+supported_actions:
+  - "idle"
+  - "walk"
+  - "run"
+  - "turn"
+  - "point"
+  - "wave"
+  - "sit"
+  - "stand"
+  - "pickup"
+  - "react_shock"
+  - "react_sad"
+  - "react_happy"
+
+supported_environments:
+  - "residential_street"
+  - "house"
+  - "kitchen"
+  - "school"
+  - "warehouse"
+  - "town_hall"
+  - "shop"
+  - "mansion"
+  - "secret_room"
+  - "park"
+
+supported_props:
+  - "chair"
+  - "table"
+  - "bed"
+  - "food_plate"
+  - "book"
+  - "car"
+  - "toy"
+  - "rule_sign"
+  - "mailbox"
+  - "vault_door"
+  - "ledger"
+  - "pedestal"
+  - "spotlight"
+  - "microphone"

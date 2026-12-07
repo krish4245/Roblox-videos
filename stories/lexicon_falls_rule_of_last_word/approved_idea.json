@@ -1,0 +1,55 @@
+{
+  "story_id": "lexicon_falls_rule_of_last_word",
+  "approved": true,
+  "idea": {
+    "idea_id": "rule_of_last_word",
+    "story_title": "The Town Where You Must Pay For Every Word",
+    "town_name": "Lexicon Falls",
+    "strange_rule": "Every spoken word costs one coin from your wrist-meter, and going broke erases your voice.",
+    "rule_exact_wording": "Every vocalized word spoken aloud inside town limits deducts one credit.",
+    "rule_explanation": "Citizens wear brass voice-counters on their wrists. People talk in two-word grunts, carry chalkboards, and rich kids monologue just to flex.",
+    "consequences": "When your meter hits zero, Town Hall locks a brass mute-collar onto you until someone pays off your debt.",
+    "protagonist": "Leo, a clever 13-year-old comic-book artist",
+    "affected_person": "Maya, Leo's little sister who panicked during a spelling bee",
+    "antagonist": "Mayor Sterling",
+    "emotional_conflict": "Maya accidentally blurted out an entire apology speech to help a lost puppy, hitting zero credits and losing her voice right before the town festival.",
+    "hidden_secret": "Mayor Sterling secretly owns the mute-collar factory and wires the collected speech taxes into his private mansion vault instead of the town clinic.",
+    "clever_loophole": "The law only charges for vocalized words spoken aloud \u2014 it says nothing about singing lyrics through a recorded speaker, signboards, or whistling Morse tones, AND reading the Mayor's own charter aloud from a town-owned megaphone charges the town's public account instead of a citizen's wrist-meter.",
+    "ending": "Leo rigs a giant cardboard storybook and a megaphone loop tied to Town Hall's charter plug, exposes Sterling's vault ledger in front of the crowd without spending a single personal word, frees Maya's voice, and repeals the word tax.",
+    "opening_narration_hook": "In Lexicon Falls, every single word you speak out loud costs one coin\u2014and if your meter hits zero, they take your voice!",
+    "loophole_keywords": [
+      "vocalized",
+      "spoken aloud",
+      "megaphone",
+      "account",
+      "word"
+    ],
+    "environments": [
+      "residential_street",
+      "school",
+      "town_hall",
+      "secret_room",
+      "mansion"
+    ],
+    "props": [
+      "rule_sign",
+      "book",
+      "microphone",
+      "ledger",
+      "vault_door"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 9,
+      "curiosity": 10,
+      "emotional_impact": 9,
+      "loophole_creativity": 10,
+      "visual_potential": 9,
+      "ending_satisfaction": 10,
+      "total_score": 67,
+      "average_score": 9.57
+    },
+    "rank": 1,
+    "recommended": true
+  }
+}

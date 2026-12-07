@@ -1,0 +1,24 @@
+{
+  "story_id": "detached_shadow",
+  "environments": [
+    "residential_street",
+    "house",
+    "warehouse"
+  ],
+  "props": [
+    "rule_sign",
+    "broom",
+    "shadow_clock",
+    "homework_desk",
+    "night_shift_crate",
+    "clock_23h",
+    "sunlight_spot"
+  ],
+  "characters": [
+    "Alex",
+    "Shadow",
+    "Citizen"
+  ],
+  "newly_generated_assets": [],
+  "missing_assets": []
+}

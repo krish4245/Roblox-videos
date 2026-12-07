@@ -1,0 +1,30 @@
+{
+  "story_id": "lexicon_falls_rule_of_last_word",
+  "environments": [
+    "residential_street",
+    "school",
+    "town_hall",
+    "secret_room",
+    "mansion"
+  ],
+  "props": [
+    "rule_sign",
+    "mailbox",
+    "car",
+    "table",
+    "chair",
+    "food_plate",
+    "pedestal",
+    "spotlight",
+    "ledger",
+    "book",
+    "microphone"
+  ],
+  "characters": [
+    "Leo",
+    "Mayor",
+    "Maya"
+  ],
+  "newly_generated_assets": [],
+  "missing_assets": []
+}

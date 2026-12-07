@@ -1,0 +1,56 @@
+{
+  "story_id": "detached_shadow",
+  "approved": true,
+  "idea": {
+    "idea_id": "detached_shadow",
+    "story_title": "In This Town, You Can Detach Your Shadow",
+    "town_name": "Shadehaven",
+    "strange_rule": "You can detach your shadow and make it do all your work\u2014never leave it detached for more than twenty four hours.",
+    "rule_exact_wording": "Detach your shadow to do your work, but never leave it detached for more than twenty four hours.",
+    "rule_explanation": "Everyone in town used their shadows as free workers to clean houses, go to school, work night shifts, and do homework.",
+    "consequences": "Leave a shadow detached past twenty four hours and it claims your body while turning you into someone else's shadow.",
+    "protagonist": "Alex, a lazy teenager in a bright hoodie",
+    "affected_person": "Citizen, a town neighbor whose shadow sweeps the street",
+    "antagonist": "Shadow, Alex's overworked pitch-black shadow with glowing eyes",
+    "emotional_conflict": "Alex gets greedy and sends his shadow to work for twenty three hours straight until it refuses to reconnect.",
+    "hidden_secret": "At the twenty fourth hour, a detached shadow can steal its owner's physical body in the sunlight.",
+    "clever_loophole": "HORROR_TWIST: Alex loses his feet, hands, and body color while his shadow steps into the sunlight and claims his body.",
+    "ending": "The shadow steps into the sunlight with Alex's body while Alex becomes someone else's shadow.",
+    "opening_narration_hook": "In this town, you can detach your shadow and make it do all your work.",
+    "loophole_keywords": [
+      "shadow",
+      "twenty",
+      "four",
+      "hours",
+      "body"
+    ],
+    "environments": [
+      "residential_street",
+      "house",
+      "warehouse",
+      "school"
+    ],
+    "props": [
+      "rule_sign",
+      "shadow_clock",
+      "broom",
+      "homework_desk",
+      "night_shift_crate",
+      "clock_23h",
+      "sunlight_spot"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 9,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 69,
+      "average_score": 9.86
+    },
+    "rank": 1,
+    "recommended": true
+  }
+}

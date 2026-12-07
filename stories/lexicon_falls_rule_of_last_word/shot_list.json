@@ -1,0 +1,2598 @@
+{
+  "story_id": "lexicon_falls_rule_of_last_word",
+  "story_title": "The Town Where You Must Pay For Every Word",
+  "total_shots": 78,
+  "total_duration_sec": 201.3,
+  "shots": [
+    {
+      "shot_number": 1,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In Lexicon Falls, every single word you",
+      "visual_description": "Close-up of giant glowing rule_sign in Lexicon Falls displaying the rule while Leo stares wide-eyed.",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "surprised"
+      },
+      "character_actions": {
+        "Leo": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "mailbox"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "suspense",
+      "duration_sec": 2.54,
+      "start_time_sec": 0.0,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 2,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "speak out loud costs one coin\u2014and if",
+      "visual_description": "Close-up of giant glowing rule_sign in Lexicon Falls displaying the rule while Leo stares wide-eyed. (Focus on action & reaction)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "surprised"
+      },
+      "character_actions": {
+        "Leo": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "mailbox"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 2.54,
+      "start_time_sec": 2.54,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 3,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "your meter hits zero, they take your voice!",
+      "visual_description": "Close-up of giant glowing rule_sign in Lexicon Falls displaying the rule while Leo stares wide-eyed. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "surprised"
+      },
+      "character_actions": {
+        "Leo": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "mailbox"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 2.54,
+      "start_time_sec": 5.08,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 4,
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "Welcome to Lexicon Falls, where the",
+      "visual_description": "Camera sweeps down residential_street past engraved rule plaques bolted to every front porch.",
+      "characters": [
+        "Leo",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "suspicious",
+        "Mayor": "smiling"
+      },
+      "character_actions": {
+        "Leo": "stand",
+        "Mayor": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "orbit_right",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "whoosh"
+      ],
+      "music_mood": "suspense",
+      "duration_sec": 2.35,
+      "start_time_sec": 7.62,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 5,
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "law reads: Every vocalized word spoken",
+      "visual_description": "Camera sweeps down residential_street past engraved rule plaques bolted to every front porch. (Focus on action & reaction)",
+      "characters": [
+        "Leo",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "suspicious",
+        "Mayor": "smiling"
+      },
+      "character_actions": {
+        "Leo": "stand",
+        "Mayor": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 2.35,
+      "start_time_sec": 9.97,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 6,
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "aloud inside town limits deducts one credit.",
+      "visual_description": "Camera sweeps down residential_street past engraved rule plaques bolted to every front porch. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "suspicious",
+        "Mayor": "smiling"
+      },
+      "character_actions": {
+        "Leo": "stand",
+        "Mayor": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 2.35,
+      "start_time_sec": 12.32,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 7,
+      "line_number": 3,
+      "beat": "RULE",
+      "narration_text": "Sounds fake, right? Watch",
+      "visual_description": "Quick snap zoom onto Leo tapping a pocket rule card nervously.",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "scared"
+      },
+      "character_actions": {
+        "Leo": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "tick_tock"
+      ],
+      "music_mood": "suspense",
+      "duration_sec": 1.42,
+      "start_time_sec": 14.67,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 8,
+      "line_number": 3,
+      "beat": "RULE",
+      "narration_text": "what happens if you",
+      "visual_description": "Quick snap zoom onto Leo tapping a pocket rule card nervously. (Focus on action & reaction)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "scared"
+      },
+      "character_actions": {
+        "Leo": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "pan_across",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.42,
+      "start_time_sec": 16.09,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 9,
+      "line_number": 3,
+      "beat": "RULE",
+      "narration_text": "forget for even five seconds.",
+      "visual_description": "Quick snap zoom onto Leo tapping a pocket rule card nervously. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "scared"
+      },
+      "character_actions": {
+        "Leo": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.42,
+      "start_time_sec": 17.51,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 10,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Every morning here feels like a bizarre obstacle course. Citizens",
+      "visual_description": "Citizens awkwardly navigate residential_street obeying the law in exaggerated comical ways.",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "confused",
+        "Maya": "happy"
+      },
+      "character_actions": {
+        "Leo": "walk",
+        "Maya": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "car"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_right",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "funny_boing"
+      ],
+      "music_mood": "playful",
+      "duration_sec": 3.96,
+      "start_time_sec": 18.93,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 11,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "wear brass voice-counters on their wrists. People talk in two-word",
+      "visual_description": "Citizens awkwardly navigate residential_street obeying the law in exaggerated comical ways. (Focus on action & reaction)",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "confused",
+        "Maya": "happy"
+      },
+      "character_actions": {
+        "Leo": "walk",
+        "Maya": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "car"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "playful",
+      "duration_sec": 3.96,
+      "start_time_sec": 22.89,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 12,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "grunts, carry chalkboards, and rich kids monologue just to flex.",
+      "visual_description": "Citizens awkwardly navigate residential_street obeying the law in exaggerated comical ways. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "confused",
+        "Maya": "happy"
+      },
+      "character_actions": {
+        "Leo": "walk",
+        "Maya": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "car"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "playful",
+      "duration_sec": 3.96,
+      "start_time_sec": 26.85,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 13,
+      "line_number": 5,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Even Leo has a whole",
+      "visual_description": "Inside school, Leo uses goofy homemade tricks at the kitchen table.",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "smiling"
+      },
+      "character_actions": {
+        "Leo": "sit"
+      },
+      "environment": "school",
+      "props": [
+        "table",
+        "chair",
+        "food_plate"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "comedy_pop"
+      ],
+      "music_mood": "playful",
+      "duration_sec": 1.67,
+      "start_time_sec": 30.81,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 14,
+      "line_number": 5,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "survival routine just to get",
+      "visual_description": "Inside school, Leo uses goofy homemade tricks at the kitchen table. (Focus on action & reaction)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "smiling"
+      },
+      "character_actions": {
+        "Leo": "sit"
+      },
+      "environment": "school",
+      "props": [
+        "table",
+        "chair",
+        "food_plate"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "playful",
+      "duration_sec": 1.67,
+      "start_time_sec": 32.48,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 15,
+      "line_number": 5,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "through breakfast without getting fined.",
+      "visual_description": "Inside school, Leo uses goofy homemade tricks at the kitchen table. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "smiling"
+      },
+      "character_actions": {
+        "Leo": "sit"
+      },
+      "environment": "school",
+      "props": [
+        "table",
+        "chair",
+        "food_plate"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "playful",
+      "duration_sec": 1.67,
+      "start_time_sec": 34.15,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 16,
+      "line_number": 6,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Meanwhile, Mayor watches from a",
+      "visual_description": "Mayor waves smugly near town_hall beside spotless golden banners.",
+      "characters": [
+        "Mayor",
+        "Leo"
+      ],
+      "character_expressions": {
+        "Mayor": "smiling",
+        "Leo": "suspicious"
+      },
+      "character_actions": {
+        "Mayor": "wave",
+        "Leo": "stand"
+      },
+      "environment": "town_hall",
+      "props": [
+        "rule_sign",
+        "pedestal"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "orbit_right",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "crowd_murmur"
+      ],
+      "music_mood": "quirky",
+      "duration_sec": 1.67,
+      "start_time_sec": 35.82,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 17,
+      "line_number": 6,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "shiny podium like the rule",
+      "visual_description": "Mayor waves smugly near town_hall beside spotless golden banners. (Focus on action & reaction)",
+      "characters": [
+        "Mayor",
+        "Leo"
+      ],
+      "character_expressions": {
+        "Mayor": "smiling",
+        "Leo": "suspicious"
+      },
+      "character_actions": {
+        "Mayor": "wave",
+        "Leo": "stand"
+      },
+      "environment": "town_hall",
+      "props": [
+        "rule_sign",
+        "pedestal"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "quirky",
+      "duration_sec": 1.67,
+      "start_time_sec": 37.49,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 18,
+      "line_number": 6,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "is the greatest invention ever.",
+      "visual_description": "Mayor waves smugly near town_hall beside spotless golden banners. (Cutaway to key prop & environment)",
+      "characters": [
+        "Mayor",
+        "Leo"
+      ],
+      "character_expressions": {
+        "Mayor": "smiling",
+        "Leo": "suspicious"
+      },
+      "character_actions": {
+        "Mayor": "wave",
+        "Leo": "stand"
+      },
+      "environment": "town_hall",
+      "props": [
+        "rule_sign",
+        "pedestal"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "quirky",
+      "duration_sec": 1.67,
+      "start_time_sec": 39.16,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 19,
+      "line_number": 7,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Everyone jokes about the",
+      "visual_description": "Warm sunset moment as Leo and Maya walk home laughing together.",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "happy",
+        "Maya": "happy"
+      },
+      "character_actions": {
+        "Leo": "walk",
+        "Maya": "walk"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox",
+        "rule_sign"
+      ],
+      "camera_angle": "over_shoulder",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "soft_chime"
+      ],
+      "music_mood": "warm",
+      "duration_sec": 1.46,
+      "start_time_sec": 40.83,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 20,
+      "line_number": 7,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "law\u2014until the day it",
+      "visual_description": "Warm sunset moment as Leo and Maya walk home laughing together. (Focus on action & reaction)",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "happy",
+        "Maya": "happy"
+      },
+      "character_actions": {
+        "Leo": "walk",
+        "Maya": "walk"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox",
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "warm",
+      "duration_sec": 1.46,
+      "start_time_sec": 42.29,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 21,
+      "line_number": 7,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "traps someone you actually care about.",
+      "visual_description": "Warm sunset moment as Leo and Maya walk home laughing together. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "happy",
+        "Maya": "happy"
+      },
+      "character_actions": {
+        "Leo": "walk",
+        "Maya": "walk"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox",
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "warm",
+      "duration_sec": 1.46,
+      "start_time_sec": 43.75,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 22,
+      "line_number": 8,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Everything went sideways on Tuesday. Maya accidentally blurted out an",
+      "visual_description": "Maya freezes in panic as warning sirens flash across residential_street.",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "scared",
+        "Maya": "crying"
+      },
+      "character_actions": {
+        "Leo": "run",
+        "Maya": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "spotlight"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "orbit_right",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "alarm_beep"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 3.7,
+      "start_time_sec": 45.21,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 23,
+      "line_number": 8,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "entire apology speech to help a lost puppy, hitting zero",
+      "visual_description": "Maya freezes in panic as warning sirens flash across residential_street. (Focus on action & reaction)",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "scared",
+        "Maya": "crying"
+      },
+      "character_actions": {
+        "Leo": "run",
+        "Maya": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "spotlight"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 3.7,
+      "start_time_sec": 48.91,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 24,
+      "line_number": 8,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "credits and losing her voice right before the town festival.",
+      "visual_description": "Maya freezes in panic as warning sirens flash across residential_street. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "scared",
+        "Maya": "crying"
+      },
+      "character_actions": {
+        "Leo": "run",
+        "Maya": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "spotlight"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 3.7,
+      "start_time_sec": 52.61,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 25,
+      "line_number": 9,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Leo sprinted across the block",
+      "visual_description": "Leo dashes down the street reaching toward Maya under harsh red lights.",
+      "characters": [
+        "Leo",
+        "Maya",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "scared",
+        "Maya": "sad",
+        "Mayor": "angry"
+      },
+      "character_actions": {
+        "Leo": "run",
+        "Maya": "react_sad",
+        "Mayor": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "spotlight",
+        "rule_sign"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "slow_push_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "footsteps_fast"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.76,
+      "start_time_sec": 56.31,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 26,
+      "line_number": 9,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "shouting to stop, but the",
+      "visual_description": "Leo dashes down the street reaching toward Maya under harsh red lights. (Focus on action & reaction)",
+      "characters": [
+        "Leo",
+        "Maya",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "scared",
+        "Maya": "sad",
+        "Mayor": "angry"
+      },
+      "character_actions": {
+        "Leo": "run",
+        "Maya": "react_sad",
+        "Mayor": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "spotlight",
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.76,
+      "start_time_sec": 58.07,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 27,
+      "line_number": 9,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "town sirens had already locked on.",
+      "visual_description": "Leo dashes down the street reaching toward Maya under harsh red lights. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo",
+        "Maya",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "scared",
+        "Maya": "sad",
+        "Mayor": "angry"
+      },
+      "character_actions": {
+        "Leo": "run",
+        "Maya": "react_sad",
+        "Mayor": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "spotlight",
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.76,
+      "start_time_sec": 59.83,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 28,
+      "line_number": 10,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Mayor stepped up holding",
+      "visual_description": "Mayor blocks the street holding an official violation stamp.",
+      "characters": [
+        "Mayor",
+        "Leo"
+      ],
+      "character_expressions": {
+        "Mayor": "smiling",
+        "Leo": "angry"
+      },
+      "character_actions": {
+        "Mayor": "stand",
+        "Leo": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "ledger",
+        "rule_sign"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "orbit_right",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "stamp_slam"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.28,
+      "start_time_sec": 61.59,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 29,
+      "line_number": 10,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "a clipboard with the",
+      "visual_description": "Mayor blocks the street holding an official violation stamp. (Focus on action & reaction)",
+      "characters": [
+        "Mayor",
+        "Leo"
+      ],
+      "character_expressions": {
+        "Mayor": "smiling",
+        "Leo": "angry"
+      },
+      "character_actions": {
+        "Mayor": "stand",
+        "Leo": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "ledger",
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.28,
+      "start_time_sec": 62.87,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 30,
+      "line_number": 10,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "coldest grin in town.",
+      "visual_description": "Mayor blocks the street holding an official violation stamp. (Cutaway to key prop & environment)",
+      "characters": [
+        "Mayor",
+        "Leo"
+      ],
+      "character_expressions": {
+        "Mayor": "smiling",
+        "Leo": "angry"
+      },
+      "character_actions": {
+        "Mayor": "stand",
+        "Leo": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "ledger",
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.28,
+      "start_time_sec": 64.15,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 31,
+      "line_number": 11,
+      "beat": "PRICE",
+      "narration_text": "The penalty hit immediately. When your meter",
+      "visual_description": "Enforcement drones lock down the area while Maya looks heartbroken.",
+      "characters": [
+        "Maya",
+        "Mayor",
+        "Leo"
+      ],
+      "character_expressions": {
+        "Maya": "crying",
+        "Mayor": "smiling",
+        "Leo": "angry"
+      },
+      "character_actions": {
+        "Maya": "react_sad",
+        "Mayor": "wave",
+        "Leo": "react_shock"
+      },
+      "environment": "town_hall",
+      "props": [
+        "ledger",
+        "rule_sign"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "slow_push_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "heavy_lock"
+      ],
+      "music_mood": "sad",
+      "duration_sec": 2.62,
+      "start_time_sec": 65.43,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 32,
+      "line_number": 11,
+      "beat": "PRICE",
+      "narration_text": "hits zero, Town Hall locks a brass",
+      "visual_description": "Enforcement drones lock down the area while Maya looks heartbroken. (Focus on action & reaction)",
+      "characters": [
+        "Maya",
+        "Mayor",
+        "Leo"
+      ],
+      "character_expressions": {
+        "Maya": "crying",
+        "Mayor": "smiling",
+        "Leo": "angry"
+      },
+      "character_actions": {
+        "Maya": "react_sad",
+        "Mayor": "wave",
+        "Leo": "react_shock"
+      },
+      "environment": "town_hall",
+      "props": [
+        "ledger",
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "sad",
+      "duration_sec": 2.62,
+      "start_time_sec": 68.05,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 33,
+      "line_number": 11,
+      "beat": "PRICE",
+      "narration_text": "mute-collar onto you until someone pays off your debt.",
+      "visual_description": "Enforcement drones lock down the area while Maya looks heartbroken. (Cutaway to key prop & environment)",
+      "characters": [
+        "Maya",
+        "Mayor",
+        "Leo"
+      ],
+      "character_expressions": {
+        "Maya": "crying",
+        "Mayor": "smiling",
+        "Leo": "angry"
+      },
+      "character_actions": {
+        "Maya": "react_sad",
+        "Mayor": "wave",
+        "Leo": "react_shock"
+      },
+      "environment": "town_hall",
+      "props": [
+        "ledger",
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "sad",
+      "duration_sec": 2.62,
+      "start_time_sec": 70.67,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 34,
+      "line_number": 12,
+      "beat": "PRICE",
+      "narration_text": "Watching Maya pay that",
+      "visual_description": "Close-up of Leo clenching fists under dim dusk light.",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "sad"
+      },
+      "character_actions": {
+        "Leo": "stand"
+      },
+      "environment": "school",
+      "props": [
+        "table",
+        "chair"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "orbit_right",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "heartbeat"
+      ],
+      "music_mood": "sad",
+      "duration_sec": 1.67,
+      "start_time_sec": 73.29,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 35,
+      "line_number": 12,
+      "beat": "PRICE",
+      "narration_text": "unfair price broke Leo's",
+      "visual_description": "Close-up of Leo clenching fists under dim dusk light. (Focus on action & reaction)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "sad"
+      },
+      "character_actions": {
+        "Leo": "stand"
+      },
+      "environment": "school",
+      "props": [
+        "table",
+        "chair"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "sad",
+      "duration_sec": 1.67,
+      "start_time_sec": 74.96,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 36,
+      "line_number": 12,
+      "beat": "PRICE",
+      "narration_text": "heart\u2014and made one thing crystal clear.",
+      "visual_description": "Close-up of Leo clenching fists under dim dusk light. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "sad"
+      },
+      "character_actions": {
+        "Leo": "stand"
+      },
+      "environment": "school",
+      "props": [
+        "table",
+        "chair"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "sad",
+      "duration_sec": 1.67,
+      "start_time_sec": 76.63,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 37,
+      "line_number": 13,
+      "beat": "PRICE",
+      "narration_text": "This law wasn't built to",
+      "visual_description": "Leo pins clues on a table and stares toward Mayor's headquarters.",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "suspicious"
+      },
+      "character_actions": {
+        "Leo": "point"
+      },
+      "environment": "school",
+      "props": [
+        "book",
+        "table",
+        "microphone"
+      ],
+      "camera_angle": "over_shoulder",
+      "camera_movement": "slow_push_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "suspense_riser"
+      ],
+      "music_mood": "suspense",
+      "duration_sec": 1.78,
+      "start_time_sec": 78.3,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 38,
+      "line_number": 13,
+      "beat": "PRICE",
+      "narration_text": "protect the town. Someone was",
+      "visual_description": "Leo pins clues on a table and stares toward Mayor's headquarters. (Focus on action & reaction)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "suspicious"
+      },
+      "character_actions": {
+        "Leo": "point"
+      },
+      "environment": "school",
+      "props": [
+        "book",
+        "table",
+        "microphone"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.78,
+      "start_time_sec": 80.08,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 39,
+      "line_number": 13,
+      "beat": "PRICE",
+      "narration_text": "profiting off every single punishment.",
+      "visual_description": "Leo pins clues on a table and stares toward Mayor's headquarters. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "suspicious"
+      },
+      "character_actions": {
+        "Leo": "point"
+      },
+      "environment": "school",
+      "props": [
+        "book",
+        "table",
+        "microphone"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.78,
+      "start_time_sec": 81.86,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 40,
+      "line_number": 14,
+      "beat": "DARK_SECRET",
+      "narration_text": "That night, Leo slipped past the",
+      "visual_description": "Leo creeps quietly into secret_room carrying a flashlight beam.",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "suspicious"
+      },
+      "character_actions": {
+        "Leo": "walk"
+      },
+      "environment": "secret_room",
+      "props": [
+        "ledger",
+        "spotlight"
+      ],
+      "camera_angle": "over_shoulder",
+      "camera_movement": "orbit_right",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "creak_door"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.63,
+      "start_time_sec": 83.64,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 41,
+      "line_number": 14,
+      "beat": "DARK_SECRET",
+      "narration_text": "side gate and found a hidden",
+      "visual_description": "Leo creeps quietly into secret_room carrying a flashlight beam. (Focus on action & reaction)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "suspicious"
+      },
+      "character_actions": {
+        "Leo": "walk"
+      },
+      "environment": "secret_room",
+      "props": [
+        "ledger",
+        "spotlight"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.63,
+      "start_time_sec": 85.27,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 42,
+      "line_number": 14,
+      "beat": "DARK_SECRET",
+      "narration_text": "basement door nobody was meant to see.",
+      "visual_description": "Leo creeps quietly into secret_room carrying a flashlight beam. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "suspicious"
+      },
+      "character_actions": {
+        "Leo": "walk"
+      },
+      "environment": "secret_room",
+      "props": [
+        "ledger",
+        "spotlight"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.63,
+      "start_time_sec": 86.9,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 43,
+      "line_number": 15,
+      "beat": "DARK_SECRET",
+      "narration_text": "Inside sat stacks of locked ledgers. Here was the ugly truth:",
+      "visual_description": "Overhead shot of Leo opening a glowing secret ledger beside stacked crates.",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "surprised"
+      },
+      "character_actions": {
+        "Leo": "pickup"
+      },
+      "environment": "secret_room",
+      "props": [
+        "ledger",
+        "ledger",
+        "table"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "gasp_sting"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 4.66,
+      "start_time_sec": 88.53,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 44,
+      "line_number": 15,
+      "beat": "DARK_SECRET",
+      "narration_text": "Mayor Sterling secretly owns the mute-collar factory and wires the collected",
+      "visual_description": "Overhead shot of Leo opening a glowing secret ledger beside stacked crates. (Focus on action & reaction)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "surprised"
+      },
+      "character_actions": {
+        "Leo": "pickup"
+      },
+      "environment": "secret_room",
+      "props": [
+        "ledger",
+        "ledger",
+        "table"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 4.66,
+      "start_time_sec": 93.19,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 45,
+      "line_number": 15,
+      "beat": "DARK_SECRET",
+      "narration_text": "speech taxes into his private mansion vault instead of the town clinic.",
+      "visual_description": "Overhead shot of Leo opening a glowing secret ledger beside stacked crates. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "surprised"
+      },
+      "character_actions": {
+        "Leo": "pickup"
+      },
+      "environment": "secret_room",
+      "props": [
+        "ledger",
+        "ledger",
+        "table"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 4.66,
+      "start_time_sec": 97.85,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 46,
+      "line_number": 16,
+      "beat": "DARK_SECRET",
+      "narration_text": "Footsteps echoed down the",
+      "visual_description": "Leo ducks behind crates as Mayor's shadow stretches across the floor.",
+      "characters": [
+        "Leo",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "scared",
+        "Mayor": "angry"
+      },
+      "character_actions": {
+        "Leo": "sit",
+        "Mayor": "walk"
+      },
+      "environment": "secret_room",
+      "props": [
+        "ledger",
+        "spotlight"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "orbit_right",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "footsteps_heavy"
+      ],
+      "music_mood": "suspense",
+      "duration_sec": 1.58,
+      "start_time_sec": 102.51,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 47,
+      "line_number": 16,
+      "beat": "DARK_SECRET",
+      "narration_text": "stairs! Mayor was coming",
+      "visual_description": "Leo ducks behind crates as Mayor's shadow stretches across the floor. (Focus on action & reaction)",
+      "characters": [
+        "Leo",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "scared",
+        "Mayor": "angry"
+      },
+      "character_actions": {
+        "Leo": "sit",
+        "Mayor": "walk"
+      },
+      "environment": "secret_room",
+      "props": [
+        "ledger",
+        "spotlight"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.58,
+      "start_time_sec": 104.09,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 48,
+      "line_number": 16,
+      "beat": "DARK_SECRET",
+      "narration_text": "to check the vault before morning.",
+      "visual_description": "Leo ducks behind crates as Mayor's shadow stretches across the floor. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "scared",
+        "Mayor": "angry"
+      },
+      "character_actions": {
+        "Leo": "sit",
+        "Mayor": "walk"
+      },
+      "environment": "secret_room",
+      "props": [
+        "ledger",
+        "spotlight"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.58,
+      "start_time_sec": 105.67,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 49,
+      "line_number": 17,
+      "beat": "DARK_SECRET",
+      "narration_text": "Leo snapped a quick copy",
+      "visual_description": "Leo dashes out of secret_room clutching the proof.",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "scared"
+      },
+      "character_actions": {
+        "Leo": "run"
+      },
+      "environment": "secret_room",
+      "props": [
+        "ledger",
+        "ledger"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "whoosh"
+      ],
+      "music_mood": "suspense",
+      "duration_sec": 1.63,
+      "start_time_sec": 107.25,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 50,
+      "line_number": 17,
+      "beat": "DARK_SECRET",
+      "narration_text": "of the evidence and slipped",
+      "visual_description": "Leo dashes out of secret_room clutching the proof. (Focus on action & reaction)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "scared"
+      },
+      "character_actions": {
+        "Leo": "run"
+      },
+      "environment": "secret_room",
+      "props": [
+        "ledger",
+        "ledger"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.63,
+      "start_time_sec": 108.88,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 51,
+      "line_number": 17,
+      "beat": "DARK_SECRET",
+      "narration_text": "out just before the vault clicked shut.",
+      "visual_description": "Leo dashes out of secret_room clutching the proof. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "scared"
+      },
+      "character_actions": {
+        "Leo": "run"
+      },
+      "environment": "secret_room",
+      "props": [
+        "ledger",
+        "ledger"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.63,
+      "start_time_sec": 110.51,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 52,
+      "line_number": 18,
+      "beat": "LOOPHOLE",
+      "narration_text": "Exposing the vault wasn't enough\u2014Mayor would",
+      "visual_description": "Leo reads the framed town charter line by line under a desk lamp.",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "confused"
+      },
+      "character_actions": {
+        "Leo": "sit"
+      },
+      "environment": "school",
+      "props": [
+        "book",
+        "table",
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "orbit_right",
+      "lighting": "warm_interior",
+      "sound_effects": [
+        "page_flip"
+      ],
+      "music_mood": "thinking",
+      "duration_sec": 2.14,
+      "start_time_sec": 112.14,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 53,
+      "line_number": 18,
+      "beat": "LOOPHOLE",
+      "narration_text": "still hide behind the rulebook unless",
+      "visual_description": "Leo reads the framed town charter line by line under a desk lamp. (Focus on action & reaction)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "confused"
+      },
+      "character_actions": {
+        "Leo": "sit"
+      },
+      "environment": "school",
+      "props": [
+        "book",
+        "table",
+        "rule_sign"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "thinking",
+      "duration_sec": 2.14,
+      "start_time_sec": 114.28,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 54,
+      "line_number": 18,
+      "beat": "LOOPHOLE",
+      "narration_text": "Leo broke the law from the inside.",
+      "visual_description": "Leo reads the framed town charter line by line under a desk lamp. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "confused"
+      },
+      "character_actions": {
+        "Leo": "sit"
+      },
+      "environment": "school",
+      "props": [
+        "book",
+        "table",
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "thinking",
+      "duration_sec": 2.14,
+      "start_time_sec": 116.42,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 55,
+      "line_number": 19,
+      "beat": "LOOPHOLE",
+      "narration_text": "Wait a second! Look at the exact wording",
+      "visual_description": "Zoom in on the highlighted words on the charter parchment.",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "surprised"
+      },
+      "character_actions": {
+        "Leo": "point"
+      },
+      "environment": "school",
+      "props": [
+        "rule_sign",
+        "book"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "slow_push_in",
+      "lighting": "warm_interior",
+      "sound_effects": [
+        "lightbulb_ding"
+      ],
+      "music_mood": "clever",
+      "duration_sec": 2.97,
+      "start_time_sec": 118.56,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 56,
+      "line_number": 19,
+      "beat": "LOOPHOLE",
+      "narration_text": "of the town law again: Every vocalized word",
+      "visual_description": "Zoom in on the highlighted words on the charter parchment. (Focus on action & reaction)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "surprised"
+      },
+      "character_actions": {
+        "Leo": "point"
+      },
+      "environment": "school",
+      "props": [
+        "rule_sign",
+        "book"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "clever",
+      "duration_sec": 2.97,
+      "start_time_sec": 121.53,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 57,
+      "line_number": 19,
+      "beat": "LOOPHOLE",
+      "narration_text": "spoken aloud inside town limits deducts one credit.",
+      "visual_description": "Zoom in on the highlighted words on the charter parchment. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "surprised"
+      },
+      "character_actions": {
+        "Leo": "point"
+      },
+      "environment": "school",
+      "props": [
+        "rule_sign",
+        "book"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "clever",
+      "duration_sec": 2.97,
+      "start_time_sec": 124.5,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 58,
+      "line_number": 20,
+      "beat": "LOOPHOLE",
+      "narration_text": "That's when Leo spotted the genius trap inside the Mayor's own words. The law only charges for vocalized words",
+      "visual_description": "Leo grins widely and rapidly sketches a blueprint on the table.",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "smiling"
+      },
+      "character_actions": {
+        "Leo": "react_happy"
+      },
+      "environment": "school",
+      "props": [
+        "table",
+        "book",
+        "microphone"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "orbit_right",
+      "lighting": "warm_interior",
+      "sound_effects": [
+        "sparkle_chime"
+      ],
+      "music_mood": "clever",
+      "duration_sec": 8.17,
+      "start_time_sec": 127.47,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 59,
+      "line_number": 20,
+      "beat": "LOOPHOLE",
+      "narration_text": "spoken aloud \u2014 it says nothing about singing lyrics through a recorded speaker, signboards, or whistling Morse tones, AND",
+      "visual_description": "Leo grins widely and rapidly sketches a blueprint on the table. (Focus on action & reaction)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "smiling"
+      },
+      "character_actions": {
+        "Leo": "react_happy"
+      },
+      "environment": "school",
+      "props": [
+        "table",
+        "book",
+        "microphone"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "clever",
+      "duration_sec": 8.17,
+      "start_time_sec": 135.64,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 60,
+      "line_number": 20,
+      "beat": "LOOPHOLE",
+      "narration_text": "reading the Mayor's own charter aloud from a town-owned megaphone charges the town's public account instead of a citizen's wrist-meter.",
+      "visual_description": "Leo grins widely and rapidly sketches a blueprint on the table. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo"
+      ],
+      "character_expressions": {
+        "Leo": "smiling"
+      },
+      "character_actions": {
+        "Leo": "react_happy"
+      },
+      "environment": "school",
+      "props": [
+        "table",
+        "book",
+        "microphone"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "clever",
+      "duration_sec": 8.17,
+      "start_time_sec": 143.81,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 61,
+      "line_number": 21,
+      "beat": "LOOPHOLE",
+      "narration_text": "No magic tricks. No rule-breaking.",
+      "visual_description": "Leo gathers props from around the room and heads toward the square.",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "happy",
+        "Maya": "confused"
+      },
+      "character_actions": {
+        "Leo": "pickup",
+        "Maya": "walk"
+      },
+      "environment": "school",
+      "props": [
+        "microphone",
+        "rule_sign"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "slow_push_in",
+      "lighting": "warm_interior",
+      "sound_effects": [
+        "power_up_chime"
+      ],
+      "music_mood": "upbeat",
+      "duration_sec": 1.98,
+      "start_time_sec": 151.98,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 62,
+      "line_number": 21,
+      "beat": "LOOPHOLE",
+      "narration_text": "Just using their exact wording",
+      "visual_description": "Leo gathers props from around the room and heads toward the square. (Focus on action & reaction)",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "happy",
+        "Maya": "confused"
+      },
+      "character_actions": {
+        "Leo": "pickup",
+        "Maya": "walk"
+      },
+      "environment": "school",
+      "props": [
+        "microphone",
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "upbeat",
+      "duration_sec": 1.98,
+      "start_time_sec": 153.96,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 63,
+      "line_number": 21,
+      "beat": "LOOPHOLE",
+      "narration_text": "better than the people who wrote it.",
+      "visual_description": "Leo gathers props from around the room and heads toward the square. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "happy",
+        "Maya": "confused"
+      },
+      "character_actions": {
+        "Leo": "pickup",
+        "Maya": "walk"
+      },
+      "environment": "school",
+      "props": [
+        "microphone",
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "upbeat",
+      "duration_sec": 1.98,
+      "start_time_sec": 155.94,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 64,
+      "line_number": 22,
+      "beat": "SAVE",
+      "narration_text": "At noon, the entire town",
+      "visual_description": "Wide shot of citizens gathered in mansion as Mayor raises the gavel.",
+      "characters": [
+        "Mayor",
+        "Maya",
+        "Leo"
+      ],
+      "character_expressions": {
+        "Mayor": "smiling",
+        "Maya": "sad",
+        "Leo": "smiling"
+      },
+      "character_actions": {
+        "Mayor": "stand",
+        "Maya": "stand",
+        "Leo": "walk"
+      },
+      "environment": "mansion",
+      "props": [
+        "pedestal",
+        "rule_sign",
+        "microphone"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "orbit_right",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "crowd_gasp"
+      ],
+      "music_mood": "climax",
+      "duration_sec": 1.84,
+      "start_time_sec": 157.92,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 65,
+      "line_number": 22,
+      "beat": "SAVE",
+      "narration_text": "crowded into the square while",
+      "visual_description": "Wide shot of citizens gathered in mansion as Mayor raises the gavel. (Focus on action & reaction)",
+      "characters": [
+        "Mayor",
+        "Maya",
+        "Leo"
+      ],
+      "character_expressions": {
+        "Mayor": "smiling",
+        "Maya": "sad",
+        "Leo": "smiling"
+      },
+      "character_actions": {
+        "Mayor": "stand",
+        "Maya": "stand",
+        "Leo": "walk"
+      },
+      "environment": "mansion",
+      "props": [
+        "pedestal",
+        "rule_sign",
+        "microphone"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "climax",
+      "duration_sec": 1.84,
+      "start_time_sec": 159.76,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 66,
+      "line_number": 22,
+      "beat": "SAVE",
+      "narration_text": "Mayor tried to finalize the penalty.",
+      "visual_description": "Wide shot of citizens gathered in mansion as Mayor raises the gavel. (Cutaway to key prop & environment)",
+      "characters": [
+        "Mayor",
+        "Maya",
+        "Leo"
+      ],
+      "character_expressions": {
+        "Mayor": "smiling",
+        "Maya": "sad",
+        "Leo": "smiling"
+      },
+      "character_actions": {
+        "Mayor": "stand",
+        "Maya": "stand",
+        "Leo": "walk"
+      },
+      "environment": "mansion",
+      "props": [
+        "pedestal",
+        "rule_sign",
+        "microphone"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "climax",
+      "duration_sec": 1.84,
+      "start_time_sec": 161.6,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 67,
+      "line_number": 23,
+      "beat": "SAVE",
+      "narration_text": "Right before the timer hit zero,",
+      "visual_description": "Leo executes the clever loophole plan while cameras and neighbors stare in shock.",
+      "characters": [
+        "Leo",
+        "Mayor",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "happy",
+        "Mayor": "surprised",
+        "Maya": "surprised"
+      },
+      "character_actions": {
+        "Leo": "point",
+        "Mayor": "react_shock",
+        "Maya": "react_happy"
+      },
+      "environment": "mansion",
+      "props": [
+        "rule_sign",
+        "microphone",
+        "microphone"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "triumphant",
+      "duration_sec": 2.11,
+      "start_time_sec": 163.44,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 68,
+      "line_number": 23,
+      "beat": "SAVE",
+      "narration_text": "Leo stepped onto the plaza and",
+      "visual_description": "Leo executes the clever loophole plan while cameras and neighbors stare in shock. (Focus on action & reaction)",
+      "characters": [
+        "Leo",
+        "Mayor",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "happy",
+        "Mayor": "surprised",
+        "Maya": "surprised"
+      },
+      "character_actions": {
+        "Leo": "point",
+        "Mayor": "react_shock",
+        "Maya": "react_happy"
+      },
+      "environment": "mansion",
+      "props": [
+        "rule_sign",
+        "microphone",
+        "microphone"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 2.11,
+      "start_time_sec": 165.55,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 69,
+      "line_number": 23,
+      "beat": "SAVE",
+      "narration_text": "triggered the loophole live in front of everyone!",
+      "visual_description": "Leo executes the clever loophole plan while cameras and neighbors stare in shock. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo",
+        "Mayor",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "happy",
+        "Mayor": "surprised",
+        "Maya": "surprised"
+      },
+      "character_actions": {
+        "Leo": "point",
+        "Mayor": "react_shock",
+        "Maya": "react_happy"
+      },
+      "environment": "mansion",
+      "props": [
+        "rule_sign",
+        "microphone",
+        "microphone"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 2.11,
+      "start_time_sec": 167.66,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 70,
+      "line_number": 24,
+      "beat": "SAVE",
+      "narration_text": "The rule sensors beeped green! By the exact",
+      "visual_description": "Green checkmark flashes above rule_sign as Mayor's secret ledger displays to the crowd.",
+      "characters": [
+        "Leo",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "smiling",
+        "Mayor": "scared"
+      },
+      "character_actions": {
+        "Leo": "wave",
+        "Mayor": "react_shock"
+      },
+      "environment": "mansion",
+      "props": [
+        "ledger",
+        "rule_sign",
+        "spotlight"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_right",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "victory_fanfare"
+      ],
+      "music_mood": "triumphant",
+      "duration_sec": 3.2,
+      "start_time_sec": 169.77,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 71,
+      "line_number": 24,
+      "beat": "SAVE",
+      "narration_text": "wording of the law, Leo hadn't broken a",
+      "visual_description": "Green checkmark flashes above rule_sign as Mayor's secret ledger displays to the crowd. (Focus on action & reaction)",
+      "characters": [
+        "Leo",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "smiling",
+        "Mayor": "scared"
+      },
+      "character_actions": {
+        "Leo": "wave",
+        "Mayor": "react_shock"
+      },
+      "environment": "mansion",
+      "props": [
+        "ledger",
+        "rule_sign",
+        "spotlight"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 3.2,
+      "start_time_sec": 172.97,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 72,
+      "line_number": 24,
+      "beat": "SAVE",
+      "narration_text": "single syllable\u2014and Mayor's hidden ledger hit the big screen.",
+      "visual_description": "Green checkmark flashes above rule_sign as Mayor's secret ledger displays to the crowd. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "smiling",
+        "Mayor": "scared"
+      },
+      "character_actions": {
+        "Leo": "wave",
+        "Mayor": "react_shock"
+      },
+      "environment": "mansion",
+      "props": [
+        "ledger",
+        "rule_sign",
+        "spotlight"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 3.2,
+      "start_time_sec": 176.17,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 73,
+      "line_number": 25,
+      "beat": "SAVE",
+      "narration_text": "Leo rigs a giant cardboard storybook and a megaphone loop tied to Town",
+      "visual_description": "Leo and Maya celebrate with cheering neighbors as the unfair penalty is overturned forever.",
+      "characters": [
+        "Leo",
+        "Maya",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "happy",
+        "Maya": "happy",
+        "Mayor": "angry"
+      },
+      "character_actions": {
+        "Leo": "react_happy",
+        "Maya": "wave",
+        "Mayor": "turn"
+      },
+      "environment": "mansion",
+      "props": [
+        "rule_sign",
+        "pedestal"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "slow_push_in",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "crowd_cheer"
+      ],
+      "music_mood": "triumphant",
+      "duration_sec": 4.6,
+      "start_time_sec": 179.37,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 74,
+      "line_number": 25,
+      "beat": "SAVE",
+      "narration_text": "Hall's charter plug, exposes Sterling's vault ledger in front of the crowd without",
+      "visual_description": "Leo and Maya celebrate with cheering neighbors as the unfair penalty is overturned forever. (Focus on action & reaction)",
+      "characters": [
+        "Leo",
+        "Maya",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "happy",
+        "Maya": "happy",
+        "Mayor": "angry"
+      },
+      "character_actions": {
+        "Leo": "react_happy",
+        "Maya": "wave",
+        "Mayor": "turn"
+      },
+      "environment": "mansion",
+      "props": [
+        "rule_sign",
+        "pedestal"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 4.6,
+      "start_time_sec": 183.97,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 75,
+      "line_number": 25,
+      "beat": "SAVE",
+      "narration_text": "spending a single personal word, frees Maya's voice, and repeals the word tax.",
+      "visual_description": "Leo and Maya celebrate with cheering neighbors as the unfair penalty is overturned forever. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo",
+        "Maya",
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Leo": "happy",
+        "Maya": "happy",
+        "Mayor": "angry"
+      },
+      "character_actions": {
+        "Leo": "react_happy",
+        "Maya": "wave",
+        "Mayor": "turn"
+      },
+      "environment": "mansion",
+      "props": [
+        "rule_sign",
+        "pedestal"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 4.6,
+      "start_time_sec": 188.57,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 76,
+      "line_number": 26,
+      "beat": "SAVE",
+      "narration_text": "From that day on, Lexicon Falls learned",
+      "visual_description": "Final sunset pullback over Lexicon Falls as Leo and Maya high-five near the town sign.",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "smiling",
+        "Maya": "smiling"
+      },
+      "character_actions": {
+        "Leo": "wave",
+        "Maya": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "mailbox"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "orbit_right",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "outro_chime"
+      ],
+      "music_mood": "triumphant",
+      "duration_sec": 2.71,
+      "start_time_sec": 193.17,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 77,
+      "line_number": 26,
+      "beat": "SAVE",
+      "narration_text": "the hardest lesson of all: always read",
+      "visual_description": "Final sunset pullback over Lexicon Falls as Leo and Maya high-five near the town sign. (Focus on action & reaction)",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "smiling",
+        "Maya": "smiling"
+      },
+      "character_actions": {
+        "Leo": "wave",
+        "Maya": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "mailbox"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 2.71,
+      "start_time_sec": 195.88,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 78,
+      "line_number": 26,
+      "beat": "SAVE",
+      "narration_text": "the fine print before letting anyone write the rules!",
+      "visual_description": "Final sunset pullback over Lexicon Falls as Leo and Maya high-five near the town sign. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Leo": "smiling",
+        "Maya": "smiling"
+      },
+      "character_actions": {
+        "Leo": "wave",
+        "Maya": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "mailbox"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 2.71,
+      "start_time_sec": 198.59,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    }
+  ]
+}

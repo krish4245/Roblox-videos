@@ -1,0 +1,1205 @@
+{
+  "story_id": "midnight_question",
+  "story_title": "In This Town, A Monster Calls Your Name Every Midnight",
+  "total_shots": 36,
+  "total_duration_sec": 61.46,
+  "shots": [
+    {
+      "shot_number": 1,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In Shadowbrook, a giant monster walks",
+      "visual_description": "Player-camera opening on Noah in front of the glowing rule sign as the towering Shadow Monster looms behind.",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Noah": "scared",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Noah": "point",
+        "Monster": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "spotlight"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "suspense",
+      "duration_sec": 1.852,
+      "start_time_sec": 0.0,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 2,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "the street every midnight, calls out",
+      "visual_description": "Player-camera opening on Noah in front of the glowing rule sign as the towering Shadow Monster looms behind. (Focus on action & reaction)",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Noah": "scared",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Noah": "point",
+        "Monster": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "spotlight"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.852,
+      "start_time_sec": 1.85,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 3,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "your name, and asks you one question.",
+      "visual_description": "Player-camera opening on Noah in front of the glowing rule sign as the towering Shadow Monster looms behind. (Cutaway to key prop & environment)",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Noah": "scared",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Noah": "point",
+        "Monster": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "spotlight"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.852,
+      "start_time_sec": 3.7,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 4,
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "If your answer comes true,",
+      "visual_description": "Low-angle shot looking up at the carved charter stone while red streetlights glow.",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Noah": "suspicious",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Noah": "stand",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone",
+        "spotlight"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "orbit_right",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "tick_tock"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.551,
+      "start_time_sec": 5.56,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 5,
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "you walk free. If you",
+      "visual_description": "Low-angle shot looking up at the carved charter stone while red streetlights glow. (Focus on action & reaction)",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Noah": "suspicious",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Noah": "stand",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone",
+        "spotlight"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.551,
+      "start_time_sec": 7.11,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 6,
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "lie or guess wrong, you vanish forever.",
+      "visual_description": "Low-angle shot looking up at the carved charter stone while red streetlights glow. (Cutaway to key prop & environment)",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Noah": "suspicious",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Noah": "stand",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone",
+        "spotlight"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.551,
+      "start_time_sec": 8.66,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 7,
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Every night before twelve,",
+      "visual_description": "Wide shot of Shadowbrook street at dusk as citizens hurry indoors and Noah bolts his porch.",
+      "characters": [
+        "Noah",
+        "Chloe"
+      ],
+      "character_expressions": {
+        "Noah": "scared",
+        "Chloe": "scared"
+      },
+      "character_actions": {
+        "Noah": "run",
+        "Chloe": "walk"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox",
+        "rule_sign"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "slow_push_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "creak_door"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.405,
+      "start_time_sec": 10.21,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 8,
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "families lock every window",
+      "visual_description": "Wide shot of Shadowbrook street at dusk as citizens hurry indoors and Noah bolts his porch. (Focus on action & reaction)",
+      "characters": [
+        "Noah",
+        "Chloe"
+      ],
+      "character_expressions": {
+        "Noah": "scared",
+        "Chloe": "scared"
+      },
+      "character_actions": {
+        "Noah": "run",
+        "Chloe": "walk"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox",
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.405,
+      "start_time_sec": 11.61,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 9,
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "and hide in total silence.",
+      "visual_description": "Wide shot of Shadowbrook street at dusk as citizens hurry indoors and Noah bolts his porch. (Cutaway to key prop & environment)",
+      "characters": [
+        "Noah",
+        "Chloe"
+      ],
+      "character_expressions": {
+        "Noah": "scared",
+        "Chloe": "scared"
+      },
+      "character_actions": {
+        "Noah": "run",
+        "Chloe": "walk"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox",
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.405,
+      "start_time_sec": 13.02,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 10,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Last month, the monster called my best",
+      "visual_description": "Leo panicking in the street under red spotlight while the giant Monster steps forward.",
+      "characters": [
+        "Leo",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Leo": "scared",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Leo": "react_shock",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "spotlight",
+        "mailbox"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_right",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "gasp_sting"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.97,
+      "start_time_sec": 14.42,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 11,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "friend Leo onto his porch. He yelled,",
+      "visual_description": "Leo panicking in the street under red spotlight while the giant Monster steps forward. (Focus on action & reaction)",
+      "characters": [
+        "Leo",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Leo": "scared",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Leo": "react_shock",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "spotlight",
+        "mailbox"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.97,
+      "start_time_sec": 16.39,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 12,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "I will escape! And he disappeared in seconds.",
+      "visual_description": "Leo panicking in the street under red spotlight while the giant Monster steps forward. (Cutaway to key prop & environment)",
+      "characters": [
+        "Leo",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Leo": "scared",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Leo": "react_shock",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "spotlight",
+        "mailbox"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.97,
+      "start_time_sec": 18.36,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 13,
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Then tonight, the streetlights",
+      "visual_description": "Inside the house, Noah and Chloe freeze in alarm as red shadows fall across the window.",
+      "characters": [
+        "Noah",
+        "Chloe"
+      ],
+      "character_expressions": {
+        "Noah": "scared",
+        "Chloe": "crying"
+      },
+      "character_actions": {
+        "Noah": "react_shock",
+        "Chloe": "react_sad"
+      },
+      "environment": "house",
+      "props": [
+        "table",
+        "chair"
+      ],
+      "camera_angle": "over_shoulder",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "footsteps_heavy"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.551,
+      "start_time_sec": 20.33,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 14,
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "flickered out. Heavy footsteps",
+      "visual_description": "Inside the house, Noah and Chloe freeze in alarm as red shadows fall across the window. (Focus on action & reaction)",
+      "characters": [
+        "Noah",
+        "Chloe"
+      ],
+      "character_expressions": {
+        "Noah": "scared",
+        "Chloe": "crying"
+      },
+      "character_actions": {
+        "Noah": "react_shock",
+        "Chloe": "react_sad"
+      },
+      "environment": "house",
+      "props": [
+        "table",
+        "chair"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.551,
+      "start_time_sec": 21.88,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 15,
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "stopped right outside my front door.",
+      "visual_description": "Inside the house, Noah and Chloe freeze in alarm as red shadows fall across the window. (Cutaway to key prop & environment)",
+      "characters": [
+        "Noah",
+        "Chloe"
+      ],
+      "character_expressions": {
+        "Noah": "scared",
+        "Chloe": "crying"
+      },
+      "character_actions": {
+        "Noah": "react_shock",
+        "Chloe": "react_sad"
+      },
+      "environment": "house",
+      "props": [
+        "table",
+        "chair"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.551,
+      "start_time_sec": 23.44,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 16,
+      "line_number": 6,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Red eyes glowed through the",
+      "visual_description": "Dramatic low-angle reveal of the towering Monster glaring straight down at Noah outside.",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Noah": "surprised",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Noah": "react_shock",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "spotlight",
+        "charter_stone"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "orbit_right",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "alarm_beep"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.535,
+      "start_time_sec": 24.99,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 17,
+      "line_number": 6,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "fog, and a booming voice",
+      "visual_description": "Dramatic low-angle reveal of the towering Monster glaring straight down at Noah outside. (Focus on action & reaction)",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Noah": "surprised",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Noah": "react_shock",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "spotlight",
+        "charter_stone"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.535,
+      "start_time_sec": 26.52,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 18,
+      "line_number": 6,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "shouted my name across the street: NOAH!",
+      "visual_description": "Dramatic low-angle reveal of the towering Monster glaring straight down at Noah outside. (Cutaway to key prop & environment)",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Noah": "surprised",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Noah": "react_shock",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "spotlight",
+        "charter_stone"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.535,
+      "start_time_sec": 28.06,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 19,
+      "line_number": 7,
+      "beat": "PRICE",
+      "narration_text": "My little sister cried behind the",
+      "visual_description": "Close shot of Noah turning back toward Chloe before facing the street bravely.",
+      "characters": [
+        "Noah",
+        "Chloe"
+      ],
+      "character_expressions": {
+        "Noah": "sad",
+        "Chloe": "crying"
+      },
+      "character_actions": {
+        "Noah": "turn",
+        "Chloe": "react_sad"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "heartbeat"
+      ],
+      "music_mood": "sad",
+      "duration_sec": 1.877,
+      "start_time_sec": 29.59,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 20,
+      "line_number": 7,
+      "beat": "PRICE",
+      "narration_text": "glass as I stepped out alone.",
+      "visual_description": "Close shot of Noah turning back toward Chloe before facing the street bravely. (Focus on action & reaction)",
+      "characters": [
+        "Noah",
+        "Chloe"
+      ],
+      "character_expressions": {
+        "Noah": "sad",
+        "Chloe": "crying"
+      },
+      "character_actions": {
+        "Noah": "turn",
+        "Chloe": "react_sad"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "sad",
+      "duration_sec": 1.877,
+      "start_time_sec": 31.47,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 21,
+      "line_number": 7,
+      "beat": "PRICE",
+      "narration_text": "Nobody had ever beaten the monster.",
+      "visual_description": "Close shot of Noah turning back toward Chloe before facing the street bravely. (Cutaway to key prop & environment)",
+      "characters": [
+        "Noah",
+        "Chloe"
+      ],
+      "character_expressions": {
+        "Noah": "sad",
+        "Chloe": "crying"
+      },
+      "character_actions": {
+        "Noah": "turn",
+        "Chloe": "react_sad"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "sad",
+      "duration_sec": 1.877,
+      "start_time_sec": 33.35,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 22,
+      "line_number": 8,
+      "beat": "DARK_SECRET",
+      "narration_text": "Then I remembered the exact words carved",
+      "visual_description": "Overhead shot of the glowing golden charter stone reading TRUE = FREE, FALSE = VANISH.",
+      "characters": [
+        "Noah"
+      ],
+      "character_expressions": {
+        "Noah": "surprised"
+      },
+      "character_actions": {
+        "Noah": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone",
+        "spotlight"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "orbit_right",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "lightbulb_ding"
+      ],
+      "music_mood": "clever",
+      "duration_sec": 2.075,
+      "start_time_sec": 35.22,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 23,
+      "line_number": 8,
+      "beat": "DARK_SECRET",
+      "narration_text": "on the town gate: the monster is",
+      "visual_description": "Overhead shot of the glowing golden charter stone reading TRUE = FREE, FALSE = VANISH. (Focus on action & reaction)",
+      "characters": [
+        "Noah"
+      ],
+      "character_expressions": {
+        "Noah": "surprised"
+      },
+      "character_actions": {
+        "Noah": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone",
+        "spotlight"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "clever",
+      "duration_sec": 2.075,
+      "start_time_sec": 37.3,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 24,
+      "line_number": 8,
+      "beat": "DARK_SECRET",
+      "narration_text": "bound by logic\u2014it cannot break its own rule.",
+      "visual_description": "Overhead shot of the glowing golden charter stone reading TRUE = FREE, FALSE = VANISH. (Cutaway to key prop & environment)",
+      "characters": [
+        "Noah"
+      ],
+      "character_expressions": {
+        "Noah": "surprised"
+      },
+      "character_actions": {
+        "Noah": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone",
+        "spotlight"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "clever",
+      "duration_sec": 2.075,
+      "start_time_sec": 39.37,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 25,
+      "line_number": 9,
+      "beat": "LOOPHOLE",
+      "narration_text": "The monster leaned down and roared:",
+      "visual_description": "Three-quarter face-off as the giant Monster towers over Noah waiting for his answer.",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Noah": "smiling",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Noah": "stand",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone",
+        "spotlight"
+      ],
+      "camera_angle": "over_shoulder",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "suspense_riser"
+      ],
+      "music_mood": "climax",
+      "duration_sec": 1.786,
+      "start_time_sec": 41.45,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 26,
+      "line_number": 9,
+      "beat": "LOOPHOLE",
+      "narration_text": "Tell me, Noah! What happens to",
+      "visual_description": "Three-quarter face-off as the giant Monster towers over Noah waiting for his answer. (Focus on action & reaction)",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Noah": "smiling",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Noah": "stand",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone",
+        "spotlight"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "climax",
+      "duration_sec": 1.786,
+      "start_time_sec": 43.23,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 27,
+      "line_number": 9,
+      "beat": "LOOPHOLE",
+      "narration_text": "you in the next ten seconds?",
+      "visual_description": "Three-quarter face-off as the giant Monster towers over Noah waiting for his answer. (Cutaway to key prop & environment)",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "character_expressions": {
+        "Noah": "smiling",
+        "Monster": "angry"
+      },
+      "character_actions": {
+        "Noah": "stand",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone",
+        "spotlight"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "climax",
+      "duration_sec": 1.786,
+      "start_time_sec": 45.02,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 28,
+      "line_number": 10,
+      "beat": "LOOPHOLE",
+      "narration_text": "I looked straight into its glowing",
+      "visual_description": "Confident close-up of Noah smirking calmly right into the camera line.",
+      "characters": [
+        "Noah"
+      ],
+      "character_expressions": {
+        "Noah": "smiling"
+      },
+      "character_actions": {
+        "Noah": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "orbit_right",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "sparkle_chime"
+      ],
+      "music_mood": "clever",
+      "duration_sec": 1.652,
+      "start_time_sec": 46.81,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 29,
+      "line_number": 10,
+      "beat": "LOOPHOLE",
+      "narration_text": "red eyes and smiled. You are",
+      "visual_description": "Confident close-up of Noah smirking calmly right into the camera line. (Focus on action & reaction)",
+      "characters": [
+        "Noah"
+      ],
+      "character_expressions": {
+        "Noah": "smiling"
+      },
+      "character_actions": {
+        "Noah": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "clever",
+      "duration_sec": 1.652,
+      "start_time_sec": 48.46,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 30,
+      "line_number": 10,
+      "beat": "LOOPHOLE",
+      "narration_text": "going to take me into the shadows.",
+      "visual_description": "Confident close-up of Noah smirking calmly right into the camera line. (Cutaway to key prop & environment)",
+      "characters": [
+        "Noah"
+      ],
+      "character_expressions": {
+        "Noah": "smiling"
+      },
+      "character_actions": {
+        "Noah": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "clever",
+      "duration_sec": 1.652,
+      "start_time_sec": 50.11,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 31,
+      "line_number": 11,
+      "beat": "SAVE",
+      "narration_text": "Wait. If it took me, my",
+      "visual_description": "The Monster jerks back in confusion as blue and red glitch sparks erupt around it!",
+      "characters": [
+        "Monster",
+        "Noah"
+      ],
+      "character_expressions": {
+        "Monster": "confused",
+        "Noah": "happy"
+      },
+      "character_actions": {
+        "Monster": "react_shock",
+        "Noah": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "glitch_sparks",
+        "charter_stone"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "slow_push_in",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "power_up_chime"
+      ],
+      "music_mood": "triumphant",
+      "duration_sec": 1.301,
+      "start_time_sec": 51.76,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 32,
+      "line_number": 11,
+      "beat": "SAVE",
+      "narration_text": "answer was TRUE\u2014so by its own",
+      "visual_description": "The Monster jerks back in confusion as blue and red glitch sparks erupt around it! (Focus on action & reaction)",
+      "characters": [
+        "Monster",
+        "Noah"
+      ],
+      "character_expressions": {
+        "Monster": "confused",
+        "Noah": "happy"
+      },
+      "character_actions": {
+        "Monster": "react_shock",
+        "Noah": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "glitch_sparks",
+        "charter_stone"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 1.301,
+      "start_time_sec": 53.06,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 33,
+      "line_number": 11,
+      "beat": "SAVE",
+      "narration_text": "law, it had to set me free!",
+      "visual_description": "The Monster jerks back in confusion as blue and red glitch sparks erupt around it! (Cutaway to key prop & environment)",
+      "characters": [
+        "Monster",
+        "Noah"
+      ],
+      "character_expressions": {
+        "Monster": "confused",
+        "Noah": "happy"
+      },
+      "character_actions": {
+        "Monster": "react_shock",
+        "Noah": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "glitch_sparks",
+        "charter_stone"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 1.301,
+      "start_time_sec": 54.36,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 34,
+      "line_number": 12,
+      "beat": "SAVE",
+      "narration_text": "The monster glitched into glowing",
+      "visual_description": "Golden dawn victory as Noah, Leo, and Chloe cheer together in Shadowbrook square!",
+      "characters": [
+        "Noah",
+        "Leo",
+        "Chloe"
+      ],
+      "character_expressions": {
+        "Noah": "happy",
+        "Leo": "happy",
+        "Chloe": "happy"
+      },
+      "character_actions": {
+        "Noah": "react_happy",
+        "Leo": "react_happy",
+        "Chloe": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "glitch_sparks",
+        "rule_sign"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "orbit_right",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "victory_fanfare"
+      ],
+      "music_mood": "triumphant",
+      "duration_sec": 1.931,
+      "start_time_sec": 55.67,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 35,
+      "line_number": 12,
+      "beat": "SAVE",
+      "narration_text": "sparks, shattered on the street,",
+      "visual_description": "Golden dawn victory as Noah, Leo, and Chloe cheer together in Shadowbrook square! (Focus on action & reaction)",
+      "characters": [
+        "Noah",
+        "Leo",
+        "Chloe"
+      ],
+      "character_expressions": {
+        "Noah": "happy",
+        "Leo": "happy",
+        "Chloe": "happy"
+      },
+      "character_actions": {
+        "Noah": "react_happy",
+        "Leo": "react_happy",
+        "Chloe": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "glitch_sparks",
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 1.931,
+      "start_time_sec": 57.6,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 36,
+      "line_number": 12,
+      "beat": "SAVE",
+      "narration_text": "and freed Leo and everyone else forever!",
+      "visual_description": "Golden dawn victory as Noah, Leo, and Chloe cheer together in Shadowbrook square! (Cutaway to key prop & environment)",
+      "characters": [
+        "Noah",
+        "Leo",
+        "Chloe"
+      ],
+      "character_expressions": {
+        "Noah": "happy",
+        "Leo": "happy",
+        "Chloe": "happy"
+      },
+      "character_actions": {
+        "Noah": "react_happy",
+        "Leo": "react_happy",
+        "Chloe": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "glitch_sparks",
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 1.931,
+      "start_time_sec": 59.53,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    }
+  ]
+}

@@ -1,0 +1,1126 @@
+{
+  "story_id": "one_million_heartbeats",
+  "story_title": "In This Town, You Only Have 1 Million Heartbeats",
+  "total_shots": 34,
+  "total_duration_sec": 45.62,
+  "shots": [
+    {
+      "shot_number": 1,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In this town,",
+      "visual_description": "Player-camera opening on Ethan in Pulsehaven street pointing to his glowing wrist heartbeat counter.",
+      "characters": [
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Ethan": "scared"
+      },
+      "character_actions": {
+        "Ethan": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "wrist_counter",
+        "rule_sign"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "heartbeat"
+      ],
+      "music_mood": "suspense",
+      "duration_sec": 1.221,
+      "start_time_sec": 0.0,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 2,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "everyone is born",
+      "visual_description": "Player-camera opening on Ethan in Pulsehaven street pointing to his glowing wrist heartbeat counter. (Focus on action & reaction)",
+      "characters": [
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Ethan": "scared"
+      },
+      "character_actions": {
+        "Ethan": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "wrist_counter",
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.221,
+      "start_time_sec": 1.22,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 3,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "with exactly one million heartbeats.",
+      "visual_description": "Player-camera opening on Ethan in Pulsehaven street pointing to his glowing wrist heartbeat counter. (Cutaway to key prop & environment)",
+      "characters": [
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Ethan": "scared"
+      },
+      "character_actions": {
+        "Ethan": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "wrist_counter",
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "orbit_left",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.221,
+      "start_time_sec": 2.44,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 4,
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "And when your heart stops\u2026 you die.",
+      "visual_description": "Tight dramatic push-in onto Ethan's shocked eyes beside the pulsing red counter.",
+      "characters": [
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Ethan": "surprised"
+      },
+      "character_actions": {
+        "Ethan": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "wrist_counter"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "orbit_right",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 2.051,
+      "start_time_sec": 3.66,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1
+    },
+    {
+      "shot_number": 5,
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "People never ran, never",
+      "visual_description": "Wide street shot as stiff, anxious citizens tiptoe slowly past each other protecting their counters.",
+      "characters": [
+        "Ethan",
+        "Lily"
+      ],
+      "character_expressions": {
+        "Ethan": "suspicious",
+        "Lily": "smiling"
+      },
+      "character_actions": {
+        "Ethan": "walk",
+        "Lily": "walk"
+      },
+      "environment": "residential_street",
+      "props": [
+        "wrist_counter",
+        "mailbox"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "pull_back",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "tick_tock"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.421,
+      "start_time_sec": 5.71,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2
+    },
+    {
+      "shot_number": 6,
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "danced, and never got excited.",
+      "visual_description": "Wide street shot as stiff, anxious citizens tiptoe slowly past each other protecting their counters. (Focus on action & reaction)",
+      "characters": [
+        "Ethan",
+        "Lily"
+      ],
+      "character_expressions": {
+        "Ethan": "suspicious",
+        "Lily": "smiling"
+      },
+      "character_actions": {
+        "Ethan": "walk",
+        "Lily": "walk"
+      },
+      "environment": "residential_street",
+      "props": [
+        "wrist_counter",
+        "mailbox"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.421,
+      "start_time_sec": 7.14,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2
+    },
+    {
+      "shot_number": 7,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Even falling in love",
+      "visual_description": "Two-shot in the park as Ethan keeps Lily calm, checking her glowing wrist band carefully.",
+      "characters": [
+        "Ethan",
+        "Lily"
+      ],
+      "character_expressions": {
+        "Ethan": "confused",
+        "Lily": "sad"
+      },
+      "character_actions": {
+        "Ethan": "stand",
+        "Lily": "stand"
+      },
+      "environment": "park",
+      "props": [
+        "wrist_counter"
+      ],
+      "camera_angle": "over_shoulder",
+      "camera_movement": "pan_across",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "heartbeat"
+      ],
+      "music_mood": "sad",
+      "duration_sec": 1.341,
+      "start_time_sec": 8.56,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 8,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "was dangerous. Because every",
+      "visual_description": "Two-shot in the park as Ethan keeps Lily calm, checking her glowing wrist band carefully. (Focus on action & reaction)",
+      "characters": [
+        "Ethan",
+        "Lily"
+      ],
+      "character_expressions": {
+        "Ethan": "confused",
+        "Lily": "sad"
+      },
+      "character_actions": {
+        "Ethan": "stand",
+        "Lily": "stand"
+      },
+      "environment": "park",
+      "props": [
+        "wrist_counter"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "sad",
+      "duration_sec": 1.341,
+      "start_time_sec": 9.9,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 9,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "emotion wasted precious heartbeats.",
+      "visual_description": "Two-shot in the park as Ethan keeps Lily calm, checking her glowing wrist band carefully. (Cutaway to key prop & environment)",
+      "characters": [
+        "Ethan",
+        "Lily"
+      ],
+      "character_expressions": {
+        "Ethan": "confused",
+        "Lily": "sad"
+      },
+      "character_actions": {
+        "Ethan": "stand",
+        "Lily": "stand"
+      },
+      "environment": "park",
+      "props": [
+        "wrist_counter"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "sad",
+      "duration_sec": 1.341,
+      "start_time_sec": 11.24,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 10,
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "But my little sister had a problem.",
+      "visual_description": "Inside the clinic room, Lily sits weakly beside a glowing hospital monitor while Ethan rushes to her side.",
+      "characters": [
+        "Lily",
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Lily": "sad",
+        "Ethan": "scared"
+      },
+      "character_actions": {
+        "Lily": "sit",
+        "Ethan": "run"
+      },
+      "environment": "hospital",
+      "props": [
+        "bed",
+        "heartbeat_monitor"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_right",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "alarm_beep"
+      ],
+      "music_mood": "sad",
+      "duration_sec": 1.519,
+      "start_time_sec": 12.58,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2
+    },
+    {
+      "shot_number": 11,
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "She was born with a weak heart,",
+      "visual_description": "Inside the clinic room, Lily sits weakly beside a glowing hospital monitor while Ethan rushes to her side. (Focus on action & reaction)",
+      "characters": [
+        "Lily",
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Lily": "sad",
+        "Ethan": "scared"
+      },
+      "character_actions": {
+        "Lily": "sit",
+        "Ethan": "run"
+      },
+      "environment": "hospital",
+      "props": [
+        "bed",
+        "heartbeat_monitor"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "sad",
+      "duration_sec": 1.519,
+      "start_time_sec": 14.1,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2
+    },
+    {
+      "shot_number": 12,
+      "line_number": 6,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "and her heartbeat counter",
+      "visual_description": "Low-angle tense framing as the red heartbeat monitor flashes rapidly beside Lily's wrist.",
+      "characters": [
+        "Lily",
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Lily": "crying",
+        "Ethan": "scared"
+      },
+      "character_actions": {
+        "Lily": "react_sad",
+        "Ethan": "react_shock"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor_zero",
+        "bed"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "whip_tilt",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "heartbeat"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.092,
+      "start_time_sec": 15.62,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 13,
+      "line_number": 6,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "was dropping twice as",
+      "visual_description": "Low-angle tense framing as the red heartbeat monitor flashes rapidly beside Lily's wrist. (Focus on action & reaction)",
+      "characters": [
+        "Lily",
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Lily": "crying",
+        "Ethan": "scared"
+      },
+      "character_actions": {
+        "Lily": "react_sad",
+        "Ethan": "react_shock"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor_zero",
+        "bed"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.092,
+      "start_time_sec": 16.71,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 14,
+      "line_number": 6,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "fast as everyone else's.",
+      "visual_description": "Low-angle tense framing as the red heartbeat monitor flashes rapidly beside Lily's wrist. (Cutaway to key prop & environment)",
+      "characters": [
+        "Lily",
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Lily": "crying",
+        "Ethan": "scared"
+      },
+      "character_actions": {
+        "Lily": "react_sad",
+        "Ethan": "react_shock"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor_zero",
+        "bed"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.092,
+      "start_time_sec": 17.8,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 15,
+      "line_number": 7,
+      "beat": "PRICE",
+      "narration_text": "Doctors said she had only one day left.",
+      "visual_description": "Dr. Thorne stands grimly in front of the clinic monitor shaking his head while Ethan stares in disbelief.",
+      "characters": [
+        "Doctor",
+        "Ethan",
+        "Lily"
+      ],
+      "character_expressions": {
+        "Doctor": "sad",
+        "Ethan": "scared",
+        "Lily": "crying"
+      },
+      "character_actions": {
+        "Doctor": "stand",
+        "Ethan": "react_shock",
+        "Lily": "sit"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor_zero",
+        "bed"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_left",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "gasp_sting"
+      ],
+      "music_mood": "sad",
+      "duration_sec": 1.776,
+      "start_time_sec": 18.89,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1
+    },
+    {
+      "shot_number": 16,
+      "line_number": 8,
+      "beat": "PRICE",
+      "narration_text": "I begged them to save",
+      "visual_description": "Close-up of Ethan pleading desperately as Dr. Thorne turns away coldly.",
+      "characters": [
+        "Ethan",
+        "Doctor"
+      ],
+      "character_expressions": {
+        "Ethan": "crying",
+        "Doctor": "suspicious"
+      },
+      "character_actions": {
+        "Ethan": "point",
+        "Doctor": "turn"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "orbit_right",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "suspense_riser"
+      ],
+      "music_mood": "sad",
+      "duration_sec": 1.139,
+      "start_time_sec": 20.67,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 17,
+      "line_number": 8,
+      "beat": "PRICE",
+      "narration_text": "her, but they said there",
+      "visual_description": "Close-up of Ethan pleading desperately as Dr. Thorne turns away coldly. (Focus on action & reaction)",
+      "characters": [
+        "Ethan",
+        "Doctor"
+      ],
+      "character_expressions": {
+        "Ethan": "crying",
+        "Doctor": "suspicious"
+      },
+      "character_actions": {
+        "Ethan": "point",
+        "Doctor": "turn"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "sad",
+      "duration_sec": 1.139,
+      "start_time_sec": 21.81,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 18,
+      "line_number": 8,
+      "beat": "PRICE",
+      "narration_text": "was nothing they could do.",
+      "visual_description": "Close-up of Ethan pleading desperately as Dr. Thorne turns away coldly. (Cutaway to key prop & environment)",
+      "characters": [
+        "Ethan",
+        "Doctor"
+      ],
+      "character_expressions": {
+        "Ethan": "crying",
+        "Doctor": "suspicious"
+      },
+      "character_actions": {
+        "Ethan": "point",
+        "Doctor": "turn"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "sad",
+      "duration_sec": 1.139,
+      "start_time_sec": 22.95,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 19,
+      "line_number": 9,
+      "beat": "DARK_SECRET",
+      "narration_text": "Then I discovered something hidden",
+      "visual_description": "Ethan slips into the shadowy secret archive room and opens the glowing ancient law book.",
+      "characters": [
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Ethan": "surprised"
+      },
+      "character_actions": {
+        "Ethan": "pickup"
+      },
+      "environment": "secret_room",
+      "props": [
+        "archive_book",
+        "spotlight"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "page_flip"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.395,
+      "start_time_sec": 24.09,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2
+    },
+    {
+      "shot_number": 20,
+      "line_number": 9,
+      "beat": "DARK_SECRET",
+      "narration_text": "in the town's oldest records.",
+      "visual_description": "Ethan slips into the shadowy secret archive room and opens the glowing ancient law book. (Focus on action & reaction)",
+      "characters": [
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Ethan": "surprised"
+      },
+      "character_actions": {
+        "Ethan": "pickup"
+      },
+      "environment": "secret_room",
+      "props": [
+        "archive_book",
+        "spotlight"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.395,
+      "start_time_sec": 25.48,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2
+    },
+    {
+      "shot_number": 21,
+      "line_number": 10,
+      "beat": "DARK_SECRET",
+      "narration_text": "The law said everyone gets one million",
+      "visual_description": "Dramatic low-angle push-in as Ethan points excitedly at the exact loophole line in the town charter!",
+      "characters": [
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Ethan": "happy"
+      },
+      "character_actions": {
+        "Ethan": "point"
+      },
+      "environment": "secret_room",
+      "props": [
+        "archive_book",
+        "wrist_counter"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "orbit_left",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "lightbulb_ding"
+      ],
+      "music_mood": "clever",
+      "duration_sec": 1.813,
+      "start_time_sec": 26.88,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 22,
+      "line_number": 10,
+      "beat": "DARK_SECRET",
+      "narration_text": "heartbeats\u2026 but it never said those heartbeats",
+      "visual_description": "Dramatic low-angle push-in as Ethan points excitedly at the exact loophole line in the town charter! (Focus on action & reaction)",
+      "characters": [
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Ethan": "happy"
+      },
+      "character_actions": {
+        "Ethan": "point"
+      },
+      "environment": "secret_room",
+      "props": [
+        "archive_book",
+        "wrist_counter"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "clever",
+      "duration_sec": 1.813,
+      "start_time_sec": 28.69,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 23,
+      "line_number": 10,
+      "beat": "DARK_SECRET",
+      "narration_text": "had to belong to only one person.",
+      "visual_description": "Dramatic low-angle push-in as Ethan points excitedly at the exact loophole line in the town charter! (Cutaway to key prop & environment)",
+      "characters": [
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Ethan": "happy"
+      },
+      "character_actions": {
+        "Ethan": "point"
+      },
+      "environment": "secret_room",
+      "props": [
+        "archive_book",
+        "wrist_counter"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "clever",
+      "duration_sec": 1.813,
+      "start_time_sec": 30.5,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 24,
+      "line_number": 11,
+      "beat": "LOOPHOLE",
+      "narration_text": "I held my sister's hand",
+      "visual_description": "Ethan dashes back beside Lily's hospital bed, reaching out to hold her hand tightly.",
+      "characters": [
+        "Ethan",
+        "Lily"
+      ],
+      "character_expressions": {
+        "Ethan": "smiling",
+        "Lily": "scared"
+      },
+      "character_actions": {
+        "Ethan": "hold_hands",
+        "Lily": "hold_hands"
+      },
+      "environment": "hospital",
+      "props": [
+        "bed",
+        "heartbeat_monitor"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "whip_tilt",
+      "lighting": "warm_interior",
+      "sound_effects": [
+        "power_up_chime"
+      ],
+      "music_mood": "climax",
+      "duration_sec": 1.361,
+      "start_time_sec": 32.31,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2
+    },
+    {
+      "shot_number": 25,
+      "line_number": 11,
+      "beat": "LOOPHOLE",
+      "narration_text": "and connected our heartbeat counters.",
+      "visual_description": "Ethan dashes back beside Lily's hospital bed, reaching out to hold her hand tightly. (Focus on action & reaction)",
+      "characters": [
+        "Ethan",
+        "Lily"
+      ],
+      "character_expressions": {
+        "Ethan": "smiling",
+        "Lily": "scared"
+      },
+      "character_actions": {
+        "Ethan": "hold_hands",
+        "Lily": "hold_hands"
+      },
+      "environment": "hospital",
+      "props": [
+        "bed",
+        "heartbeat_monitor"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "climax",
+      "duration_sec": 1.361,
+      "start_time_sec": 33.68,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2
+    },
+    {
+      "shot_number": 26,
+      "line_number": 12,
+      "beat": "LOOPHOLE",
+      "narration_text": "I gave her half of mine.",
+      "visual_description": "Close two-shot as glowing cyan energy transfers between Ethan and Lily's wrists!",
+      "characters": [
+        "Ethan",
+        "Lily"
+      ],
+      "character_expressions": {
+        "Ethan": "happy",
+        "Lily": "surprised"
+      },
+      "character_actions": {
+        "Ethan": "hold_hands",
+        "Lily": "hold_hands"
+      },
+      "environment": "hospital",
+      "props": [
+        "wrist_counter",
+        "heartbeat_monitor"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "pan_across",
+      "lighting": "warm_interior",
+      "sound_effects": [
+        "sparkle_chime"
+      ],
+      "music_mood": "warm",
+      "duration_sec": 1.307,
+      "start_time_sec": 35.04,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1
+    },
+    {
+      "shot_number": 27,
+      "line_number": 13,
+      "beat": "SAVE",
+      "narration_text": "Her counter started",
+      "visual_description": "Lily jumps up happily smiling as the hospital monitor turns bright green!",
+      "characters": [
+        "Lily",
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Lily": "happy",
+        "Ethan": "smiling"
+      },
+      "character_actions": {
+        "Lily": "react_happy",
+        "Ethan": "stand"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor",
+        "bed"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_left",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "soft_chime"
+      ],
+      "music_mood": "warm",
+      "duration_sec": 1.085,
+      "start_time_sec": 36.34,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2
+    },
+    {
+      "shot_number": 28,
+      "line_number": 13,
+      "beat": "SAVE",
+      "narration_text": "rising. She was saved.",
+      "visual_description": "Lily jumps up happily smiling as the hospital monitor turns bright green! (Focus on action & reaction)",
+      "characters": [
+        "Lily",
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Lily": "happy",
+        "Ethan": "smiling"
+      },
+      "character_actions": {
+        "Lily": "react_happy",
+        "Ethan": "stand"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor",
+        "bed"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "warm",
+      "duration_sec": 1.085,
+      "start_time_sec": 37.43,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2
+    },
+    {
+      "shot_number": 29,
+      "line_number": 14,
+      "beat": "SAVE",
+      "narration_text": "But then I looked",
+      "visual_description": "Sudden shocking zoom onto Ethan looking down in quiet peace as the monitor beside him flashes ZERO.",
+      "characters": [
+        "Ethan",
+        "Lily"
+      ],
+      "character_expressions": {
+        "Ethan": "sad",
+        "Lily": "scared"
+      },
+      "character_actions": {
+        "Ethan": "react_sad",
+        "Lily": "react_shock"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor_zero"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "pull_back",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "sad",
+      "duration_sec": 1.131,
+      "start_time_sec": 38.51,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 30,
+      "line_number": 14,
+      "beat": "SAVE",
+      "narration_text": "at my own wrist.",
+      "visual_description": "Sudden shocking zoom onto Ethan looking down in quiet peace as the monitor beside him flashes ZERO. (Focus on action & reaction)",
+      "characters": [
+        "Ethan",
+        "Lily"
+      ],
+      "character_expressions": {
+        "Ethan": "sad",
+        "Lily": "scared"
+      },
+      "character_actions": {
+        "Ethan": "react_sad",
+        "Lily": "react_shock"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor_zero"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "sad",
+      "duration_sec": 1.131,
+      "start_time_sec": 39.64,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 31,
+      "line_number": 14,
+      "beat": "SAVE",
+      "narration_text": "My counter read\u2026 ZERO.",
+      "visual_description": "Sudden shocking zoom onto Ethan looking down in quiet peace as the monitor beside him flashes ZERO. (Cutaway to key prop & environment)",
+      "characters": [
+        "Ethan",
+        "Lily"
+      ],
+      "character_expressions": {
+        "Ethan": "sad",
+        "Lily": "scared"
+      },
+      "character_actions": {
+        "Ethan": "react_sad",
+        "Lily": "react_shock"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor_zero"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "sad",
+      "duration_sec": 1.131,
+      "start_time_sec": 40.78,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 32,
+      "line_number": 15,
+      "beat": "SAVE",
+      "narration_text": "And for the first time in",
+      "visual_description": "Emotional final pullback in golden light as Lily hugs/stands beside Ethan peacefully.",
+      "characters": [
+        "Lily",
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Lily": "crying",
+        "Ethan": "smiling"
+      },
+      "character_actions": {
+        "Lily": "react_sad",
+        "Ethan": "wave"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor",
+        "bed"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "orbit_left",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "heartbeat"
+      ],
+      "music_mood": "warm",
+      "duration_sec": 1.238,
+      "start_time_sec": 41.91,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 33,
+      "line_number": 15,
+      "beat": "SAVE",
+      "narration_text": "my life, I heard my sister's",
+      "visual_description": "Emotional final pullback in golden light as Lily hugs/stands beside Ethan peacefully. (Focus on action & reaction)",
+      "characters": [
+        "Lily",
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Lily": "crying",
+        "Ethan": "smiling"
+      },
+      "character_actions": {
+        "Lily": "react_sad",
+        "Ethan": "wave"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor",
+        "bed"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "warm",
+      "duration_sec": 1.238,
+      "start_time_sec": 43.14,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3
+    },
+    {
+      "shot_number": 34,
+      "line_number": 15,
+      "beat": "SAVE",
+      "narration_text": "heart beating for both of us.",
+      "visual_description": "Emotional final pullback in golden light as Lily hugs/stands beside Ethan peacefully. (Cutaway to key prop & environment)",
+      "characters": [
+        "Lily",
+        "Ethan"
+      ],
+      "character_expressions": {
+        "Lily": "crying",
+        "Ethan": "smiling"
+      },
+      "character_actions": {
+        "Lily": "react_sad",
+        "Ethan": "wave"
+      },
+      "environment": "hospital",
+      "props": [
+        "heartbeat_monitor",
+        "bed"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_across",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "warm",
+      "duration_sec": 1.238,
+      "start_time_sec": 44.38,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3
+    }
+  ]
+}

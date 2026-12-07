@@ -1,0 +1,16 @@
+{
+  "asset_id": "hospital",
+  "category": "environment",
+  "style": "roblox_blocky",
+  "blend_path": null,
+  "json_path": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\Roblox-Story-Studio\\assets\\environments\\hospital.json",
+  "dimensions_m": [
+    24.0,
+    24.0,
+    8.0
+  ],
+  "tags": [
+    "auto_generated",
+    "one_million_heartbeats"
+  ]
+}

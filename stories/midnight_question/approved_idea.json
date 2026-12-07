@@ -1,0 +1,53 @@
+{
+  "story_id": "midnight_question",
+  "approved": true,
+  "idea": {
+    "idea_id": "midnight_question",
+    "story_title": "In This Town, A Monster Calls Your Name Every Midnight",
+    "town_name": "Shadowbrook",
+    "strange_rule": "Every midnight, a towering Shadow Monster calls one person outside and asks one question\u2014answer wrong, and you vanish.",
+    "rule_exact_wording": "Tell me what happens to you in the next ten seconds. If your answer comes true, you go free; if it is false, you vanish into the dark.",
+    "rule_explanation": "Every night before twelve, families lock their doors and stay silent while hoping the monster never shouts their name.",
+    "consequences": "Guess wrong or lie, and the Shadow Monster drags you into the dark forever.",
+    "protagonist": "Noah, a sharp-thinking teenager in a bright yellow hoodie",
+    "affected_person": "Leo, Noah's vanished best friend (and Noah himself when called out)",
+    "antagonist": "Monster, the towering crimson-eyed Shadow Monster",
+    "emotional_conflict": "After Leo vanished last month, the Shadow Monster stops outside Noah's porch and booms Noah's name across the street.",
+    "hidden_secret": "The town gate charter proves the Shadow Monster is strictly rule-bound\u2014it cannot break the logic of its own question.",
+    "clever_loophole": "When asked what will happen in the next ten seconds, Noah answers: 'You are going to take me into the shadows.' Taking him makes it TRUE so he must go free!",
+    "ending": "The Monster's logic crashes in a glowing red-and-blue paradox glitch, shattering into sparks and freeing Leo and everyone else forever.",
+    "opening_narration_hook": "In Shadowbrook, a giant monster walks the street every midnight, calls out your name, and asks you one question.",
+    "loophole_keywords": [
+      "true",
+      "free",
+      "shadows",
+      "law",
+      "rule"
+    ],
+    "environments": [
+      "residential_street",
+      "house",
+      "town_hall"
+    ],
+    "props": [
+      "rule_sign",
+      "charter_stone",
+      "spotlight",
+      "mailbox",
+      "glitch_sparks"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 9,
+      "loophole_creativity": 10,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 69,
+      "average_score": 9.86
+    },
+    "rank": 1,
+    "recommended": true
+  }
+}

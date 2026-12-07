@@ -1,0 +1,61 @@
+{
+  "story_id": "lucky_toffee",
+  "approved": true,
+  "idea": {
+    "idea_id": "lucky_toffee",
+    "story_title": "In This Town, One Toffee Makes You The Luckiest Person Alive",
+    "town_name": "Luckford",
+    "strange_rule": "One magical golden toffee makes you the luckiest person alive\u2014but only for one hour.",
+    "rule_exact_wording": "Eat this golden toffee, and nothing bad will happen to you for sixty minutes.",
+    "rule_explanation": "For sixty minutes, cars miss you, money falls into your hands, and every game turns into a jackpot.",
+    "consequences": "The toffee doesn't stop bad luck\u2014it transfers all your bad luck onto everyone standing around you.",
+    "protagonist": "Alex, a poor teenager in a bright cyan hoodie",
+    "affected_person": "Bystander, an innocent neighbor standing behind Alex",
+    "antagonist": "Stranger, a mysterious dark-coated figure offering another golden toffee",
+    "emotional_conflict": "As Alex's sixty minutes run down to two minutes, his invincible streak turns deadly for those around him.",
+    "hidden_secret": "The golden toffee never erases bad luck\u2014it redirects every disaster onto the people behind you.",
+    "clever_loophole": "HORROR_TWIST: A falling billboard misses Alex by inches and crushes the bystander behind him right before his watch hits 00:00.",
+    "ending": "His watch hits 00:00 and a smiling stranger offers him another golden toffee: Want to be lucky too?",
+    "opening_narration_hook": "In this town, there is one magical toffee that makes you the luckiest person alive\u2026 but only for one hour.",
+    "loophole_keywords": [
+      "toffee",
+      "luck",
+      "sixty",
+      "minutes",
+      "lucky"
+    ],
+    "environments": [
+      "residential_street",
+      "park",
+      "rooftop_pool",
+      "casino"
+    ],
+    "props": [
+      "rule_sign",
+      "golden_toffee",
+      "mysterious_note",
+      "wallet_money",
+      "lottery_ticket",
+      "heart_prop",
+      "slot_machine",
+      "lucky_watch",
+      "falling_billboard",
+      "billboard_crash",
+      "bad_luck_waves",
+      "watch_zero"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 9,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 69,
+      "average_score": 9.86
+    },
+    "rank": 1,
+    "recommended": true
+  }
+}

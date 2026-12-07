@@ -1,0 +1,16 @@
+{
+  "asset_id": "night_shift_crate",
+  "category": "prop",
+  "style": "roblox_blocky",
+  "blend_path": null,
+  "json_path": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\Roblox-Story-Studio\\assets\\props\\night_shift_crate.json",
+  "dimensions_m": [
+    1.2,
+    1.2,
+    1.2
+  ],
+  "tags": [
+    "story_specific",
+    "detached_shadow"
+  ]
+}

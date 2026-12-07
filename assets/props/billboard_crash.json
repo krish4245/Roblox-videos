@@ -1,0 +1,16 @@
+{
+  "asset_id": "billboard_crash",
+  "category": "prop",
+  "style": "roblox_blocky",
+  "blend_path": null,
+  "json_path": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\Roblox-Story-Studio\\assets\\props\\billboard_crash.json",
+  "dimensions_m": [
+    1.2,
+    1.2,
+    1.2
+  ],
+  "tags": [
+    "story_specific",
+    "lucky_toffee"
+  ]
+}

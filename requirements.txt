@@ -1,0 +1,13 @@
+# Roblox Story Studio - Python Dependencies
+# Install inside an isolated virtual environment (.venv):
+#   python -m venv .venv
+#   .venv\Scripts\Activate.ps1
+#   pip install -r requirements.txt
+
+PyYAML>=6.0.1
+Pillow>=10.3.0
+edge-tts>=6.1.12
+pyttsx3>=2.90
+pytest>=8.2.0
+python-dotenv>=1.0.1
+requests>=2.32.0

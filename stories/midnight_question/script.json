@@ -1,0 +1,398 @@
+{
+  "story_id": "midnight_question",
+  "idea": {
+    "idea_id": "midnight_question",
+    "story_title": "In This Town, A Monster Calls Your Name Every Midnight",
+    "town_name": "Shadowbrook",
+    "strange_rule": "Every midnight, a towering Shadow Monster calls one person outside and asks one question\u2014answer wrong, and you vanish.",
+    "rule_exact_wording": "Tell me what happens to you in the next ten seconds. If your answer comes true, you go free; if it is false, you vanish into the dark.",
+    "rule_explanation": "Every night before twelve, families lock their doors and stay silent while hoping the monster never shouts their name.",
+    "consequences": "Guess wrong or lie, and the Shadow Monster drags you into the dark forever.",
+    "protagonist": "Noah, a sharp-thinking teenager in a bright yellow hoodie",
+    "affected_person": "Leo, Noah's vanished best friend (and Noah himself when called out)",
+    "antagonist": "Monster, the towering crimson-eyed Shadow Monster",
+    "emotional_conflict": "After Leo vanished last month, the Shadow Monster stops outside Noah's porch and booms Noah's name across the street.",
+    "hidden_secret": "The town gate charter proves the Shadow Monster is strictly rule-bound\u2014it cannot break the logic of its own question.",
+    "clever_loophole": "When asked what will happen in the next ten seconds, Noah answers: 'You are going to take me into the shadows.' Taking him makes it TRUE so he must go free!",
+    "ending": "The Monster's logic crashes in a glowing red-and-blue paradox glitch, shattering into sparks and freeing Leo and everyone else forever.",
+    "opening_narration_hook": "In Shadowbrook, a giant monster walks the street every midnight, calls out your name, and asks you one question.",
+    "loophole_keywords": [
+      "true",
+      "free",
+      "shadows",
+      "law",
+      "rule"
+    ],
+    "environments": [
+      "residential_street",
+      "house",
+      "town_hall"
+    ],
+    "props": [
+      "rule_sign",
+      "charter_stone",
+      "spotlight",
+      "mailbox",
+      "glitch_sparks"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 9,
+      "loophole_creativity": 10,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 69,
+      "average_score": 9.86
+    },
+    "rank": 1,
+    "recommended": true
+  },
+  "lines": [
+    {
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In Shadowbrook, a giant monster walks the street every midnight, calls out your name, and asks you one question.",
+      "visual_instruction": "Player-camera opening on Noah in front of the glowing rule sign as the towering Shadow Monster looms behind.",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "expressions": {
+        "Noah": "scared",
+        "Monster": "angry"
+      },
+      "actions": {
+        "Noah": "point",
+        "Monster": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "spotlight"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "impact_boom",
+      "music_mood": "suspense",
+      "estimated_duration_sec": 5.14
+    },
+    {
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "If your answer comes true, you walk free. If you lie or guess wrong, you vanish forever.",
+      "visual_instruction": "Low-angle shot looking up at the carved charter stone while red streetlights glow.",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "expressions": {
+        "Noah": "suspicious",
+        "Monster": "angry"
+      },
+      "actions": {
+        "Noah": "stand",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone",
+        "spotlight"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "tick_tock",
+      "music_mood": "tense",
+      "estimated_duration_sec": 4.59
+    },
+    {
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Every night before twelve, families lock every window and hide in total silence.",
+      "visual_instruction": "Wide shot of Shadowbrook street at dusk as citizens hurry indoors and Noah bolts his porch.",
+      "characters": [
+        "Noah",
+        "Chloe"
+      ],
+      "expressions": {
+        "Noah": "scared",
+        "Chloe": "scared"
+      },
+      "actions": {
+        "Noah": "run",
+        "Chloe": "walk"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox",
+        "rule_sign"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "creak_door",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 3.51
+    },
+    {
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Last month, the monster called my best friend Leo onto his porch. He yelled, I will escape! And he disappeared in seconds.",
+      "visual_instruction": "Leo panicking in the street under red spotlight while the giant Monster steps forward.",
+      "characters": [
+        "Leo",
+        "Monster"
+      ],
+      "expressions": {
+        "Leo": "scared",
+        "Monster": "angry"
+      },
+      "actions": {
+        "Leo": "react_shock",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "spotlight",
+        "mailbox"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "gasp_sting",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 5.95
+    },
+    {
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Then tonight, the streetlights flickered out. Heavy footsteps stopped right outside my front door.",
+      "visual_instruction": "Inside the house, Noah and Chloe freeze in alarm as red shadows fall across the window.",
+      "characters": [
+        "Noah",
+        "Chloe"
+      ],
+      "expressions": {
+        "Noah": "scared",
+        "Chloe": "crying"
+      },
+      "actions": {
+        "Noah": "react_shock",
+        "Chloe": "react_sad"
+      },
+      "environment": "house",
+      "props": [
+        "table",
+        "chair"
+      ],
+      "camera_hint": "over_shoulder",
+      "sfx_hint": "footsteps_heavy",
+      "music_mood": "tense",
+      "estimated_duration_sec": 3.78
+    },
+    {
+      "line_number": 6,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Red eyes glowed through the fog, and a booming voice shouted my name across the street: NOAH!",
+      "visual_instruction": "Dramatic low-angle reveal of the towering Monster glaring straight down at Noah outside.",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "expressions": {
+        "Noah": "surprised",
+        "Monster": "angry"
+      },
+      "actions": {
+        "Noah": "react_shock",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "spotlight",
+        "charter_stone"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "alarm_beep",
+      "music_mood": "tense",
+      "estimated_duration_sec": 4.59
+    },
+    {
+      "line_number": 7,
+      "beat": "PRICE",
+      "narration_text": "My little sister cried behind the glass as I stepped out alone. Nobody had ever beaten the monster.",
+      "visual_instruction": "Close shot of Noah turning back toward Chloe before facing the street bravely.",
+      "characters": [
+        "Noah",
+        "Chloe"
+      ],
+      "expressions": {
+        "Noah": "sad",
+        "Chloe": "crying"
+      },
+      "actions": {
+        "Noah": "turn",
+        "Chloe": "react_sad"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "heartbeat",
+      "music_mood": "sad",
+      "estimated_duration_sec": 4.86
+    },
+    {
+      "line_number": 8,
+      "beat": "DARK_SECRET",
+      "narration_text": "Then I remembered the exact words carved on the town gate: the monster is bound by logic\u2014it cannot break its own rule.",
+      "visual_instruction": "Overhead shot of the glowing golden charter stone reading TRUE = FREE, FALSE = VANISH.",
+      "characters": [
+        "Noah"
+      ],
+      "expressions": {
+        "Noah": "surprised"
+      },
+      "actions": {
+        "Noah": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone",
+        "spotlight"
+      ],
+      "camera_hint": "top_down_clue",
+      "sfx_hint": "lightbulb_ding",
+      "music_mood": "clever",
+      "estimated_duration_sec": 5.95
+    },
+    {
+      "line_number": 9,
+      "beat": "LOOPHOLE",
+      "narration_text": "The monster leaned down and roared: Tell me, Noah! What happens to you in the next ten seconds?",
+      "visual_instruction": "Three-quarter face-off as the giant Monster towers over Noah waiting for his answer.",
+      "characters": [
+        "Noah",
+        "Monster"
+      ],
+      "expressions": {
+        "Noah": "smiling",
+        "Monster": "angry"
+      },
+      "actions": {
+        "Noah": "stand",
+        "Monster": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone",
+        "spotlight"
+      ],
+      "camera_hint": "over_shoulder",
+      "sfx_hint": "suspense_riser",
+      "music_mood": "climax",
+      "estimated_duration_sec": 4.86
+    },
+    {
+      "line_number": 10,
+      "beat": "LOOPHOLE",
+      "narration_text": "I looked straight into its glowing red eyes and smiled. You are going to take me into the shadows.",
+      "visual_instruction": "Confident close-up of Noah smirking calmly right into the camera line.",
+      "characters": [
+        "Noah"
+      ],
+      "expressions": {
+        "Noah": "smiling"
+      },
+      "actions": {
+        "Noah": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "charter_stone"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "sparkle_chime",
+      "music_mood": "clever",
+      "estimated_duration_sec": 5.14
+    },
+    {
+      "line_number": 11,
+      "beat": "SAVE",
+      "narration_text": "Wait. If it took me, my answer was TRUE\u2014so by its own law, it had to set me free!",
+      "visual_instruction": "The Monster jerks back in confusion as blue and red glitch sparks erupt around it!",
+      "characters": [
+        "Monster",
+        "Noah"
+      ],
+      "expressions": {
+        "Monster": "confused",
+        "Noah": "happy"
+      },
+      "actions": {
+        "Monster": "react_shock",
+        "Noah": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "glitch_sparks",
+        "charter_stone"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "power_up_chime",
+      "music_mood": "triumphant",
+      "estimated_duration_sec": 5.14
+    },
+    {
+      "line_number": 12,
+      "beat": "SAVE",
+      "narration_text": "The monster glitched into glowing sparks, shattered on the street, and freed Leo and everyone else forever!",
+      "visual_instruction": "Golden dawn victory as Noah, Leo, and Chloe cheer together in Shadowbrook square!",
+      "characters": [
+        "Noah",
+        "Leo",
+        "Chloe"
+      ],
+      "expressions": {
+        "Noah": "happy",
+        "Leo": "happy",
+        "Chloe": "happy"
+      },
+      "actions": {
+        "Noah": "react_happy",
+        "Leo": "react_happy",
+        "Chloe": "wave"
+      },
+      "environment": "residential_street",
+      "props": [
+        "glitch_sparks",
+        "rule_sign"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "victory_fanfare",
+      "music_mood": "triumphant",
+      "estimated_duration_sec": 4.59
+    }
+  ],
+  "total_words": 215,
+  "estimated_duration_sec": 58.1,
+  "validation_report": {
+    "valid": true,
+    "beats_found": [
+      "RULE",
+      "NORMAL_LIFE",
+      "PERSONAL_STAKES",
+      "PRICE",
+      "DARK_SECRET",
+      "LOOPHOLE",
+      "SAVE"
+    ],
+    "missing_beats": [],
+    "matched_loophole_keywords": [
+      "true",
+      "free",
+      "shadows",
+      "law"
+    ],
+    "total_words": 215,
+    "estimated_duration_sec": 58.1,
+    "issues": []
+  },
+  "approved": true
+}

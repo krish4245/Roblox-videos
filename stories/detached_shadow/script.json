@@ -1,0 +1,528 @@
+{
+  "story_id": "detached_shadow",
+  "idea": {
+    "idea_id": "detached_shadow",
+    "story_title": "In This Town, You Can Detach Your Shadow",
+    "town_name": "Shadehaven",
+    "strange_rule": "You can detach your shadow and make it do all your work\u2014never leave it detached for more than twenty four hours.",
+    "rule_exact_wording": "Detach your shadow to do your work, but never leave it detached for more than twenty four hours.",
+    "rule_explanation": "Everyone in town used their shadows as free workers to clean houses, go to school, work night shifts, and do homework.",
+    "consequences": "Leave a shadow detached past twenty four hours and it claims your body while turning you into someone else's shadow.",
+    "protagonist": "Alex, a lazy teenager in a bright hoodie",
+    "affected_person": "Citizen, a town neighbor whose shadow sweeps the street",
+    "antagonist": "Shadow, Alex's overworked pitch-black shadow with glowing eyes",
+    "emotional_conflict": "Alex gets greedy and sends his shadow to work for twenty three hours straight until it refuses to reconnect.",
+    "hidden_secret": "At the twenty fourth hour, a detached shadow can steal its owner's physical body in the sunlight.",
+    "clever_loophole": "HORROR_TWIST: Alex loses his feet, hands, and body color while his shadow steps into the sunlight and claims his body.",
+    "ending": "The shadow steps into the sunlight with Alex's body while Alex becomes someone else's shadow.",
+    "opening_narration_hook": "In this town, you can detach your shadow and make it do all your work.",
+    "loophole_keywords": [
+      "shadow",
+      "twenty",
+      "four",
+      "hours",
+      "body"
+    ],
+    "environments": [
+      "residential_street",
+      "house",
+      "warehouse",
+      "school"
+    ],
+    "props": [
+      "rule_sign",
+      "shadow_clock",
+      "broom",
+      "homework_desk",
+      "night_shift_crate",
+      "clock_23h",
+      "sunlight_spot"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 9,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 69,
+      "average_score": 9.86
+    },
+    "rank": 1,
+    "recommended": true
+  },
+  "lines": [
+    {
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In this town, you can detach your shadow and make it do all your work.",
+      "visual_instruction": "Vibrant sunny street as Alex points smugly at his detached Shadow sweeping with an animated broom.",
+      "characters": [
+        "Alex",
+        "Shadow"
+      ],
+      "expressions": {
+        "Alex": "happy",
+        "Shadow": "suspicious"
+      },
+      "actions": {
+        "Alex": "point",
+        "Shadow": "sweep"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "broom"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "whoosh",
+      "music_mood": "suspense",
+      "estimated_duration_sec": 4.17,
+      "env_actions": [],
+      "body_states": {
+        "Shadow": "shadow_entity"
+      }
+    },
+    {
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "But there is one rule\u2026 Never leave it detached for more than twenty four hours.",
+      "visual_instruction": "Dramatic low-angle push onto the glowing 24-hour shadow clock beside the town rule sign.",
+      "characters": [
+        "Alex",
+        "Shadow"
+      ],
+      "expressions": {
+        "Alex": "surprised",
+        "Shadow": "angry"
+      },
+      "actions": {
+        "Alex": "react_shock",
+        "Shadow": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "shadow_clock",
+        "rule_sign"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "impact_boom",
+      "music_mood": "tense",
+      "estimated_duration_sec": 4.17,
+      "env_actions": [],
+      "body_states": {
+        "Shadow": "shadow_entity"
+      }
+    },
+    {
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Everyone in town used their shadows as free workers. They cleaned houses, went to school, worked night shifts, and even did their homework.",
+      "visual_instruction": "Busy bright town street as Citizen walks past open house door while Shadow carries boxes and sweeps.",
+      "characters": [
+        "Citizen",
+        "Shadow"
+      ],
+      "expressions": {
+        "Citizen": "happy",
+        "Shadow": "sad"
+      },
+      "actions": {
+        "Citizen": "wave",
+        "Shadow": "carry_box"
+      },
+      "environment": "residential_street",
+      "props": [
+        "broom",
+        "homework_desk"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "footsteps_fast",
+      "music_mood": "playful",
+      "estimated_duration_sec": 6.39,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {
+        "Shadow": "shadow_entity"
+      }
+    },
+    {
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "One day, a lazy boy named Alex detached his shadow and made it do everything.",
+      "visual_instruction": "Inside Alex's colorful bedroom: Alex chills in his scooting chair while Shadow closes the sliding window and opens the desk drawer.",
+      "characters": [
+        "Alex",
+        "Shadow"
+      ],
+      "expressions": {
+        "Alex": "smiling",
+        "Shadow": "sad"
+      },
+      "actions": {
+        "Alex": "sit",
+        "Shadow": "close_window"
+      },
+      "environment": "house",
+      "props": [
+        "homework_desk",
+        "broom"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "comedy_pop",
+      "music_mood": "quirky",
+      "estimated_duration_sec": 4.17,
+      "env_actions": [
+        "window_close",
+        "drawer_open",
+        "chair_scoot"
+      ],
+      "body_states": {
+        "Shadow": "shadow_entity"
+      }
+    },
+    {
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "But Alex got greedy. He sent his shadow to work for twenty three hours straight.",
+      "visual_instruction": "Dusk warehouse shift under flickering hazard lights as exhausted Shadow hauls crates beneath the pulsing 23-hour clock.",
+      "characters": [
+        "Shadow",
+        "Alex"
+      ],
+      "expressions": {
+        "Shadow": "angry",
+        "Alex": "smiling"
+      },
+      "actions": {
+        "Shadow": "carry_box",
+        "Alex": "wave"
+      },
+      "environment": "warehouse",
+      "props": [
+        "night_shift_crate",
+        "clock_23h"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "tick_tock",
+      "music_mood": "tense",
+      "estimated_duration_sec": 4.17,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Shadow": "shadow_entity"
+      }
+    },
+    {
+      "line_number": 6,
+      "beat": "PRICE",
+      "narration_text": "When it finally returned, it refused to reconnect.",
+      "visual_instruction": "Inside dark flickering house: the hinged door slams shut as Shadow stands defiantly across from Alex.",
+      "characters": [
+        "Shadow",
+        "Alex"
+      ],
+      "expressions": {
+        "Shadow": "angry",
+        "Alex": "confused"
+      },
+      "actions": {
+        "Shadow": "reach_door",
+        "Alex": "stand"
+      },
+      "environment": "house",
+      "props": [
+        "clock_23h"
+      ],
+      "camera_hint": "over_shoulder",
+      "sfx_hint": "heavy_lock",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 2.22,
+      "env_actions": [
+        "door_slam",
+        "light_flicker"
+      ],
+      "body_states": {
+        "Shadow": "shadow_entity"
+      }
+    },
+    {
+      "line_number": 7,
+      "beat": "PRICE",
+      "narration_text": "Alex laughed and said, You do not get a choice. You are MY shadow!",
+      "visual_instruction": "Close-up on arrogant Alex pointing and laughing while lights flicker ominously behind him.",
+      "characters": [
+        "Alex",
+        "Shadow"
+      ],
+      "expressions": {
+        "Alex": "happy",
+        "Shadow": "angry"
+      },
+      "actions": {
+        "Alex": "point",
+        "Shadow": "stand"
+      },
+      "environment": "house",
+      "props": [
+        "clock_23h"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "suspense_riser",
+      "music_mood": "tense",
+      "estimated_duration_sec": 3.89,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Shadow": "shadow_entity"
+      }
+    },
+    {
+      "line_number": 8,
+      "beat": "DARK_SECRET",
+      "narration_text": "But the shadow slowly stood up, looked him in the eyes, and whispered\u2026 Not anymore.",
+      "visual_instruction": "Sudden snap zoom as the Shadow rises slowly from the floor, leans forward with glowing eyes and whispers.",
+      "characters": [
+        "Shadow",
+        "Alex"
+      ],
+      "expressions": {
+        "Shadow": "smiling",
+        "Alex": "scared"
+      },
+      "actions": {
+        "Shadow": "shadow_rise",
+        "Alex": "react_shock"
+      },
+      "environment": "house",
+      "props": [
+        "clock_23h"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "gasp_sting",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 4.17,
+      "env_actions": [
+        "light_flicker",
+        "light_off"
+      ],
+      "body_states": {
+        "Shadow": "shadow_entity"
+      }
+    },
+    {
+      "line_number": 9,
+      "beat": "LOOPHOLE",
+      "narration_text": "Alex suddenly noticed something terrifying. His feet were becoming transparent.",
+      "visual_instruction": "Handheld tense shot as Alex panics looking down while his legs visibly fade into ghostly transparency.",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "scared"
+      },
+      "actions": {
+        "Alex": "panic_look"
+      },
+      "environment": "house",
+      "props": [
+        "clock_23h"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "heartbeat",
+      "music_mood": "tense",
+      "estimated_duration_sec": 2.78,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Alex": "transparent_feet"
+      }
+    },
+    {
+      "line_number": 10,
+      "beat": "LOOPHOLE",
+      "narration_text": "His hands disappeared.",
+      "visual_instruction": "Dramatic close snap-zoom onto Alex screaming in terror as his hands fade and vanish.",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "surprised"
+      },
+      "actions": {
+        "Alex": "react_shock"
+      },
+      "environment": "house",
+      "props": [
+        "clock_23h"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "gasp_sting",
+      "music_mood": "climax",
+      "estimated_duration_sec": 1.8,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Alex": "no_hands"
+      }
+    },
+    {
+      "line_number": 11,
+      "beat": "LOOPHOLE",
+      "narration_text": "His entire body was turning black.",
+      "visual_instruction": "Tense low-angle shot as Alex's bright hoodie and skin gradually darken into pure pitch-black shadow.",
+      "characters": [
+        "Alex",
+        "Shadow"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Shadow": "smiling"
+      },
+      "actions": {
+        "Alex": "panic_look",
+        "Shadow": "whisper_lean"
+      },
+      "environment": "house",
+      "props": [
+        "clock_23h"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "impact_boom",
+      "music_mood": "climax",
+      "estimated_duration_sec": 1.8,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Alex": "turning_black",
+        "Shadow": "shadow_entity"
+      }
+    },
+    {
+      "line_number": 12,
+      "beat": "SAVE",
+      "narration_text": "The shadow stepped into the sunlight, smiled, and said: Thanks for giving me a body.",
+      "visual_instruction": "Golden sunlight pours through the open door as the Shadow walks into the bright beam wearing Alex's body and smiling!",
+      "characters": [
+        "Alex",
+        "Shadow"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Shadow": "happy"
+      },
+      "actions": {
+        "Alex": "react_sad",
+        "Shadow": "step_sunlight"
+      },
+      "environment": "house",
+      "props": [
+        "sunlight_spot"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "sparkle_chime",
+      "music_mood": "climax",
+      "estimated_duration_sec": 4.17,
+      "env_actions": [
+        "door_open",
+        "sunlight_beam"
+      ],
+      "body_states": {
+        "Alex": "shadow_entity",
+        "Shadow": "shadow_human"
+      }
+    },
+    {
+      "line_number": 13,
+      "beat": "SAVE",
+      "narration_text": "The next morning, everyone in town had a new shadow. Except Alex.",
+      "visual_instruction": "Bright sunny morning street with vibrant neighbors walking happily alongside their shadows\u2014while dark Alex watches in despair.",
+      "characters": [
+        "Citizen",
+        "Alex"
+      ],
+      "expressions": {
+        "Citizen": "happy",
+        "Alex": "sad"
+      },
+      "actions": {
+        "Citizen": "wave",
+        "Alex": "react_sad"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign",
+        "broom"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "heartbeat",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 3.33,
+      "env_actions": [],
+      "body_states": {
+        "Alex": "shadow_entity"
+      }
+    },
+    {
+      "line_number": 14,
+      "beat": "SAVE",
+      "narration_text": "Because now\u2026 Alex was someone else's shadow.",
+      "visual_instruction": "Final chilling pullback on pitch-black Alex forced to sweep behind Citizen in the bright town square.",
+      "characters": [
+        "Alex",
+        "Citizen"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Citizen": "smiling"
+      },
+      "actions": {
+        "Alex": "sweep",
+        "Citizen": "walk"
+      },
+      "environment": "residential_street",
+      "props": [
+        "broom",
+        "shadow_clock"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "impact_boom",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 1.94,
+      "env_actions": [],
+      "body_states": {
+        "Alex": "shadow_entity"
+      }
+    }
+  ],
+  "total_words": 173,
+  "estimated_duration_sec": 49.17,
+  "validation_report": {
+    "valid": true,
+    "beats_found": [
+      "RULE",
+      "NORMAL_LIFE",
+      "PERSONAL_STAKES",
+      "PRICE",
+      "DARK_SECRET",
+      "LOOPHOLE",
+      "SAVE"
+    ],
+    "missing_beats": [],
+    "matched_loophole_keywords": [
+      "shadow",
+      "body"
+    ],
+    "total_words": 173,
+    "estimated_duration_sec": 49.17,
+    "issues": []
+  },
+  "approved": true
+}

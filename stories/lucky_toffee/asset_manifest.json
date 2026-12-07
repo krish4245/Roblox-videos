@@ -1,0 +1,31 @@
+{
+  "story_id": "lucky_toffee",
+  "environments": [
+    "residential_street",
+    "park",
+    "rooftop_pool",
+    "casino"
+  ],
+  "props": [
+    "golden_toffee",
+    "rule_sign",
+    "mysterious_note",
+    "wallet_money",
+    "lottery_ticket",
+    "heart_prop",
+    "slot_machine",
+    "lucky_watch",
+    "falling_billboard",
+    "billboard_crash",
+    "bad_luck_waves",
+    "watch_zero"
+  ],
+  "characters": [
+    "Alex",
+    "Crush",
+    "Bystander",
+    "Stranger"
+  ],
+  "newly_generated_assets": [],
+  "missing_assets": []
+}

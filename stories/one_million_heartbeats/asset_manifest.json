@@ -1,0 +1,26 @@
+{
+  "story_id": "one_million_heartbeats",
+  "environments": [
+    "residential_street",
+    "park",
+    "hospital",
+    "secret_room"
+  ],
+  "props": [
+    "wrist_counter",
+    "rule_sign",
+    "mailbox",
+    "bed",
+    "heartbeat_monitor",
+    "heartbeat_monitor_zero",
+    "archive_book",
+    "spotlight"
+  ],
+  "characters": [
+    "Ethan",
+    "Lily",
+    "Doctor"
+  ],
+  "newly_generated_assets": [],
+  "missing_assets": []
+}

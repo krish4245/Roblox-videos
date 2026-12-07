@@ -1,0 +1,62 @@
+{
+  "character_id": "monster",
+  "name": "Monster",
+  "role": "antagonist",
+  "age_appearance": "adult",
+  "proportions": {
+    "height_scale": 1.62,
+    "torso_width": 1.28,
+    "limb_thickness": 1.22,
+    "head_scale": 1.12
+  },
+  "skin_tone": [
+    0.1,
+    0.09,
+    0.14
+  ],
+  "eye_color": [
+    0.22,
+    0.45,
+    0.22
+  ],
+  "eye_scale": 1.05,
+  "freckles": false,
+  "hair": {
+    "style": "bald",
+    "color": [
+      0.06,
+      0.05,
+      0.08
+    ]
+  },
+  "clothing": {
+    "shirt_color": [
+      0.07,
+      0.06,
+      0.1
+    ],
+    "shirt_pattern": "solid",
+    "accent_color": [
+      0.95,
+      0.12,
+      0.16
+    ],
+    "pants_color": [
+      0.05,
+      0.05,
+      0.08
+    ],
+    "shoes_color": [
+      0.12,
+      0.12,
+      0.14
+    ]
+  },
+  "accessories": [
+    "monster_horns"
+  ],
+  "default_expression": "suspicious",
+  "voice_profile": "villain_deep",
+  "blend_asset_path": null,
+  "face_sheet_path": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\Roblox-Story-Studio\\assets\\textures\\faces\\monster_faces.png"
+}
