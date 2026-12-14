@@ -1,0 +1,63 @@
+{
+  "character_id": "suspect",
+  "name": "Suspect",
+  "role": "antagonist",
+  "age_appearance": "adult",
+  "proportions": {
+    "height_scale": 1.12,
+    "torso_width": 1.15,
+    "limb_thickness": 1.08,
+    "head_scale": 1.0
+  },
+  "skin_tone": [
+    0.89,
+    0.7,
+    0.54
+  ],
+  "eye_color": [
+    0.22,
+    0.45,
+    0.22
+  ],
+  "eye_scale": 1.05,
+  "freckles": false,
+  "hair": {
+    "style": "slick",
+    "color": [
+      0.22,
+      0.22,
+      0.25
+    ]
+  },
+  "clothing": {
+    "shirt_color": [
+      0.16,
+      0.16,
+      0.22
+    ],
+    "shirt_pattern": "suit",
+    "accent_color": [
+      0.92,
+      0.74,
+      0.16
+    ],
+    "pants_color": [
+      0.1,
+      0.1,
+      0.14
+    ],
+    "shoes_color": [
+      0.12,
+      0.12,
+      0.14
+    ]
+  },
+  "accessories": [
+    "top_hat",
+    "glasses"
+  ],
+  "default_expression": "suspicious",
+  "voice_profile": "villain_deep",
+  "blend_asset_path": null,
+  "face_sheet_path": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\Roblox-Story-Studio\\assets\\textures\\faces\\suspect_faces.png"
+}

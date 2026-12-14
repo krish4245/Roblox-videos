@@ -1,0 +1,26 @@
+{
+  "story_id": "cursed_dvd",
+  "environments": [
+    "residential_street",
+    "house",
+    "electronics_store"
+  ],
+  "props": [
+    "cursed_dvd",
+    "rule_sign",
+    "retro_tv",
+    "hypno_tv",
+    "tv_off",
+    "dvd_throw",
+    "dvd_smash",
+    "mailbox"
+  ],
+  "characters": [
+    "Alex",
+    "Neighbor",
+    "Mom",
+    "Girl"
+  ],
+  "newly_generated_assets": [],
+  "missing_assets": []
+}

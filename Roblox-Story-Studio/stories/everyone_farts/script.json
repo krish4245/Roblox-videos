@@ -1,0 +1,724 @@
+{
+  "story_id": "everyone_farts",
+  "idea": {
+    "idea_id": "everyone_farts",
+    "story_title": "In This Town, EVERYONE FARTS",
+    "town_name": "Tootsville",
+    "strange_rule": "In this town, EVERYONE farts\u2014babies, teachers, doctors, even the mayor\u2014and banning it threatens to launch the town into space.",
+    "rule_exact_wording": "In this town, EVERYONE farts\u2014and the government banned farting.",
+    "rule_explanation": "Everyone farts casually everywhere until the government outlaws it, forcing everyone to waddle and hold it in until the mayor triggers a mass eruption.",
+    "consequences": "Anyone caught farting gets thrown into prison until critical pressure builds.",
+    "protagonist": "Alex, a bewildered citizen",
+    "affected_person": "Maya, a penguin-waddling neighbor",
+    "antagonist": "Mayor, declaring NO MORE FARTING",
+    "emotional_conflict": "Everyone sweats, shakes, and waddles like penguins holding it in until hospitals overflow.",
+    "hidden_secret": "Holding all that gas inside the whole town acts like rocket fuel when released together.",
+    "clever_loophole": "HORROR_TWIST: Everyone farts at the exact same moment after the mayor's blast, launching the entire town into space without a rocket.",
+    "ending": "The combined town fart blasts Tootsville into orbit past Earth. PART 2: THE ALIENS SMELLED US COMING.",
+    "opening_narration_hook": "In this town, EVERYONE farts. And I mean EVERYONE. Even babies fart before they cry.",
+    "loophole_keywords": [
+      "fart",
+      "farts",
+      "everyone",
+      "mayor",
+      "space"
+    ],
+    "environments": [
+      "residential_street",
+      "park",
+      "house",
+      "school",
+      "hospital",
+      "town_hall",
+      "secret_room"
+    ],
+    "props": [
+      "rule_sign",
+      "no_farting_sign",
+      "prison_bars",
+      "mayor_podium_boom",
+      "town_launch_space",
+      "aliens_smelled_card"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 10,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 70,
+      "average_score": 10.0
+    },
+    "rank": 1,
+    "recommended": true
+  },
+  "lines": [
+    {
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In this town, EVERYONE farts.",
+      "visual_instruction": "Low-angle opening on cheerful Alex pointing at the Tootsville rule sign as green fart puffs pop casually behind pedestrians.",
+      "characters": [
+        "Alex",
+        "Maya"
+      ],
+      "expressions": {
+        "Alex": "surprised",
+        "Maya": "smiling"
+      },
+      "actions": {
+        "Alex": "point",
+        "Maya": "walk"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "fart_brrrt",
+      "music_mood": "playful",
+      "estimated_duration_sec": 1.47,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "comic_fart_puff",
+        "Maya": "comic_fart_puff"
+      },
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "And I mean EVERYONE.",
+      "visual_instruction": "Energetic orbital street pan across smiling neighbors cheerfully walking and tooting green puffs.",
+      "characters": [
+        "Alex",
+        "Maya"
+      ],
+      "expressions": {
+        "Alex": "happy",
+        "Maya": "happy"
+      },
+      "actions": {
+        "Alex": "confident_strut",
+        "Maya": "wave"
+      },
+      "environment": "park",
+      "props": [],
+      "camera_hint": "orbit_right",
+      "sfx_hint": "",
+      "music_mood": "playful",
+      "estimated_duration_sec": 1.4,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "comic_fart_puff"
+      },
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 3,
+      "beat": "RULE",
+      "narration_text": "Even babies fart before they cry.",
+      "visual_instruction": "Close-up in cozy house as tiny Baby pops upward on a cute green toot puff, then flails crying loudly.",
+      "characters": [
+        "Baby"
+      ],
+      "expressions": {
+        "Baby": "crying"
+      },
+      "actions": {
+        "Baby": "baby_fart_cry"
+      },
+      "environment": "house",
+      "props": [
+        "bed"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "fart_brrrt",
+      "music_mood": "playful",
+      "estimated_duration_sec": 1.76,
+      "env_actions": [],
+      "body_states": {
+        "Baby": "baby_toot"
+      },
+      "lighting_hint": "warm_interior"
+    },
+    {
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Nobody finds it weird anymore.",
+      "visual_instruction": "Sunny street medium shot of Alex and Maya high-fiving and chatting totally unfazed.",
+      "characters": [
+        "Alex",
+        "Maya"
+      ],
+      "expressions": {
+        "Alex": "happy",
+        "Maya": "smiling"
+      },
+      "actions": {
+        "Alex": "talk_anchor",
+        "Maya": "react_happy"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "",
+      "music_mood": "playful",
+      "estimated_duration_sec": 1.47,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 5,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Teachers fart during lessons,",
+      "visual_instruction": "Inside classroom as Teacher points proudly at chalkboard while letting out a green toot pop as Alex cheers.",
+      "characters": [
+        "Teacher",
+        "Alex"
+      ],
+      "expressions": {
+        "Teacher": "happy",
+        "Alex": "smiling"
+      },
+      "actions": {
+        "Teacher": "speech_fart_oops",
+        "Alex": "sit_write"
+      },
+      "environment": "school",
+      "props": [
+        "book"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "fart_brrrt",
+      "music_mood": "playful",
+      "estimated_duration_sec": 1.4,
+      "env_actions": [],
+      "body_states": {
+        "Teacher": "comic_fart_puff"
+      },
+      "lighting_hint": "warm_interior"
+    },
+    {
+      "line_number": 6,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "doctors fart during surgery,",
+      "visual_instruction": "Inside clinic room as Doctor leans cheerfully over bed, pops a comedic toot puff, and keeps smiling.",
+      "characters": [
+        "Doctor",
+        "Maya"
+      ],
+      "expressions": {
+        "Doctor": "happy",
+        "Maya": "smiling"
+      },
+      "actions": {
+        "Doctor": "speech_fart_oops",
+        "Maya": "lying"
+      },
+      "environment": "hospital",
+      "props": [
+        "bed"
+      ],
+      "camera_hint": "over_shoulder",
+      "sfx_hint": "fart_brrrt",
+      "music_mood": "playful",
+      "estimated_duration_sec": 1.4,
+      "env_actions": [],
+      "body_states": {
+        "Doctor": "comic_fart_puff"
+      },
+      "lighting_hint": "warm_interior"
+    },
+    {
+      "line_number": 7,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "and even the mayor farts during his speeches.",
+      "visual_instruction": "Town hall stage as suited Mayor gestures boldly at microphone podium, hops on a sudden toot, and smiles back.",
+      "characters": [
+        "Mayor"
+      ],
+      "expressions": {
+        "Mayor": "happy"
+      },
+      "actions": {
+        "Mayor": "speech_fart_oops"
+      },
+      "environment": "town_hall",
+      "props": [
+        "mayor_podium_boom"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "fart_brrrt",
+      "music_mood": "playful",
+      "estimated_duration_sec": 2.35,
+      "env_actions": [],
+      "body_states": {
+        "Mayor": "comic_fart_puff"
+      },
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 8,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "But one day, the government announced a terrifying rule...",
+      "visual_instruction": "Ominous Vertigo dolly-zoom onto scowling Mayor banging the podium under dark emergency lighting.",
+      "characters": [
+        "Mayor"
+      ],
+      "expressions": {
+        "Mayor": "angry"
+      },
+      "actions": {
+        "Mayor": "point"
+      },
+      "environment": "town_hall",
+      "props": [
+        "emergency_alert_sign"
+      ],
+      "camera_hint": "dolly_zoom",
+      "sfx_hint": "",
+      "music_mood": "suspense",
+      "estimated_duration_sec": 2.65,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {},
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 9,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "NO MORE FARTING!",
+      "visual_instruction": "Crash-zoom onto giant flashing red NO MORE FARTING billboard towering over panicked Alex and Maya.",
+      "characters": [
+        "Alex",
+        "Maya"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Maya": "surprised"
+      },
+      "actions": {
+        "Alex": "react_shock",
+        "Maya": "panic_look"
+      },
+      "environment": "residential_street",
+      "props": [
+        "no_farting_sign"
+      ],
+      "camera_hint": "crash_zoom",
+      "sfx_hint": "",
+      "music_mood": "tense",
+      "estimated_duration_sec": 1.4,
+      "env_actions": [
+        "screen_shake",
+        "tone_dark"
+      ],
+      "body_states": {},
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 10,
+      "beat": "PRICE",
+      "narration_text": "Anyone caught farting would be sent to prison!",
+      "visual_instruction": "Heavy prison bars slam down in front of terrified Alex shaking behind the cell.",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "scared"
+      },
+      "actions": {
+        "Alex": "clench_shake"
+      },
+      "environment": "town_hall",
+      "props": [
+        "prison_bars"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "",
+      "music_mood": "tense",
+      "estimated_duration_sec": 2.35,
+      "env_actions": [
+        "screen_shake",
+        "tone_dark"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 11,
+      "beat": "PRICE",
+      "narration_text": "Everyone started holding it in.",
+      "visual_instruction": "Snorricam panic shot as Alex and Maya squeeze knees tightly and shake nervously trying not to toot.",
+      "characters": [
+        "Alex",
+        "Maya"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Maya": "scared"
+      },
+      "actions": {
+        "Alex": "clench_shake",
+        "Maya": "clench_shake"
+      },
+      "environment": "residential_street",
+      "props": [
+        "no_farting_sign"
+      ],
+      "camera_hint": "snorricam",
+      "sfx_hint": "",
+      "music_mood": "tense",
+      "estimated_duration_sec": 1.47,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {},
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 12,
+      "beat": "PRICE",
+      "narration_text": "People were sweating, shaking, and walking like penguins.",
+      "visual_instruction": "Sidewalk parade of Alex, Maya, and Doctor all hilariously waddling stiffly like penguins side-to-side!",
+      "characters": [
+        "Alex",
+        "Maya",
+        "Doctor"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Maya": "confused",
+        "Doctor": "scared"
+      },
+      "actions": {
+        "Alex": "penguin_waddle",
+        "Maya": "penguin_waddle",
+        "Doctor": "penguin_waddle"
+      },
+      "environment": "park",
+      "props": [],
+      "camera_hint": "medium_action",
+      "sfx_hint": "",
+      "music_mood": "tense",
+      "estimated_duration_sec": 2.35,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {},
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 13,
+      "beat": "PRICE",
+      "narration_text": "Hospitals were completely full.",
+      "visual_instruction": "Panning hospital scene packed with groaning clenching patients while stressed Doctor rushes around.",
+      "characters": [
+        "Doctor",
+        "Alex",
+        "Maya"
+      ],
+      "expressions": {
+        "Doctor": "scared",
+        "Alex": "sad",
+        "Maya": "scared"
+      },
+      "actions": {
+        "Doctor": "panic_look",
+        "Alex": "lying",
+        "Maya": "clench_shake"
+      },
+      "environment": "hospital",
+      "props": [
+        "bed"
+      ],
+      "camera_hint": "pan_across",
+      "sfx_hint": "",
+      "music_mood": "tense",
+      "estimated_duration_sec": 1.4,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "warm_interior"
+    },
+    {
+      "line_number": 14,
+      "beat": "DARK_SECRET",
+      "narration_text": "Then the mayor announced that everything was under control.",
+      "visual_instruction": "Medium close-up on sweating nervous Mayor gripping podium mic trying to sound calm.",
+      "characters": [
+        "Mayor"
+      ],
+      "expressions": {
+        "Mayor": "suspicious"
+      },
+      "actions": {
+        "Mayor": "talk_anchor"
+      },
+      "environment": "town_hall",
+      "props": [
+        "mayor_podium_boom"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 2.65,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 15,
+      "beat": "DARK_SECRET",
+      "narration_text": "His stomach started rumbling.",
+      "visual_instruction": "Dramatic Vertigo push-in on Mayor's expanding, violently trembling belly as panic hits his eyes!",
+      "characters": [
+        "Mayor"
+      ],
+      "expressions": {
+        "Mayor": "scared"
+      },
+      "actions": {
+        "Mayor": "clench_shake"
+      },
+      "environment": "town_hall",
+      "props": [],
+      "camera_hint": "dolly_zoom",
+      "sfx_hint": "",
+      "music_mood": "tense",
+      "estimated_duration_sec": 1.4,
+      "env_actions": [
+        "screen_shake"
+      ],
+      "body_states": {
+        "Mayor": "mayor_rumble"
+      },
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 16,
+      "beat": "LOOPHOLE",
+      "narration_text": "Suddenly, the mayor let out the biggest fart in human history.",
+      "visual_instruction": "Mayor gets blasted forward by an enormous glowing green-and-gold shockwave cloud erupting behind him!",
+      "characters": [
+        "Mayor"
+      ],
+      "expressions": {
+        "Mayor": "surprised"
+      },
+      "actions": {
+        "Mayor": "mayor_explosion_blast"
+      },
+      "environment": "town_hall",
+      "props": [],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "fart_brrrt",
+      "music_mood": "tense",
+      "estimated_duration_sec": 3.24,
+      "env_actions": [
+        "hero_clear_front",
+        "screen_shake"
+      ],
+      "body_states": {
+        "Mayor": "mayor_mega_fart"
+      },
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 17,
+      "beat": "LOOPHOLE",
+      "narration_text": "The windows exploded. Cars flew into the air. Buildings started shaking.",
+      "visual_instruction": "Violent wide street chaos as red cars tumble skyward, glass panes burst outward, and Alex ducks in shock!",
+      "characters": [
+        "Alex",
+        "Maya"
+      ],
+      "expressions": {
+        "Alex": "surprised",
+        "Maya": "scared"
+      },
+      "actions": {
+        "Alex": "react_shock",
+        "Maya": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mayor_podium_boom"
+      ],
+      "camera_hint": "whip_pan",
+      "sfx_hint": "impact_boom",
+      "music_mood": "tense",
+      "estimated_duration_sec": 3.24,
+      "env_actions": [
+        "screen_shake"
+      ],
+      "body_states": {},
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 18,
+      "beat": "SAVE",
+      "narration_text": "And then... EVERYONE farted at once!",
+      "visual_instruction": "Alex, Maya, and Mayor simultaneously unleash colossal synchronized green rocket fart blasts!",
+      "characters": [
+        "Alex",
+        "Maya",
+        "Mayor"
+      ],
+      "expressions": {
+        "Alex": "happy",
+        "Maya": "surprised",
+        "Mayor": "surprised"
+      },
+      "actions": {
+        "Alex": "jump",
+        "Maya": "jump",
+        "Mayor": "jump"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "fart_brrrt",
+      "music_mood": "triumphant",
+      "estimated_duration_sec": 1.76,
+      "env_actions": [
+        "hero_clear_front",
+        "screen_shake"
+      ],
+      "body_states": {
+        "Alex": "everyone_fart_blast",
+        "Maya": "everyone_fart_blast",
+        "Mayor": "everyone_fart_blast"
+      },
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 19,
+      "beat": "SAVE",
+      "narration_text": "The combined fart was so powerful that it launched the entire town into SPACE!",
+      "visual_instruction": "Epic space shot as the entire colorful town blasts upward on a glowing green-gold fart plume leaving Earth behind!",
+      "characters": [],
+      "expressions": {},
+      "actions": {},
+      "environment": "secret_room",
+      "props": [
+        "town_launch_space"
+      ],
+      "camera_hint": "crane_up",
+      "sfx_hint": "earth_explode",
+      "music_mood": "triumphant",
+      "estimated_duration_sec": 4.12,
+      "env_actions": [
+        "screen_shake"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 20,
+      "beat": "SAVE",
+      "narration_text": "And that's how humanity became the first civilization to reach space...",
+      "visual_instruction": "Orbital drone sweep around the rocket-propelled Tootsville gliding through twinkling stars!",
+      "characters": [],
+      "expressions": {},
+      "actions": {},
+      "environment": "secret_room",
+      "props": [
+        "town_launch_space"
+      ],
+      "camera_hint": "drone_orbit",
+      "sfx_hint": "",
+      "music_mood": "triumphant",
+      "estimated_duration_sec": 3.24,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 21,
+      "beat": "SAVE",
+      "narration_text": "WITHOUT A ROCKET.",
+      "visual_instruction": "Hilarious crash-zoom onto floating, cheering Alex spinning happily in zero-gravity space!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "happy"
+      },
+      "actions": {
+        "Alex": "space_float_panic"
+      },
+      "environment": "secret_room",
+      "props": [
+        "town_launch_space"
+      ],
+      "camera_hint": "crash_zoom",
+      "sfx_hint": "",
+      "music_mood": "triumphant",
+      "estimated_duration_sec": 1.4,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "comic_fart_puff"
+      },
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 22,
+      "beat": "SAVE",
+      "narration_text": "PART 2: THE ALIENS SMELLED US COMING.",
+      "visual_instruction": "Black space cliffhanger card with glowing green Roblox Alien UFO head reading PART 2: THE ALIENS SMELLED US COMING.",
+      "characters": [],
+      "expressions": {},
+      "actions": {},
+      "environment": "secret_room",
+      "props": [
+        "aliens_smelled_card"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 2.06,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    }
+  ],
+  "total_words": 149,
+  "estimated_duration_sec": 45.98,
+  "validation_report": {
+    "valid": true,
+    "beats_found": [
+      "RULE",
+      "NORMAL_LIFE",
+      "PERSONAL_STAKES",
+      "PRICE",
+      "DARK_SECRET",
+      "LOOPHOLE",
+      "SAVE"
+    ],
+    "missing_beats": [],
+    "matched_loophole_keywords": [
+      "fart",
+      "farts",
+      "everyone",
+      "mayor",
+      "space"
+    ],
+    "total_words": 149,
+    "estimated_duration_sec": 45.98,
+    "issues": []
+  },
+  "approved": true
+}

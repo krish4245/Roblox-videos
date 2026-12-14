@@ -1,0 +1,33 @@
+{
+  "story_id": "pay_with_height",
+  "environments": [
+    "residential_street",
+    "park",
+    "bank_cctv",
+    "house",
+    "secret_room"
+  ],
+  "props": [
+    "height_rule_sign",
+    "height_burger_counter",
+    "car",
+    "luxury_mansion_bags",
+    "floorboard_wall_hideout",
+    "shoe_closeup_stage",
+    "burger_one_inch_tag"
+  ],
+  "characters": [
+    "Alex",
+    "Maya",
+    "Businessman"
+  ],
+  "newly_generated_assets": [
+    "prop:height_rule_sign",
+    "prop:height_burger_counter",
+    "prop:luxury_mansion_bags",
+    "prop:floorboard_wall_hideout",
+    "prop:shoe_closeup_stage",
+    "prop:burger_one_inch_tag"
+  ],
+  "missing_assets": []
+}

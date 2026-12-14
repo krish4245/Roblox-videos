@@ -1,81 +1,81 @@
-# Roblox Story Studio
+# Roblox Videos — Unified AI Shorts & Long-Form Production Studio
 
-An autonomous, modular AI-powered 3D animated storytelling studio that produces viral Roblox-style **Town Rule** vertical videos (9:16, 1080×1920 @ 30 FPS, 2–3 minutes) using **Python**, **Blender Python (`bpy`) + Eevee**, **Free/Optional TTS**, and **FFmpeg**.
+Clone this repository in **Antigravity** (or Claude Code / Cursor / Codex) to generate complete **9:16 Roblox Story Shorts**, **16:9 Long-Form Explainers & Short Movies**, and **3D Mocap Dance Battles** using Blender Python, Remotion, FFmpeg, and neural TTS.
+
+All agent skills are pre-wired in [`.agents/skills/`](.agents/skills/) and operating rules in [`AGENTS.md`](AGENTS.md).
 
 ---
 
-## Architecture
+## Workspace Architecture
 
-```text
-Roblox-Story-Studio/
-├── AGENTS.md                   # Agent operating rules and guardrails
-├── README.md                   # Project documentation
-├── requirements.txt            # Python dependencies for isolated .venv
-├── config/                     # Hardware, voice, and creative configuration
-├── .agent/workflows/           # Platform-portable workflow definitions
-├── skills/                     # Reusable AI agent skill definitions
-├── core/                       # Modular Python engines
-│   ├── cli.py                  # Platform-independent CLI entrypoint
-│   ├── story_engine/           # 7-beat story ideas, scripts, loophole validator
-│   ├── character_engine/       # Persistent Roblox-style character registry
-│   ├── asset_engine/           # Reusable environments & props + missing asset builder
-│   ├── shot_engine/            # 60–90 shot planner & storyboard contact sheet generator
-│   ├── animation_engine/       # Keyframe, action, expression & lip-sync sequencer
-│   ├── voice_engine/           # ElevenLabs (optional), Edge-TTS (free), SAPI (offline)
-│   ├── audio_engine/           # Procedural royalty-free music/SFX + FFmpeg auto-ducking
-│   └── rendering_engine/       # Headless Blender runner, 480×854 preview, 1080×1920 final, QC
-├── blender/                    # Blender Python (bpy) builders & animators
-├── assets/                     # Persistent characters, environments, props, music, SFX
-├── stories/                    # Approved story specs & scripts
-├── output/                     # Scripts, storyboards, previews, renders, audio, thumbnails, final MP4s
-└── tests/                      # Automated unit & end-to-end integration tests
+| Folder | Purpose | Output Format |
+|---|---|---|
+| [`Roblox-Story-Studio/`](Roblox-Story-Studio/) | Automated "In This Town..." 7-beat story engine, R6/R15 rigs, living-town crowd/traffic, AR room shorts, and verification kit | `9:16` (`1080×1920`, 30 FPS) |
+| [`Longform-YT-Studio/`](Longform-YT-Studio/) | 4+ minute YouTube explainers & cinematic short movies combining **Remotion** motion graphics + **Blender 5.3 Eevee (AgX + Glare)** + **FFmpeg J/L-cuts & LUT grading** | `16:9` (`1920×1080`, 30/60 FPS) |
+| [`MYSTERY_MINDED_DANCE_BATTLE/`](MYSTERY_MINDED_DANCE_BATTLE/) | Reusable asset-first 3D dance tournament pipeline: canonical character rigs, Rokoko FBX retargeting, LED spotlight arena, non-dance `roblox rant` commentary, `-14 LUFS` mix, & high-CTR thumbnail maker | `16:9` (`1920×1080`, 30 FPS) |
+| [`remotion-beat-kit/`](remotion-beat-kit/) | Beat-synchronized Remotion starter kit | `16:9` / `9:16` |
+| [`In-This-Town-AI-Explainer/`](In-This-Town-AI-Explainer/) & [`In-This-Town-Explainer-Kit/`](In-This-Town-Explainer-Kit/) | Motion-graphics explainer templates & research playbooks | `16:9` / `9:16` |
+| [`.agents/skills/`](.agents/skills/) | 9 specialized skills (`roblox-in-this-town`, `living-town-animation`, `cinema-camera-fx`, `find-town-rule`, `make-town-video`, `setup-kit`, `longform-yt-architect`, `framer-motion-explainer`, `cinema-edit-longform`) | Auto-discovered by AI agents |
+
+---
+
+## Prerequisites
+
+1. **Blender 5.3+** (Eevee + AgX color management) — default expected path on Windows: `C:\Program Files\Blender Foundation\Blender 5.3\blender.exe`
+2. **FFmpeg & FFprobe** on `PATH` (for audio mastering, `.cube` LUT grading, and final MP4 assembly)
+3. **Python 3.11+** (`PyYAML`, `Pillow`, `edge-tts`, `requests`, `python-dotenv`, `pytest`, optional `yt-dlp`)
+4. **Node.js 18+** (only needed for Remotion motion-graphics projects in `Longform-YT-Studio/remotion_app/` and `remotion-beat-kit/`)
+5. *(Optional for Mocap Dance Battles)* **Rokoko Studio Live for Blender** — clone into `MYSTERY_MINDED_DANCE_BATTLE/tools/rokoko-studio-live-blender`:
+   ```bash
+   git clone https://github.com/Rokoko/rokoko-studio-live-blender MYSTERY_MINDED_DANCE_BATTLE/tools/rokoko-studio-live-blender
+   ```
+
+---
+
+## Quick Setup
+
+### 1. Python Environments
+For **Short-Form (`Roblox-Story-Studio`)**:
+```bash
+cd Roblox-Story-Studio
+python -m venv .venv
+# Windows: .venv\Scripts\activate   |   macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt    # or install packages in pyproject.toml
+```
+
+For **Long-Form (`Longform-YT-Studio`)**:
+```bash
+cd Longform-YT-Studio
+python -m venv .venv
+pip install -e .
+cd remotion_app && npm install
+```
+
+### 2. Optional Voice API Keys
+Free **Edge-TTS (`edge-tts`)** works out of the box with zero API keys.
+To also enable Fish Audio (e.g. `roblox rant` community voice) or ElevenLabs:
+```bash
+cp Roblox-Story-Studio/.env.example Roblox-Story-Studio/.env
+# Add FISH_API_KEY=... and/or ELEVENLABS_API_KEY=... (never commit .env!)
 ```
 
 ---
 
-## Quick Start (Platform-Independent CLI)
+## How to Produce Videos with Your AI Agent
 
-1. **Create & activate an isolated virtual environment:**
-   ```powershell
-   cd Roblox-Story-Studio
-   python -m venv .venv
-   .\.venv\Scripts\Activate.ps1
-   pip install -r requirements.txt
-   ```
-2. **Run Setup & Verification (`/setup-kit`):**
-   ```powershell
-   python -m core.cli setup-kit
-   ```
-3. **Brainstorm & Rank 10 Town-Rule Stories (`/find-town-rule`):**
-   ```powershell
-   python -m core.cli find-town-rule --output stories/ideas_batch.json
-   ```
-4. **Produce Preview for an Approved Story (`/make-town-video`):**
-   ```powershell
-   python -m core.cli make-town-video --story-id <story_id> --stage preview
-   ```
-5. **After Inspecting & Approving Preview, Render Final 1080×1920 Video:**
-   ```powershell
-   python -m core.cli make-town-video --story-id <story_id> --stage final --approve-preview
-   ```
+### Make a Viral Short (`9:16`)
+1. Run `/setup-kit` (or inspect `Roblox-Story-Studio/skills/setup-kit/SKILL.md`) to verify Blender, FFmpeg, and voice synthesis.
+2. Run `/find-town-rule` to brainstorm and rank 10 original 7-beat town-rule ideas and approve your favorite.
+3. Run `/make-town-video` to generate characters, storyboard, `480×854` preview -> approve -> `1080×1920` final MP4.
 
----
+### Make a Long-Form Video (`16:9`, 4+ min)
+1. Ask your agent to follow `.agents/skills/longform-yt-architect/SKILL.md` to script a 4–10 minute multi-chapter explainer or short movie inside `Longform-YT-Studio/`.
+2. Combine Remotion kinetic graphics (`framer-motion-explainer`) + Blender 5.3 3D scenes + FFmpeg `.cube` LUT grading & `-14 LUFS` audio (`cinema-edit-longform`).
 
-## Using This Repo in Antigravity (For New Users)
-
-1. **Open the `Roblox-Story-Studio` folder directly in Antigravity.** All studio skills (`.agents/skills/`: `roblox-in-this-town`, `setup-kit`, `find-town-rule`, `make-town-video`) and workflows (`.agent/workflows/`) are bundled inside the repo and discovered automatically.
-2. **Prerequisites:** Python 3.10+, Blender (5.x Eevee recommended; auto-detected from `BLENDER_PATH`, `PATH`, or `Program Files/Blender Foundation`), and FFmpeg/FFprobe.
-3. **Environment & Free/Optional Voiceover:** Copy `.env.example` to `.env`. Leave `ELEVENLABS_API_KEY` blank to use free Edge-TTS / offline Windows SAPI, or add your own ElevenLabs key.
-4. **Included Sample Short Presets:**
-   - `python -m core.cli init-shadow` — *"In This Town, You Can Detach Your Shadow"* (60s horror)
-   - `python -m core.cli init-toffee` — *"In This Town, One Toffee Makes You The Luckiest Person Alive"* (60s horror/comedy)
-   - `python -m core.cli init-heartbeats` — *"1 Million Heartbeats"* (60s)
-   - `python -m core.cli init-monster` — *"Midnight Monster Question"* (50s)
-5. **Privacy Note:** `.gitignore` excludes `.env`, `.venv/`, `output/` (all rendered `.mp4`s, frames, and audio), and `.blend` caches so only shareable code, assets, and skills are pushed to GitHub.
-
----
-
-## Hardware Optimization (RTX 3050 4 GB VRAM + i5-11400H + 16 GB RAM)
-- **Blender 5.3 Eevee (`BLENDER_EEVEE`)** with capped samples (16 preview / 32 final) and lightweight blocky geometry.
-- **Resumable Shot-by-Shot Rendering** so interrupted renders resume without losing completed shots.
-- **Preview Approval Gate** (`480×854`) before committing to full `1080×1920` production renders.
+### Make Another 3D Dance Battle (`MYSTERY_MINDED_DANCE_BATTLE/`)
+Swap the two contestants, music tracks, and Rokoko `.fbx` dance exports inside `MYSTERY_MINDED_DANCE_BATTLE/`:
+1. `03_CHARACTERS/build_mm_characters.py` — generate rigged characters
+2. `04_ANIMATIONS/retarget_rokoko_fbx.py` — trim calibration T-pose, enforce floor contact (`Z >= 0`), and loop Rokoko FBX dances cleanly
+3. `05_ARENA/build_arena.py` & `06_SCENES/build_full_battle_scene.py` — build spotlighted arena & 5,400-frame multi-camera timeline
+4. `09_EDITING/build_audio_master.py` — synthesize non-dance commentary + mix `-14 LUFS` master
+5. `09_EDITING/assemble_battle_video.py` & `09_EDITING/make_thumbnail.py` — LUT grade, encode `1080p`, and generate thumbnail

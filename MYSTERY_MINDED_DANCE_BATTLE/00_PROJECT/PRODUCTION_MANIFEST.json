@@ -1,0 +1,100 @@
+{
+  "project_id": "MM_DANCE_BATTLE_001",
+  "title": "Huss Huss Huss vs Patrick — 3-Minute 3D Dance Battle",
+  "phase": "phase_4_final_1080p_complete",
+  "status": "completed_ready_for_youtube_upload_pending_music_clearance",
+  "video_spec": {
+    "aspect_ratio": "16:9",
+    "preview_resolution": [1280, 720],
+    "final_resolution": [1920, 1080],
+    "fps": 30,
+    "target_duration_sec": 180,
+    "target_frames": 5400,
+    "render_engine": "BLENDER_EEVEE_5_3",
+    "color_management": "AgX"
+  },
+  "toolchain": {
+    "blender_exe": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+    "blender_version": "5.3.0",
+    "ffmpeg_on_path": true,
+    "python_system": "3.12",
+    "mocap_primary": "Rokoko Vision (web export FBX/BVH)",
+    "retargeting": "Rokoko Studio Live v1.4.4 (tools/rokoko-studio-live-blender, verified in Blender 5.3.0) + Blender Python contact cleanup",
+    "yt_dlp_version": "2026.12.12"
+  },
+  "characters": {
+    "huss": {
+      "rig_standard": "mm_humanoid_rig_v1",
+      "style": "Roblox R15-articulated street dancer",
+      "rig_file": "03_CHARACTERS/huss/huss_rig.blend",
+      "poc_blend": "04_ANIMATIONS/huss/huss_dance_poc.blend",
+      "poc_video": "07_RENDER_PREVIEWS/fbx_huss_7s.mp4",
+      "poc_compare_video": "07_RENDER_PREVIEWS/poc_huss_side_by_side.mp4",
+      "status": "approved_rokoko_fbx_final_1080p_rendered"
+    },
+    "patrick": {
+      "rig_standard": "mm_humanoid_rig_v1_rabbit",
+      "style": "Petryk/Kapustochka stylized rabbit dancer with articulated ear chain and tail",
+      "rig_file": "03_CHARACTERS/patrick/patrick_rig.blend",
+      "poc_blend": "04_ANIMATIONS/patrick/patrick_dance_poc.blend",
+      "poc_video": "07_RENDER_PREVIEWS/fbx_patrick_7s.mp4",
+      "poc_compare_video": "07_RENDER_PREVIEWS/poc_patrick_side_by_side.mp4",
+      "status": "approved_rokoko_fbx_final_1080p_rendered"
+    }
+  },
+  "references": {
+    "huss": {
+      "trend_name": "Huss Huss Huss / REDRED Dance Trend",
+      "audio_remix": "Huss Huss Huss Phonk / Huss Huss Funk by djfunkyehh (distinct from original spoken In This Town rant)",
+      "choreography_source": "CORTIS 'REDRED' full-body choreography / Thani street-dance variant",
+      "reference_video": "01_REFERENCES/HUSS/reference.mp4",
+      "rokoko_ready_video": "01_REFERENCES/HUSS/rokoko_ready_center.mp4",
+      "reference_audio": "01_REFERENCES/HUSS/audio.wav",
+      "bpm": 139.5,
+      "duration_sec": 10.519,
+      "acquired": true
+    },
+    "patrick": {
+      "trend_name": "Petryk / Kapustochka / Patrick Rabbit Dance Trend",
+      "origin_creator": "Stanislav Dudik (@dudik_stanislav1, Aug 9, 2026)",
+      "audio_remix": "Petryk meme song (FiMXMHDpJrU, 8.44s @ 120 BPM looped seamlessly)",
+      "choreography_source": "Patrick/Petryk rabbit dance AI trend templates (remakethetrend / makehit)",
+      "reference_video": "01_REFERENCES/PATRICK/reference.mp4",
+      "rokoko_ready_video": "01_REFERENCES/PATRICK/rokoko_ready_clean.mp4",
+      "reference_audio": "01_REFERENCES/PATRICK/petryk_song_FiMXMHDpJrU.wav",
+      "bpm": 120.0,
+      "duration_sec": 8.44,
+      "acquired": true
+    }
+  },
+  "timeline_segments": [
+    {"id": "01_intro", "start_sec": 0, "end_sec": 20, "label": "Tournament begins & entrances"},
+    {"id": "02_huss_round", "start_sec": 20, "end_sec": 55, "label": "Huss full choreography"},
+    {"id": "03_huss_reaction", "start_sec": 55, "end_sec": 65, "label": "Crowd & judge reaction A"},
+    {"id": "04_patrick_round", "start_sec": 65, "end_sec": 100, "label": "Patrick/Petryk full choreography"},
+    {"id": "05_patrick_reaction", "start_sec": 100, "end_sec": 110, "label": "Crowd & judge reaction B"},
+    {"id": "06_final_battle", "start_sec": 110, "end_sec": 155, "label": "Final alternating & synchronized battle"},
+    {"id": "07_decision", "start_sec": 155, "end_sec": 170, "label": "Judges' slow-mo decision"},
+    {"id": "08_winner", "start_sec": 170, "end_sec": 180, "label": "Winner reveal & celebration"}
+  ],
+  "completed_deliverables": [
+    "00_PROJECT/MASTER_PLAN.md",
+    "00_PROJECT/TOOL_COMPATIBILITY.md",
+    "00_PROJECT/RIG_SPECIFICATION.md",
+    "00_PROJECT/QUALITY_CHECKLIST.md",
+    "00_PROJECT/PRODUCTION_MANIFEST.json",
+    "02_CHOREOGRAPHY/HUSS_CHOREOGRAPHY.md",
+    "02_CHOREOGRAPHY/PATRICK_CHOREOGRAPHY.md",
+    "02_CHOREOGRAPHY/AUDIO_ANALYSIS.md",
+    "02_CHOREOGRAPHY/huss_beatmap.csv",
+    "02_CHOREOGRAPHY/patrick_beatmap.csv",
+    "01_REFERENCES/HUSS/README_MISSING_REF.md",
+    "01_REFERENCES/PATRICK/README_MISSING_REF.md",
+    "06_SCENES/mystery_minded_battle_master.blend",
+    "09_EDITING/battle_master_180s.wav",
+    "08_FINAL_RENDER/MYSTERY_MINDED_HUSS_VS_PATRICK_FINAL_1080P_V2.mp4",
+    "08_FINAL_RENDER/thumbnail_1080p.png",
+    "08_FINAL_RENDER/qc_final_1080p.png",
+    "09_EDITING/commentary_timeline.json"
+  ]
+}

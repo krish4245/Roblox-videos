@@ -1,0 +1,30 @@
+{
+  "story_id": "gyatt_every_step",
+  "environments": [
+    "residential_street",
+    "house",
+    "park",
+    "school",
+    "town_hall",
+    "news_studio",
+    "secret_room"
+  ],
+  "props": [
+    "rule_sign",
+    "bed",
+    "mountain_trail",
+    "emergency_alert_sign",
+    "microphone",
+    "news_tv_breaking",
+    "earth_planet_boom",
+    "the_end_skull_card"
+  ],
+  "characters": [
+    "Alex",
+    "Mayor",
+    "Scientist",
+    "Maya"
+  ],
+  "newly_generated_assets": [],
+  "missing_assets": []
+}

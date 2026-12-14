@@ -1,0 +1,893 @@
+{
+  "story_id": "pay_with_height",
+  "story_title": "In This Town, You Pay With Your HEIGHT!",
+  "total_shots": 26,
+  "total_duration_sec": 38.76,
+  "shots": [
+    {
+      "shot_number": 1,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In this town,",
+      "visual_description": "Low-angle opening on Alex pointing at the giant PAY WITH HEIGHT town sign and height ruler.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "height_rule_sign"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 0.927,
+      "start_time_sec": 0.0,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 2,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "money doesn't exist.",
+      "visual_description": "Low-angle opening on Alex pointing at the giant PAY WITH HEIGHT town sign and height ruler. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "height_rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 0.927,
+      "start_time_sec": 0.93,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 3,
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "You pay for",
+      "visual_description": "Dynamic push-in on tall Alex standing beside the height ruler gauge in disbelief.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "height_rule_sign"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "suspense",
+      "duration_sec": 0.875,
+      "start_time_sec": 1.85,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "screen_shake"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 4,
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "EVERYTHING with your height!",
+      "visual_description": "Dynamic push-in on tall Alex standing beside the height ruler gauge in disbelief. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "height_rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 0.875,
+      "start_time_sec": 2.73,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "screen_shake"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 5,
+      "line_number": 3,
+      "beat": "RULE",
+      "narration_text": "Want a burger? Lose two inches.",
+      "visual_description": "Alex steps up to the diner burger counter as the burger pops and Alex visibly shrinks two inches down!",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Alex": "step_boom"
+      },
+      "environment": "residential_street",
+      "props": [
+        "height_burger_counter"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "comedy_pop"
+      ],
+      "music_mood": "playful",
+      "duration_sec": 1.698,
+      "start_time_sec": 3.6,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "shrink_burger"
+      }
+    },
+    {
+      "shot_number": 6,
+      "line_number": 4,
+      "beat": "RULE",
+      "narration_text": "Want a car? Lose two feet!",
+      "visual_description": "Alex approaches the red car price sign and drops sharply down to half-height beside the car!",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "step_boom"
+      },
+      "environment": "residential_street",
+      "props": [
+        "car",
+        "luxury_mansion_bags"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "crane_up",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "comedy_pop"
+      ],
+      "music_mood": "playful",
+      "duration_sec": 1.698,
+      "start_time_sec": 5.3,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "screen_shake"
+      ],
+      "body_states": {
+        "Alex": "shrink_car"
+      }
+    },
+    {
+      "shot_number": 7,
+      "line_number": 5,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "At first, everyone loved it.",
+      "visual_description": "Cheerful street scene as smiling Maya waves beside colorful shopping bags.",
+      "characters": [
+        "Maya",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Maya": "happy",
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Maya": "wave",
+        "Alex": "confident_strut"
+      },
+      "environment": "park",
+      "props": [],
+      "camera_angle": "medium_action",
+      "camera_movement": "pan_across",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "playful",
+      "duration_sec": 1.437,
+      "start_time_sec": 7.0,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 8,
+      "line_number": 6,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "People were buying mansions,",
+      "visual_description": "Rich Maya and Alex pose cheerfully beside the luxury mansion and shopping bags.",
+      "characters": [
+        "Maya",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Maya": "happy",
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Maya": "react_happy",
+        "Alex": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "luxury_mansion_bags",
+        "car"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "orbit_left",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "playful",
+      "duration_sec": 1.593,
+      "start_time_sec": 8.44,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 9,
+      "line_number": 6,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "expensive cars, designer clothes...",
+      "visual_description": "Rich Maya and Alex pose cheerfully beside the luxury mansion and shopping bags. (Focus on action & reaction)",
+      "characters": [
+        "Maya",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Maya": "happy",
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Maya": "react_happy",
+        "Alex": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "luxury_mansion_bags",
+        "car"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "playful",
+      "duration_sec": 1.593,
+      "start_time_sec": 10.03,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 10,
+      "line_number": 7,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "and getting shorter",
+      "visual_description": "Maya shrinks rapidly downward with a funny hop next to glowing luxury bags!",
+      "characters": [
+        "Maya",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Maya": "surprised",
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Maya": "jump",
+        "Alex": "laugh_amused"
+      },
+      "environment": "residential_street",
+      "props": [
+        "luxury_mansion_bags"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_left",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "comedy_pop"
+      ],
+      "music_mood": "playful",
+      "duration_sec": 0.875,
+      "start_time_sec": 11.62,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [],
+      "body_states": {
+        "Maya": "shrink_tiny"
+      }
+    },
+    {
+      "shot_number": 11,
+      "line_number": 7,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "with every purchase.",
+      "visual_description": "Maya shrinks rapidly downward with a funny hop next to glowing luxury bags! (Focus on action & reaction)",
+      "characters": [
+        "Maya",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Maya": "surprised",
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Maya": "jump",
+        "Alex": "laugh_amused"
+      },
+      "environment": "residential_street",
+      "props": [
+        "luxury_mansion_bags"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "playful",
+      "duration_sec": 0.875,
+      "start_time_sec": 12.5,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [],
+      "body_states": {
+        "Maya": "shrink_tiny"
+      }
+    },
+    {
+      "shot_number": 12,
+      "line_number": 8,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "But then something",
+      "visual_description": "Ominous Vertigo dolly-zoom on worried Alex looking down an empty dusk street.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Alex": "confused_look_around"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "medium_action",
+      "camera_movement": "handheld_tense",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 0.967,
+      "start_time_sec": 13.37,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 13,
+      "line_number": 8,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "strange started happening.",
+      "visual_description": "Ominous Vertigo dolly-zoom on worried Alex looking down an empty dusk street. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Alex": "confused_look_around"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 0.967,
+      "start_time_sec": 14.34,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 14,
+      "line_number": 9,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "People were suddenly DISAPPEARING!",
+      "visual_description": "Tense crash-zoom as panicked Alex searches the darkened street alone.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Alex": "panic_look"
+      },
+      "environment": "residential_street",
+      "props": [
+        "car"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "handheld_tense",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.672,
+      "start_time_sec": 15.31,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "tone_dark",
+        "screen_shake"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 15,
+      "line_number": 10,
+      "beat": "PRICE",
+      "narration_text": "One day, our",
+      "visual_description": "Tall suited Businessman shudders and shrinks tiny down toward the pavement.",
+      "characters": [
+        "Businessman"
+      ],
+      "character_expressions": {
+        "Businessman": "scared"
+      },
+      "character_actions": {
+        "Businessman": "clench_shake"
+      },
+      "environment": "residential_street",
+      "props": [
+        "luxury_mansion_bags"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "crash_zoom",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "gasp_sting"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.137,
+      "start_time_sec": 16.98,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {
+        "Businessman": "shrink_vanish"
+      }
+    },
+    {
+      "shot_number": 16,
+      "line_number": 10,
+      "beat": "PRICE",
+      "narration_text": "tallest businessman vanished.",
+      "visual_description": "Tall suited Businessman shudders and shrinks tiny down toward the pavement. (Focus on action & reaction)",
+      "characters": [
+        "Businessman"
+      ],
+      "character_expressions": {
+        "Businessman": "scared"
+      },
+      "character_actions": {
+        "Businessman": "clench_shake"
+      },
+      "environment": "residential_street",
+      "props": [
+        "luxury_mansion_bags"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "dolly_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.137,
+      "start_time_sec": 18.12,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {
+        "Businessman": "shrink_vanish"
+      }
+    },
+    {
+      "shot_number": 17,
+      "line_number": 11,
+      "beat": "PRICE",
+      "narration_text": "The next day, the richest",
+      "visual_description": "Rich Maya clutches her shopping bag before shrinking tiny and disappearing into thin air.",
+      "characters": [
+        "Maya"
+      ],
+      "character_expressions": {
+        "Maya": "scared"
+      },
+      "character_actions": {
+        "Maya": "react_shock"
+      },
+      "environment": "park",
+      "props": [
+        "luxury_mansion_bags"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "crash_zoom",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.371,
+      "start_time_sec": 19.25,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {
+        "Maya": "shrink_tiny"
+      }
+    },
+    {
+      "shot_number": 18,
+      "line_number": 11,
+      "beat": "PRICE",
+      "narration_text": "woman in town disappeared too!",
+      "visual_description": "Rich Maya clutches her shopping bag before shrinking tiny and disappearing into thin air. (Focus on action & reaction)",
+      "characters": [
+        "Maya"
+      ],
+      "character_expressions": {
+        "Maya": "scared"
+      },
+      "character_actions": {
+        "Maya": "react_shock"
+      },
+      "environment": "park",
+      "props": [
+        "luxury_mansion_bags"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "dolly_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.371,
+      "start_time_sec": 20.62,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {
+        "Maya": "shrink_tiny"
+      }
+    },
+    {
+      "shot_number": 19,
+      "line_number": 12,
+      "beat": "DARK_SECRET",
+      "narration_text": "Everyone thought something was kidnapping them.",
+      "visual_description": "Green CRT security camera feed tracking Businessman shrinking straight down near the baseboard.",
+      "characters": [
+        "Businessman"
+      ],
+      "character_expressions": {
+        "Businessman": "scared"
+      },
+      "character_actions": {
+        "Businessman": "sneak_tiptoe"
+      },
+      "environment": "bank_cctv",
+      "props": [],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "dolly_zoom",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "tv_static"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.528,
+      "start_time_sec": 21.99,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {
+        "Businessman": "shrink_vanish"
+      }
+    },
+    {
+      "shot_number": 20,
+      "line_number": 12,
+      "beat": "DARK_SECRET",
+      "narration_text": "So I checked the security cameras...",
+      "visual_description": "Green CRT security camera feed tracking Businessman shrinking straight down near the baseboard. (Focus on action & reaction)",
+      "characters": [
+        "Businessman"
+      ],
+      "character_expressions": {
+        "Businessman": "scared"
+      },
+      "character_actions": {
+        "Businessman": "sneak_tiptoe"
+      },
+      "environment": "bank_cctv",
+      "props": [],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "pan_across",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.528,
+      "start_time_sec": 23.52,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {
+        "Businessman": "shrink_vanish"
+      }
+    },
+    {
+      "shot_number": 21,
+      "line_number": 13,
+      "beat": "LOOPHOLE",
+      "narration_text": "But they weren't gone.",
+      "visual_description": "Macro push-in onto a cracked wooden baseboard and dark floorboard crevice.",
+      "characters": [],
+      "character_expressions": {},
+      "character_actions": {},
+      "environment": "house",
+      "props": [
+        "floorboard_wall_hideout"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "floor_creak"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.071,
+      "start_time_sec": 25.05,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 22,
+      "line_number": 14,
+      "beat": "LOOPHOLE",
+      "narration_text": "They had become SO SMALL that they were living inside the walls, hiding between floorboards!",
+      "visual_description": "Macro angle into the lit wall crack showing three tiny citizens scurrying between floorboards!",
+      "characters": [],
+      "character_expressions": {},
+      "character_actions": {},
+      "environment": "house",
+      "props": [
+        "floorboard_wall_hideout"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 4.362,
+      "start_time_sec": 26.12,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 23,
+      "line_number": 15,
+      "beat": "SAVE",
+      "narration_text": "Then I looked down and saw a tiny man standing on my shoe.",
+      "visual_description": "Macro close-up on a giant blue sneaker with a miniature suited Businessman standing on the toe!",
+      "characters": [
+        "Businessman"
+      ],
+      "character_expressions": {
+        "Businessman": "scared"
+      },
+      "character_actions": {
+        "Businessman": "panic_look"
+      },
+      "environment": "house",
+      "props": [
+        "shoe_closeup_stage"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 2.926,
+      "start_time_sec": 30.48,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Businessman": "shoe_tiny_man"
+      }
+    },
+    {
+      "shot_number": 24,
+      "line_number": 16,
+      "beat": "SAVE",
+      "narration_text": "He screamed... PLEASE! DON'T BUY ANYTHING!",
+      "visual_description": "Tiny Businessman standing on Alex's giant shoe toe flails both arms frantically screaming upward!",
+      "characters": [
+        "Businessman"
+      ],
+      "character_expressions": {
+        "Businessman": "crying"
+      },
+      "character_actions": {
+        "Businessman": "react_shock"
+      },
+      "environment": "house",
+      "props": [
+        "shoe_closeup_stage"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 2.586,
+      "start_time_sec": 33.41,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "screen_shake"
+      ],
+      "body_states": {
+        "Businessman": "shoe_tiny_man"
+      }
+    },
+    {
+      "shot_number": 25,
+      "line_number": 17,
+      "beat": "SAVE",
+      "narration_text": "I looked at the price tag on my burger.",
+      "visual_description": "Alex glances nervously down at the juicy burger held near the diner counter.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Alex": "react_shock"
+      },
+      "environment": "house",
+      "props": [
+        "height_burger_counter"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "drone_orbit",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.567,
+      "start_time_sec": 36.0,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 26,
+      "line_number": 18,
+      "beat": "SAVE",
+      "narration_text": "ONE MORE INCH.",
+      "visual_description": "Dramatic dark macro crash-zoom on giant burger with glowing red price tag reading ONE MORE INCH.",
+      "characters": [],
+      "character_expressions": {},
+      "character_actions": {},
+      "environment": "secret_room",
+      "props": [
+        "burger_one_inch_tag"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "crash_zoom",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.202,
+      "start_time_sec": 37.56,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "screen_shake"
+      ],
+      "body_states": {}
+    }
+  ]
+}

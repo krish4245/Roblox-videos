@@ -1,0 +1,62 @@
+{
+  "character_id": "maya",
+  "name": "Maya",
+  "role": "loved_one",
+  "age_appearance": "kid",
+  "proportions": {
+    "height_scale": 0.86,
+    "torso_width": 0.9,
+    "limb_thickness": 0.9,
+    "head_scale": 1.06
+  },
+  "skin_tone": [
+    0.96,
+    0.8,
+    0.68
+  ],
+  "eye_color": [
+    0.22,
+    0.45,
+    0.22
+  ],
+  "eye_scale": 1.18,
+  "freckles": true,
+  "hair": {
+    "style": "ponytail",
+    "color": [
+      0.35,
+      0.18,
+      0.08
+    ]
+  },
+  "clothing": {
+    "shirt_color": [
+      0.84,
+      0.34,
+      0.96
+    ],
+    "shirt_pattern": "hoodie",
+    "accent_color": [
+      0.98,
+      0.92,
+      0.96
+    ],
+    "pants_color": [
+      0.18,
+      0.32,
+      0.56
+    ],
+    "shoes_color": [
+      0.12,
+      0.12,
+      0.14
+    ]
+  },
+  "accessories": [
+    "headband"
+  ],
+  "default_expression": "smiling",
+  "voice_profile": "energetic_story",
+  "blend_asset_path": null,
+  "face_sheet_path": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\Roblox-Story-Studio\\assets\\textures\\faces\\maya_faces.png"
+}

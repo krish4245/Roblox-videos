@@ -1,0 +1,3313 @@
+{
+  "fps": 30,
+  "transition_frames": 14,
+  "total_duration_sec": 79.9333,
+  "total_frames": 2398,
+  "word_count": 200,
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene_01_hook",
+      "title": "LIVE TITLE",
+      "start_sec": 0.0,
+      "duration_sec": 13.5333,
+      "frames": 406,
+      "lead_pad_sec": 0.45,
+      "speech_dur_sec": 10.944,
+      "alex_range": [
+        0,
+        271
+      ],
+      "text": "Look at this video's title right now. When you hit play or tap like, a tiny program behind the scenes notices. Moments later, it rewrites the title for everyone watching.",
+      "words": [
+        {
+          "word": "Look",
+          "startSec": 0.55,
+          "endSec": 0.8,
+          "startFrame": 16,
+          "endFrame": 24,
+          "breakAfter": false
+        },
+        {
+          "word": "at",
+          "startSec": 0.8132,
+          "endSec": 0.8932,
+          "startFrame": 24,
+          "endFrame": 27,
+          "breakAfter": false
+        },
+        {
+          "word": "this",
+          "startSec": 0.9052,
+          "endSec": 1.0631,
+          "startFrame": 27,
+          "endFrame": 32,
+          "breakAfter": false
+        },
+        {
+          "word": "video's",
+          "startSec": 1.0763,
+          "endSec": 1.55,
+          "startFrame": 32,
+          "endFrame": 46,
+          "breakAfter": false
+        },
+        {
+          "word": "title",
+          "startSec": 1.5632,
+          "endSec": 1.9448,
+          "startFrame": 47,
+          "endFrame": 58,
+          "breakAfter": false
+        },
+        {
+          "word": "right",
+          "startSec": 1.9579,
+          "endSec": 2.1684,
+          "startFrame": 59,
+          "endFrame": 65,
+          "breakAfter": false
+        },
+        {
+          "word": "now.",
+          "startSec": 2.1816,
+          "endSec": 2.4974,
+          "startFrame": 65,
+          "endFrame": 75,
+          "breakAfter": true
+        },
+        {
+          "word": "When",
+          "startSec": 2.8816,
+          "endSec": 3.0921,
+          "startFrame": 86,
+          "endFrame": 93,
+          "breakAfter": false
+        },
+        {
+          "word": "you",
+          "startSec": 3.1053,
+          "endSec": 3.1853,
+          "startFrame": 93,
+          "endFrame": 96,
+          "breakAfter": false
+        },
+        {
+          "word": "hit",
+          "startSec": 3.1842,
+          "endSec": 3.3947,
+          "startFrame": 96,
+          "endFrame": 102,
+          "breakAfter": false
+        },
+        {
+          "word": "play",
+          "startSec": 3.4079,
+          "endSec": 3.7369,
+          "startFrame": 102,
+          "endFrame": 112,
+          "breakAfter": false
+        },
+        {
+          "word": "or",
+          "startSec": 3.75,
+          "endSec": 3.8684,
+          "startFrame": 112,
+          "endFrame": 116,
+          "breakAfter": false
+        },
+        {
+          "word": "tap",
+          "startSec": 3.8816,
+          "endSec": 4.1974,
+          "startFrame": 116,
+          "endFrame": 126,
+          "breakAfter": false
+        },
+        {
+          "word": "like,",
+          "startSec": 4.2105,
+          "endSec": 4.5263,
+          "startFrame": 126,
+          "endFrame": 136,
+          "breakAfter": false
+        },
+        {
+          "word": "a",
+          "startSec": 4.8552,
+          "endSec": 4.9352,
+          "startFrame": 146,
+          "endFrame": 148,
+          "breakAfter": false
+        },
+        {
+          "word": "tiny",
+          "startSec": 4.9079,
+          "endSec": 5.25,
+          "startFrame": 147,
+          "endFrame": 158,
+          "breakAfter": false
+        },
+        {
+          "word": "program",
+          "startSec": 5.2632,
+          "endSec": 5.8027,
+          "startFrame": 158,
+          "endFrame": 174,
+          "breakAfter": false
+        },
+        {
+          "word": "behind",
+          "startSec": 5.8158,
+          "endSec": 6.2763,
+          "startFrame": 174,
+          "endFrame": 188,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 6.2895,
+          "endSec": 6.3695,
+          "startFrame": 189,
+          "endFrame": 191,
+          "breakAfter": false
+        },
+        {
+          "word": "scenes",
+          "startSec": 6.3684,
+          "endSec": 6.7368,
+          "startFrame": 191,
+          "endFrame": 202,
+          "breakAfter": false
+        },
+        {
+          "word": "notices.",
+          "startSec": 6.75,
+          "endSec": 7.3816,
+          "startFrame": 202,
+          "endFrame": 221,
+          "breakAfter": true
+        },
+        {
+          "word": "Moments",
+          "startSec": 7.7632,
+          "endSec": 8.2764,
+          "startFrame": 233,
+          "endFrame": 248,
+          "breakAfter": false
+        },
+        {
+          "word": "later,",
+          "startSec": 8.2895,
+          "endSec": 8.6711,
+          "startFrame": 249,
+          "endFrame": 260,
+          "breakAfter": false
+        },
+        {
+          "word": "it",
+          "startSec": 8.8158,
+          "endSec": 8.9079,
+          "startFrame": 264,
+          "endFrame": 267,
+          "breakAfter": false
+        },
+        {
+          "word": "rewrites",
+          "startSec": 8.921,
+          "endSec": 9.3684,
+          "startFrame": 268,
+          "endFrame": 281,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 9.3816,
+          "endSec": 9.4737,
+          "startFrame": 281,
+          "endFrame": 284,
+          "breakAfter": false
+        },
+        {
+          "word": "title",
+          "startSec": 9.4868,
+          "endSec": 9.8815,
+          "startFrame": 285,
+          "endFrame": 296,
+          "breakAfter": false
+        },
+        {
+          "word": "for",
+          "startSec": 9.8948,
+          "endSec": 10.0922,
+          "startFrame": 297,
+          "endFrame": 303,
+          "breakAfter": false
+        },
+        {
+          "word": "everyone",
+          "startSec": 10.1316,
+          "endSec": 10.5526,
+          "startFrame": 304,
+          "endFrame": 317,
+          "breakAfter": false
+        },
+        {
+          "word": "watching.",
+          "startSec": 10.5658,
+          "endSec": 11.0132,
+          "startFrame": 317,
+          "endFrame": 330,
+          "breakAfter": true
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "scene_id": "scene_02_restaurant_api",
+      "title": "THE WAITER & VIP PASS",
+      "start_sec": 13.5333,
+      "duration_sec": 16.3,
+      "frames": 489,
+      "lead_pad_sec": 0.45,
+      "speech_dur_sec": 14.808,
+      "alex_range": [
+        272,
+        674
+      ],
+      "text": "Think of YouTube like a busy restaurant. The kitchen holds your live view and like counts. A tiny waiter runs between your screen and the kitchen carrying short notes. We call that waiter an API, and our VIP kitchen pass is OAuth.",
+      "words": [
+        {
+          "word": "Think",
+          "startSec": 14.0833,
+          "endSec": 14.3859,
+          "startFrame": 422,
+          "endFrame": 432,
+          "breakAfter": false
+        },
+        {
+          "word": "of",
+          "startSec": 14.3991,
+          "endSec": 14.4912,
+          "startFrame": 432,
+          "endFrame": 435,
+          "breakAfter": false
+        },
+        {
+          "word": "YouTube",
+          "startSec": 14.5043,
+          "endSec": 14.9385,
+          "startFrame": 435,
+          "endFrame": 448,
+          "breakAfter": false
+        },
+        {
+          "word": "like",
+          "startSec": 14.9517,
+          "endSec": 15.0964,
+          "startFrame": 449,
+          "endFrame": 453,
+          "breakAfter": false
+        },
+        {
+          "word": "a",
+          "startSec": 15.1096,
+          "endSec": 15.1896,
+          "startFrame": 453,
+          "endFrame": 456,
+          "breakAfter": false
+        },
+        {
+          "word": "busy",
+          "startSec": 15.1754,
+          "endSec": 15.5044,
+          "startFrame": 455,
+          "endFrame": 465,
+          "breakAfter": false
+        },
+        {
+          "word": "restaurant.",
+          "startSec": 15.5175,
+          "endSec": 16.0833,
+          "startFrame": 466,
+          "endFrame": 482,
+          "breakAfter": true
+        },
+        {
+          "word": "The",
+          "startSec": 16.4675,
+          "endSec": 16.6649,
+          "startFrame": 494,
+          "endFrame": 500,
+          "breakAfter": false
+        },
+        {
+          "word": "kitchen",
+          "startSec": 16.678,
+          "endSec": 17.0201,
+          "startFrame": 500,
+          "endFrame": 511,
+          "breakAfter": false
+        },
+        {
+          "word": "holds",
+          "startSec": 17.0333,
+          "endSec": 17.3491,
+          "startFrame": 511,
+          "endFrame": 520,
+          "breakAfter": false
+        },
+        {
+          "word": "your",
+          "startSec": 17.3623,
+          "endSec": 17.4675,
+          "startFrame": 521,
+          "endFrame": 524,
+          "breakAfter": false
+        },
+        {
+          "word": "live",
+          "startSec": 17.4807,
+          "endSec": 17.8097,
+          "startFrame": 524,
+          "endFrame": 534,
+          "breakAfter": false
+        },
+        {
+          "word": "view",
+          "startSec": 17.8228,
+          "endSec": 18.0991,
+          "startFrame": 535,
+          "endFrame": 543,
+          "breakAfter": false
+        },
+        {
+          "word": "and",
+          "startSec": 18.3885,
+          "endSec": 18.4937,
+          "startFrame": 552,
+          "endFrame": 555,
+          "breakAfter": false
+        },
+        {
+          "word": "like",
+          "startSec": 18.507,
+          "endSec": 18.678,
+          "startFrame": 555,
+          "endFrame": 560,
+          "breakAfter": false
+        },
+        {
+          "word": "counts.",
+          "startSec": 18.6912,
+          "endSec": 19.2307,
+          "startFrame": 561,
+          "endFrame": 577,
+          "breakAfter": true
+        },
+        {
+          "word": "A",
+          "startSec": 19.6123,
+          "endSec": 19.7833,
+          "startFrame": 588,
+          "endFrame": 594,
+          "breakAfter": false
+        },
+        {
+          "word": "tiny",
+          "startSec": 19.7965,
+          "endSec": 20.0991,
+          "startFrame": 594,
+          "endFrame": 603,
+          "breakAfter": false
+        },
+        {
+          "word": "waiter",
+          "startSec": 20.1123,
+          "endSec": 20.4413,
+          "startFrame": 603,
+          "endFrame": 613,
+          "breakAfter": false
+        },
+        {
+          "word": "runs",
+          "startSec": 20.4543,
+          "endSec": 20.6648,
+          "startFrame": 614,
+          "endFrame": 620,
+          "breakAfter": false
+        },
+        {
+          "word": "between",
+          "startSec": 20.678,
+          "endSec": 21.0596,
+          "startFrame": 620,
+          "endFrame": 632,
+          "breakAfter": false
+        },
+        {
+          "word": "your",
+          "startSec": 21.0728,
+          "endSec": 21.178,
+          "startFrame": 632,
+          "endFrame": 635,
+          "breakAfter": false
+        },
+        {
+          "word": "screen",
+          "startSec": 21.1912,
+          "endSec": 21.7044,
+          "startFrame": 636,
+          "endFrame": 651,
+          "breakAfter": false
+        },
+        {
+          "word": "and",
+          "startSec": 21.8623,
+          "endSec": 21.9807,
+          "startFrame": 656,
+          "endFrame": 659,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 21.9938,
+          "endSec": 22.0859,
+          "startFrame": 660,
+          "endFrame": 663,
+          "breakAfter": false
+        },
+        {
+          "word": "kitchen",
+          "startSec": 22.0991,
+          "endSec": 22.4675,
+          "startFrame": 663,
+          "endFrame": 674,
+          "breakAfter": false
+        },
+        {
+          "word": "carrying",
+          "startSec": 22.4807,
+          "endSec": 22.9412,
+          "startFrame": 674,
+          "endFrame": 688,
+          "breakAfter": false
+        },
+        {
+          "word": "short",
+          "startSec": 22.9543,
+          "endSec": 23.2175,
+          "startFrame": 689,
+          "endFrame": 697,
+          "breakAfter": false
+        },
+        {
+          "word": "notes.",
+          "startSec": 23.2307,
+          "endSec": 23.6386,
+          "startFrame": 697,
+          "endFrame": 709,
+          "breakAfter": true
+        },
+        {
+          "word": "We",
+          "startSec": 24.0201,
+          "endSec": 24.2306,
+          "startFrame": 721,
+          "endFrame": 727,
+          "breakAfter": false
+        },
+        {
+          "word": "call",
+          "startSec": 24.2438,
+          "endSec": 24.4806,
+          "startFrame": 727,
+          "endFrame": 734,
+          "breakAfter": false
+        },
+        {
+          "word": "that",
+          "startSec": 24.4938,
+          "endSec": 24.6648,
+          "startFrame": 735,
+          "endFrame": 740,
+          "breakAfter": false
+        },
+        {
+          "word": "waiter",
+          "startSec": 24.6781,
+          "endSec": 24.9544,
+          "startFrame": 740,
+          "endFrame": 749,
+          "breakAfter": false
+        },
+        {
+          "word": "an",
+          "startSec": 24.9675,
+          "endSec": 25.0596,
+          "startFrame": 749,
+          "endFrame": 752,
+          "breakAfter": false
+        },
+        {
+          "word": "API,",
+          "startSec": 25.0728,
+          "endSec": 25.7044,
+          "startFrame": 752,
+          "endFrame": 771,
+          "breakAfter": false
+        },
+        {
+          "word": "and",
+          "startSec": 25.9281,
+          "endSec": 26.0597,
+          "startFrame": 778,
+          "endFrame": 782,
+          "breakAfter": false
+        },
+        {
+          "word": "our",
+          "startSec": 26.0728,
+          "endSec": 26.2175,
+          "startFrame": 782,
+          "endFrame": 787,
+          "breakAfter": false
+        },
+        {
+          "word": "VIP",
+          "startSec": 26.2307,
+          "endSec": 26.8886,
+          "startFrame": 787,
+          "endFrame": 807,
+          "breakAfter": false
+        },
+        {
+          "word": "kitchen",
+          "startSec": 26.9017,
+          "endSec": 27.2701,
+          "startFrame": 807,
+          "endFrame": 818,
+          "breakAfter": false
+        },
+        {
+          "word": "pass",
+          "startSec": 27.2833,
+          "endSec": 27.6386,
+          "startFrame": 818,
+          "endFrame": 829,
+          "breakAfter": false
+        },
+        {
+          "word": "is",
+          "startSec": 27.6649,
+          "endSec": 27.8491,
+          "startFrame": 830,
+          "endFrame": 835,
+          "breakAfter": false
+        },
+        {
+          "word": "OAuth.",
+          "startSec": 27.8623,
+          "endSec": 28.4018,
+          "startFrame": 836,
+          "endFrame": 852,
+          "breakAfter": true
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "scene_id": "scene_03_polling_menu",
+      "title": "POLLING & THE MENU",
+      "start_sec": 29.8333,
+      "duration_sec": 12.8333,
+      "frames": 385,
+      "lead_pad_sec": 0.35,
+      "speech_dur_sec": 11.448,
+      "alex_range": [
+        675,
+        1262
+      ],
+      "text": "Next, we ring the bell every minute to check if anyone new walked in. Asking repeatedly is called polling. Only when the counts change does the waiter grab a marker and write the new title on the menu.",
+      "words": [
+        {
+          "word": "Next,",
+          "startSec": 30.2833,
+          "endSec": 30.8096,
+          "startFrame": 909,
+          "endFrame": 924,
+          "breakAfter": false
+        },
+        {
+          "word": "we",
+          "startSec": 30.9543,
+          "endSec": 31.0727,
+          "startFrame": 929,
+          "endFrame": 932,
+          "breakAfter": false
+        },
+        {
+          "word": "ring",
+          "startSec": 31.0859,
+          "endSec": 31.2438,
+          "startFrame": 933,
+          "endFrame": 937,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 31.257,
+          "endSec": 31.337,
+          "startFrame": 938,
+          "endFrame": 940,
+          "breakAfter": false
+        },
+        {
+          "word": "bell",
+          "startSec": 31.3491,
+          "endSec": 31.6254,
+          "startFrame": 940,
+          "endFrame": 949,
+          "breakAfter": false
+        },
+        {
+          "word": "every",
+          "startSec": 31.6385,
+          "endSec": 31.849,
+          "startFrame": 949,
+          "endFrame": 955,
+          "breakAfter": false
+        },
+        {
+          "word": "minute",
+          "startSec": 31.8623,
+          "endSec": 32.1123,
+          "startFrame": 956,
+          "endFrame": 963,
+          "breakAfter": false
+        },
+        {
+          "word": "to",
+          "startSec": 32.1254,
+          "endSec": 32.2054,
+          "startFrame": 964,
+          "endFrame": 966,
+          "breakAfter": false
+        },
+        {
+          "word": "check",
+          "startSec": 32.2175,
+          "endSec": 32.5333,
+          "startFrame": 967,
+          "endFrame": 976,
+          "breakAfter": false
+        },
+        {
+          "word": "if",
+          "startSec": 32.5465,
+          "endSec": 32.6517,
+          "startFrame": 976,
+          "endFrame": 980,
+          "breakAfter": false
+        },
+        {
+          "word": "anyone",
+          "startSec": 32.678,
+          "endSec": 33.007,
+          "startFrame": 980,
+          "endFrame": 990,
+          "breakAfter": false
+        },
+        {
+          "word": "new",
+          "startSec": 33.0201,
+          "endSec": 33.1911,
+          "startFrame": 991,
+          "endFrame": 996,
+          "breakAfter": false
+        },
+        {
+          "word": "walked",
+          "startSec": 33.2043,
+          "endSec": 33.4806,
+          "startFrame": 996,
+          "endFrame": 1004,
+          "breakAfter": false
+        },
+        {
+          "word": "in.",
+          "startSec": 33.4938,
+          "endSec": 33.6912,
+          "startFrame": 1005,
+          "endFrame": 1011,
+          "breakAfter": true
+        },
+        {
+          "word": "Asking",
+          "startSec": 34.0754,
+          "endSec": 34.5754,
+          "startFrame": 1022,
+          "endFrame": 1037,
+          "breakAfter": false
+        },
+        {
+          "word": "repeatedly",
+          "startSec": 34.5885,
+          "endSec": 35.1937,
+          "startFrame": 1038,
+          "endFrame": 1056,
+          "breakAfter": false
+        },
+        {
+          "word": "is",
+          "startSec": 35.207,
+          "endSec": 35.3254,
+          "startFrame": 1056,
+          "endFrame": 1060,
+          "breakAfter": false
+        },
+        {
+          "word": "called",
+          "startSec": 35.3385,
+          "endSec": 35.6411,
+          "startFrame": 1060,
+          "endFrame": 1069,
+          "breakAfter": false
+        },
+        {
+          "word": "polling.",
+          "startSec": 35.6543,
+          "endSec": 36.1148,
+          "startFrame": 1070,
+          "endFrame": 1083,
+          "breakAfter": true
+        },
+        {
+          "word": "Only",
+          "startSec": 36.4965,
+          "endSec": 36.8518,
+          "startFrame": 1095,
+          "endFrame": 1106,
+          "breakAfter": false
+        },
+        {
+          "word": "when",
+          "startSec": 36.8649,
+          "endSec": 36.9965,
+          "startFrame": 1106,
+          "endFrame": 1110,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 37.0096,
+          "endSec": 37.0896,
+          "startFrame": 1110,
+          "endFrame": 1113,
+          "breakAfter": false
+        },
+        {
+          "word": "counts",
+          "startSec": 37.1017,
+          "endSec": 37.4438,
+          "startFrame": 1113,
+          "endFrame": 1123,
+          "breakAfter": false
+        },
+        {
+          "word": "change",
+          "startSec": 37.457,
+          "endSec": 37.9044,
+          "startFrame": 1124,
+          "endFrame": 1137,
+          "breakAfter": false
+        },
+        {
+          "word": "does",
+          "startSec": 37.9175,
+          "endSec": 38.1017,
+          "startFrame": 1138,
+          "endFrame": 1143,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 38.1149,
+          "endSec": 38.207,
+          "startFrame": 1143,
+          "endFrame": 1146,
+          "breakAfter": false
+        },
+        {
+          "word": "waiter",
+          "startSec": 38.2201,
+          "endSec": 38.5227,
+          "startFrame": 1147,
+          "endFrame": 1156,
+          "breakAfter": false
+        },
+        {
+          "word": "grab",
+          "startSec": 38.5359,
+          "endSec": 38.7727,
+          "startFrame": 1156,
+          "endFrame": 1163,
+          "breakAfter": false
+        },
+        {
+          "word": "a",
+          "startSec": 38.7859,
+          "endSec": 38.8659,
+          "startFrame": 1164,
+          "endFrame": 1166,
+          "breakAfter": false
+        },
+        {
+          "word": "marker",
+          "startSec": 38.8517,
+          "endSec": 39.4307,
+          "startFrame": 1166,
+          "endFrame": 1183,
+          "breakAfter": false
+        },
+        {
+          "word": "and",
+          "startSec": 39.4701,
+          "endSec": 39.628,
+          "startFrame": 1184,
+          "endFrame": 1189,
+          "breakAfter": false
+        },
+        {
+          "word": "write",
+          "startSec": 39.6412,
+          "endSec": 39.8649,
+          "startFrame": 1189,
+          "endFrame": 1196,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 39.8781,
+          "endSec": 39.9702,
+          "startFrame": 1196,
+          "endFrame": 1199,
+          "breakAfter": false
+        },
+        {
+          "word": "new",
+          "startSec": 39.9833,
+          "endSec": 40.2465,
+          "startFrame": 1200,
+          "endFrame": 1207,
+          "breakAfter": false
+        },
+        {
+          "word": "title",
+          "startSec": 40.2596,
+          "endSec": 40.628,
+          "startFrame": 1208,
+          "endFrame": 1219,
+          "breakAfter": false
+        },
+        {
+          "word": "on",
+          "startSec": 40.6412,
+          "endSec": 40.7212,
+          "startFrame": 1219,
+          "endFrame": 1222,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 40.7333,
+          "endSec": 40.8133,
+          "startFrame": 1222,
+          "endFrame": 1224,
+          "breakAfter": false
+        },
+        {
+          "word": "menu.",
+          "startSec": 40.7991,
+          "endSec": 41.2333,
+          "startFrame": 1224,
+          "endFrame": 1237,
+          "breakAfter": true
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "scene_id": "scene_04_quota",
+      "title": "DAILY QUOTA",
+      "start_sec": 42.6667,
+      "duration_sec": 13.6333,
+      "frames": 409,
+      "lead_pad_sec": 0.35,
+      "speech_dur_sec": 12.24,
+      "alex_range": [
+        1263,
+        1747
+      ],
+      "text": "Why not ask every second? YouTube gives us a daily allowance of questions called a quota. Changing the title costs much more than just asking, so we only update the menu when the numbers actually change.",
+      "words": [
+        {
+          "word": "Why",
+          "startSec": 43.1167,
+          "endSec": 43.3272,
+          "startFrame": 1294,
+          "endFrame": 1300,
+          "breakAfter": false
+        },
+        {
+          "word": "not",
+          "startSec": 43.3404,
+          "endSec": 43.5378,
+          "startFrame": 1300,
+          "endFrame": 1306,
+          "breakAfter": false
+        },
+        {
+          "word": "ask",
+          "startSec": 43.5509,
+          "endSec": 43.7877,
+          "startFrame": 1307,
+          "endFrame": 1314,
+          "breakAfter": false
+        },
+        {
+          "word": "every",
+          "startSec": 43.8009,
+          "endSec": 43.9456,
+          "startFrame": 1314,
+          "endFrame": 1318,
+          "breakAfter": false
+        },
+        {
+          "word": "second?",
+          "startSec": 43.9588,
+          "endSec": 44.4325,
+          "startFrame": 1319,
+          "endFrame": 1333,
+          "breakAfter": true
+        },
+        {
+          "word": "YouTube",
+          "startSec": 44.8167,
+          "endSec": 45.3693,
+          "startFrame": 1344,
+          "endFrame": 1361,
+          "breakAfter": false
+        },
+        {
+          "word": "gives",
+          "startSec": 45.3825,
+          "endSec": 45.593,
+          "startFrame": 1361,
+          "endFrame": 1368,
+          "breakAfter": false
+        },
+        {
+          "word": "us",
+          "startSec": 45.6062,
+          "endSec": 45.7114,
+          "startFrame": 1368,
+          "endFrame": 1371,
+          "breakAfter": false
+        },
+        {
+          "word": "a",
+          "startSec": 45.7246,
+          "endSec": 45.8046,
+          "startFrame": 1372,
+          "endFrame": 1374,
+          "breakAfter": false
+        },
+        {
+          "word": "daily",
+          "startSec": 45.8035,
+          "endSec": 46.1851,
+          "startFrame": 1374,
+          "endFrame": 1386,
+          "breakAfter": false
+        },
+        {
+          "word": "allowance",
+          "startSec": 46.1983,
+          "endSec": 46.6457,
+          "startFrame": 1386,
+          "endFrame": 1399,
+          "breakAfter": false
+        },
+        {
+          "word": "of",
+          "startSec": 46.6588,
+          "endSec": 46.7509,
+          "startFrame": 1400,
+          "endFrame": 1403,
+          "breakAfter": false
+        },
+        {
+          "word": "questions",
+          "startSec": 46.7641,
+          "endSec": 47.2509,
+          "startFrame": 1403,
+          "endFrame": 1418,
+          "breakAfter": false
+        },
+        {
+          "word": "called",
+          "startSec": 47.2641,
+          "endSec": 47.5141,
+          "startFrame": 1418,
+          "endFrame": 1425,
+          "breakAfter": false
+        },
+        {
+          "word": "a",
+          "startSec": 47.5272,
+          "endSec": 47.6072,
+          "startFrame": 1426,
+          "endFrame": 1428,
+          "breakAfter": false
+        },
+        {
+          "word": "quota.",
+          "startSec": 47.5799,
+          "endSec": 48.0009,
+          "startFrame": 1427,
+          "endFrame": 1440,
+          "breakAfter": true
+        },
+        {
+          "word": "Changing",
+          "startSec": 48.3825,
+          "endSec": 48.843,
+          "startFrame": 1451,
+          "endFrame": 1465,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 48.8562,
+          "endSec": 48.9362,
+          "startFrame": 1466,
+          "endFrame": 1468,
+          "breakAfter": false
+        },
+        {
+          "word": "title",
+          "startSec": 48.9483,
+          "endSec": 49.3299,
+          "startFrame": 1468,
+          "endFrame": 1480,
+          "breakAfter": false
+        },
+        {
+          "word": "costs",
+          "startSec": 49.343,
+          "endSec": 49.764,
+          "startFrame": 1480,
+          "endFrame": 1493,
+          "breakAfter": false
+        },
+        {
+          "word": "much",
+          "startSec": 49.7772,
+          "endSec": 50.1062,
+          "startFrame": 1493,
+          "endFrame": 1503,
+          "breakAfter": false
+        },
+        {
+          "word": "more",
+          "startSec": 50.1193,
+          "endSec": 50.3693,
+          "startFrame": 1504,
+          "endFrame": 1511,
+          "breakAfter": false
+        },
+        {
+          "word": "than",
+          "startSec": 50.3825,
+          "endSec": 50.5009,
+          "startFrame": 1511,
+          "endFrame": 1515,
+          "breakAfter": false
+        },
+        {
+          "word": "just",
+          "startSec": 50.5141,
+          "endSec": 50.7904,
+          "startFrame": 1515,
+          "endFrame": 1524,
+          "breakAfter": false
+        },
+        {
+          "word": "asking,",
+          "startSec": 50.8035,
+          "endSec": 51.3561,
+          "startFrame": 1524,
+          "endFrame": 1541,
+          "breakAfter": false
+        },
+        {
+          "word": "so",
+          "startSec": 51.7641,
+          "endSec": 51.8693,
+          "startFrame": 1553,
+          "endFrame": 1556,
+          "breakAfter": false
+        },
+        {
+          "word": "we",
+          "startSec": 51.8825,
+          "endSec": 52.0272,
+          "startFrame": 1556,
+          "endFrame": 1561,
+          "breakAfter": false
+        },
+        {
+          "word": "only",
+          "startSec": 52.0404,
+          "endSec": 52.2904,
+          "startFrame": 1561,
+          "endFrame": 1569,
+          "breakAfter": false
+        },
+        {
+          "word": "update",
+          "startSec": 52.3035,
+          "endSec": 52.6456,
+          "startFrame": 1569,
+          "endFrame": 1579,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 52.6588,
+          "endSec": 52.7388,
+          "startFrame": 1580,
+          "endFrame": 1582,
+          "breakAfter": false
+        },
+        {
+          "word": "menu",
+          "startSec": 52.7509,
+          "endSec": 53.1325,
+          "startFrame": 1583,
+          "endFrame": 1594,
+          "breakAfter": false
+        },
+        {
+          "word": "when",
+          "startSec": 53.1457,
+          "endSec": 53.2641,
+          "startFrame": 1594,
+          "endFrame": 1598,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 53.2772,
+          "endSec": 53.3572,
+          "startFrame": 1598,
+          "endFrame": 1601,
+          "breakAfter": false
+        },
+        {
+          "word": "numbers",
+          "startSec": 53.3562,
+          "endSec": 53.7378,
+          "startFrame": 1601,
+          "endFrame": 1612,
+          "breakAfter": false
+        },
+        {
+          "word": "actually",
+          "startSec": 53.7509,
+          "endSec": 54.2509,
+          "startFrame": 1613,
+          "endFrame": 1628,
+          "breakAfter": false
+        },
+        {
+          "word": "change.",
+          "startSec": 54.2641,
+          "endSec": 54.8562,
+          "startFrame": 1628,
+          "endFrame": 1646,
+          "breakAfter": true
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "scene_id": "scene_05_delay",
+      "title": "HONEST DELAY",
+      "start_sec": 56.3,
+      "duration_sec": 13.7667,
+      "frames": 413,
+      "lead_pad_sec": 0.35,
+      "speech_dur_sec": 12.36,
+      "alex_range": [
+        1748,
+        2207
+      ],
+      "text": "Because the kitchen double-checks every view to block fake clicks, there is a small pause. It updates within a minute or so, not the exact second. Clean, simple, and zero wasted effort.",
+      "words": [
+        {
+          "word": "Because",
+          "startSec": 56.75,
+          "endSec": 57.079,
+          "startFrame": 1703,
+          "endFrame": 1712,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 57.0921,
+          "endSec": 57.1973,
+          "startFrame": 1713,
+          "endFrame": 1716,
+          "breakAfter": false
+        },
+        {
+          "word": "kitchen",
+          "startSec": 57.2105,
+          "endSec": 57.5526,
+          "startFrame": 1716,
+          "endFrame": 1727,
+          "breakAfter": false
+        },
+        {
+          "word": "double-checks",
+          "startSec": 57.5658,
+          "endSec": 58.1579,
+          "startFrame": 1727,
+          "endFrame": 1745,
+          "breakAfter": false
+        },
+        {
+          "word": "every",
+          "startSec": 58.2632,
+          "endSec": 58.5132,
+          "startFrame": 1748,
+          "endFrame": 1755,
+          "breakAfter": false
+        },
+        {
+          "word": "view",
+          "startSec": 58.5263,
+          "endSec": 58.7895,
+          "startFrame": 1756,
+          "endFrame": 1764,
+          "breakAfter": false
+        },
+        {
+          "word": "to",
+          "startSec": 58.8026,
+          "endSec": 58.8826,
+          "startFrame": 1764,
+          "endFrame": 1766,
+          "breakAfter": false
+        },
+        {
+          "word": "block",
+          "startSec": 58.8816,
+          "endSec": 59.2106,
+          "startFrame": 1766,
+          "endFrame": 1776,
+          "breakAfter": false
+        },
+        {
+          "word": "fake",
+          "startSec": 59.2237,
+          "endSec": 59.4342,
+          "startFrame": 1777,
+          "endFrame": 1783,
+          "breakAfter": false
+        },
+        {
+          "word": "clicks,",
+          "startSec": 59.4474,
+          "endSec": 59.9737,
+          "startFrame": 1783,
+          "endFrame": 1799,
+          "breakAfter": false
+        },
+        {
+          "word": "there",
+          "startSec": 60.1579,
+          "endSec": 60.3026,
+          "startFrame": 1805,
+          "endFrame": 1809,
+          "breakAfter": false
+        },
+        {
+          "word": "is",
+          "startSec": 60.3158,
+          "endSec": 60.4342,
+          "startFrame": 1809,
+          "endFrame": 1813,
+          "breakAfter": false
+        },
+        {
+          "word": "a",
+          "startSec": 60.4474,
+          "endSec": 60.5274,
+          "startFrame": 1813,
+          "endFrame": 1816,
+          "breakAfter": false
+        },
+        {
+          "word": "small",
+          "startSec": 60.5132,
+          "endSec": 60.8553,
+          "startFrame": 1815,
+          "endFrame": 1826,
+          "breakAfter": false
+        },
+        {
+          "word": "pause.",
+          "startSec": 60.8684,
+          "endSec": 61.3947,
+          "startFrame": 1826,
+          "endFrame": 1842,
+          "breakAfter": true
+        },
+        {
+          "word": "It",
+          "startSec": 61.779,
+          "endSec": 61.9764,
+          "startFrame": 1853,
+          "endFrame": 1859,
+          "breakAfter": false
+        },
+        {
+          "word": "updates",
+          "startSec": 61.9895,
+          "endSec": 62.3579,
+          "startFrame": 1860,
+          "endFrame": 1871,
+          "breakAfter": false
+        },
+        {
+          "word": "within",
+          "startSec": 62.371,
+          "endSec": 62.6342,
+          "startFrame": 1871,
+          "endFrame": 1879,
+          "breakAfter": false
+        },
+        {
+          "word": "a",
+          "startSec": 62.6474,
+          "endSec": 62.7274,
+          "startFrame": 1879,
+          "endFrame": 1882,
+          "breakAfter": false
+        },
+        {
+          "word": "minute",
+          "startSec": 62.7,
+          "endSec": 63.1079,
+          "startFrame": 1881,
+          "endFrame": 1893,
+          "breakAfter": false
+        },
+        {
+          "word": "or",
+          "startSec": 63.1474,
+          "endSec": 63.2658,
+          "startFrame": 1894,
+          "endFrame": 1898,
+          "breakAfter": false
+        },
+        {
+          "word": "so,",
+          "startSec": 63.279,
+          "endSec": 63.7264,
+          "startFrame": 1898,
+          "endFrame": 1912,
+          "breakAfter": false
+        },
+        {
+          "word": "not",
+          "startSec": 64.0158,
+          "endSec": 64.1868,
+          "startFrame": 1920,
+          "endFrame": 1926,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 64.2,
+          "endSec": 64.28,
+          "startFrame": 1926,
+          "endFrame": 1928,
+          "breakAfter": false
+        },
+        {
+          "word": "exact",
+          "startSec": 64.2921,
+          "endSec": 64.7526,
+          "startFrame": 1929,
+          "endFrame": 1943,
+          "breakAfter": false
+        },
+        {
+          "word": "second.",
+          "startSec": 64.7658,
+          "endSec": 65.2395,
+          "startFrame": 1943,
+          "endFrame": 1957,
+          "breakAfter": true
+        },
+        {
+          "word": "Clean,",
+          "startSec": 65.621,
+          "endSec": 66.1605,
+          "startFrame": 1969,
+          "endFrame": 1985,
+          "breakAfter": false
+        },
+        {
+          "word": "simple,",
+          "startSec": 66.5684,
+          "endSec": 67.0158,
+          "startFrame": 1997,
+          "endFrame": 2010,
+          "breakAfter": false
+        },
+        {
+          "word": "and",
+          "startSec": 67.3448,
+          "endSec": 67.4248,
+          "startFrame": 2020,
+          "endFrame": 2023,
+          "breakAfter": false
+        },
+        {
+          "word": "zero",
+          "startSec": 67.45,
+          "endSec": 67.8053,
+          "startFrame": 2024,
+          "endFrame": 2034,
+          "breakAfter": false
+        },
+        {
+          "word": "wasted",
+          "startSec": 67.8184,
+          "endSec": 68.2131,
+          "startFrame": 2035,
+          "endFrame": 2046,
+          "breakAfter": false
+        },
+        {
+          "word": "effort.",
+          "startSec": 68.2263,
+          "endSec": 68.6079,
+          "startFrame": 2047,
+          "endFrame": 2058,
+          "breakAfter": true
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "scene_id": "scene_06_endcard",
+      "title": "LIKE TO CHANGE ME",
+      "start_sec": 70.0667,
+      "duration_sec": 9.8667,
+      "frames": 296,
+      "lead_pad_sec": 0.35,
+      "speech_dur_sec": 7.656,
+      "alex_range": [
+        2208,
+        2456
+      ],
+      "text": "Every view and every like becomes part of the title itself. So go ahead, tap that like button, and watch me change.",
+      "words": [
+        {
+          "word": "Every",
+          "startSec": 70.5167,
+          "endSec": 70.8325,
+          "startFrame": 2116,
+          "endFrame": 2125,
+          "breakAfter": false
+        },
+        {
+          "word": "view",
+          "startSec": 70.8457,
+          "endSec": 71.201,
+          "startFrame": 2125,
+          "endFrame": 2136,
+          "breakAfter": false
+        },
+        {
+          "word": "and",
+          "startSec": 71.3851,
+          "endSec": 71.5298,
+          "startFrame": 2142,
+          "endFrame": 2146,
+          "breakAfter": false
+        },
+        {
+          "word": "every",
+          "startSec": 71.543,
+          "endSec": 71.793,
+          "startFrame": 2146,
+          "endFrame": 2154,
+          "breakAfter": false
+        },
+        {
+          "word": "like",
+          "startSec": 71.8062,
+          "endSec": 72.0299,
+          "startFrame": 2154,
+          "endFrame": 2161,
+          "breakAfter": false
+        },
+        {
+          "word": "becomes",
+          "startSec": 72.043,
+          "endSec": 72.4377,
+          "startFrame": 2161,
+          "endFrame": 2173,
+          "breakAfter": false
+        },
+        {
+          "word": "part",
+          "startSec": 72.4509,
+          "endSec": 72.7404,
+          "startFrame": 2174,
+          "endFrame": 2182,
+          "breakAfter": false
+        },
+        {
+          "word": "of",
+          "startSec": 72.7535,
+          "endSec": 72.8335,
+          "startFrame": 2183,
+          "endFrame": 2185,
+          "breakAfter": false
+        },
+        {
+          "word": "the",
+          "startSec": 72.8325,
+          "endSec": 72.9125,
+          "startFrame": 2185,
+          "endFrame": 2187,
+          "breakAfter": false
+        },
+        {
+          "word": "title",
+          "startSec": 72.9114,
+          "endSec": 73.2798,
+          "startFrame": 2187,
+          "endFrame": 2198,
+          "breakAfter": false
+        },
+        {
+          "word": "itself.",
+          "startSec": 73.293,
+          "endSec": 73.8325,
+          "startFrame": 2199,
+          "endFrame": 2215,
+          "breakAfter": true
+        },
+        {
+          "word": "So",
+          "startSec": 74.2167,
+          "endSec": 74.4667,
+          "startFrame": 2226,
+          "endFrame": 2234,
+          "breakAfter": false
+        },
+        {
+          "word": "go",
+          "startSec": 74.4799,
+          "endSec": 74.6509,
+          "startFrame": 2234,
+          "endFrame": 2240,
+          "breakAfter": false
+        },
+        {
+          "word": "ahead,",
+          "startSec": 74.6641,
+          "endSec": 74.9931,
+          "startFrame": 2240,
+          "endFrame": 2250,
+          "breakAfter": false
+        },
+        {
+          "word": "tap",
+          "startSec": 75.3219,
+          "endSec": 75.5851,
+          "startFrame": 2260,
+          "endFrame": 2268,
+          "breakAfter": false
+        },
+        {
+          "word": "that",
+          "startSec": 75.5983,
+          "endSec": 75.7167,
+          "startFrame": 2268,
+          "endFrame": 2272,
+          "breakAfter": false
+        },
+        {
+          "word": "like",
+          "startSec": 75.7299,
+          "endSec": 75.8878,
+          "startFrame": 2272,
+          "endFrame": 2277,
+          "breakAfter": false
+        },
+        {
+          "word": "button,",
+          "startSec": 75.9009,
+          "endSec": 76.3088,
+          "startFrame": 2277,
+          "endFrame": 2289,
+          "breakAfter": false
+        },
+        {
+          "word": "and",
+          "startSec": 76.6509,
+          "endSec": 76.7561,
+          "startFrame": 2300,
+          "endFrame": 2303,
+          "breakAfter": false
+        },
+        {
+          "word": "watch",
+          "startSec": 76.7693,
+          "endSec": 77.0061,
+          "startFrame": 2303,
+          "endFrame": 2310,
+          "breakAfter": false
+        },
+        {
+          "word": "me",
+          "startSec": 77.0193,
+          "endSec": 77.1245,
+          "startFrame": 2311,
+          "endFrame": 2314,
+          "breakAfter": false
+        },
+        {
+          "word": "change.",
+          "startSec": 77.1377,
+          "endSec": 77.6772,
+          "startFrame": 2314,
+          "endFrame": 2330,
+          "breakAfter": true
+        }
+      ]
+    }
+  ],
+  "all_words": [
+    {
+      "word": "Look",
+      "startSec": 0.55,
+      "endSec": 0.8,
+      "startFrame": 16,
+      "endFrame": 24,
+      "breakAfter": false
+    },
+    {
+      "word": "at",
+      "startSec": 0.8132,
+      "endSec": 0.8932,
+      "startFrame": 24,
+      "endFrame": 27,
+      "breakAfter": false
+    },
+    {
+      "word": "this",
+      "startSec": 0.9052,
+      "endSec": 1.0631,
+      "startFrame": 27,
+      "endFrame": 32,
+      "breakAfter": false
+    },
+    {
+      "word": "video's",
+      "startSec": 1.0763,
+      "endSec": 1.55,
+      "startFrame": 32,
+      "endFrame": 46,
+      "breakAfter": false
+    },
+    {
+      "word": "title",
+      "startSec": 1.5632,
+      "endSec": 1.9448,
+      "startFrame": 47,
+      "endFrame": 58,
+      "breakAfter": false
+    },
+    {
+      "word": "right",
+      "startSec": 1.9579,
+      "endSec": 2.1684,
+      "startFrame": 59,
+      "endFrame": 65,
+      "breakAfter": false
+    },
+    {
+      "word": "now.",
+      "startSec": 2.1816,
+      "endSec": 2.4974,
+      "startFrame": 65,
+      "endFrame": 75,
+      "breakAfter": true
+    },
+    {
+      "word": "When",
+      "startSec": 2.8816,
+      "endSec": 3.0921,
+      "startFrame": 86,
+      "endFrame": 93,
+      "breakAfter": false
+    },
+    {
+      "word": "you",
+      "startSec": 3.1053,
+      "endSec": 3.1853,
+      "startFrame": 93,
+      "endFrame": 96,
+      "breakAfter": false
+    },
+    {
+      "word": "hit",
+      "startSec": 3.1842,
+      "endSec": 3.3947,
+      "startFrame": 96,
+      "endFrame": 102,
+      "breakAfter": false
+    },
+    {
+      "word": "play",
+      "startSec": 3.4079,
+      "endSec": 3.7369,
+      "startFrame": 102,
+      "endFrame": 112,
+      "breakAfter": false
+    },
+    {
+      "word": "or",
+      "startSec": 3.75,
+      "endSec": 3.8684,
+      "startFrame": 112,
+      "endFrame": 116,
+      "breakAfter": false
+    },
+    {
+      "word": "tap",
+      "startSec": 3.8816,
+      "endSec": 4.1974,
+      "startFrame": 116,
+      "endFrame": 126,
+      "breakAfter": false
+    },
+    {
+      "word": "like,",
+      "startSec": 4.2105,
+      "endSec": 4.5263,
+      "startFrame": 126,
+      "endFrame": 136,
+      "breakAfter": false
+    },
+    {
+      "word": "a",
+      "startSec": 4.8552,
+      "endSec": 4.9352,
+      "startFrame": 146,
+      "endFrame": 148,
+      "breakAfter": false
+    },
+    {
+      "word": "tiny",
+      "startSec": 4.9079,
+      "endSec": 5.25,
+      "startFrame": 147,
+      "endFrame": 158,
+      "breakAfter": false
+    },
+    {
+      "word": "program",
+      "startSec": 5.2632,
+      "endSec": 5.8027,
+      "startFrame": 158,
+      "endFrame": 174,
+      "breakAfter": false
+    },
+    {
+      "word": "behind",
+      "startSec": 5.8158,
+      "endSec": 6.2763,
+      "startFrame": 174,
+      "endFrame": 188,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 6.2895,
+      "endSec": 6.3695,
+      "startFrame": 189,
+      "endFrame": 191,
+      "breakAfter": false
+    },
+    {
+      "word": "scenes",
+      "startSec": 6.3684,
+      "endSec": 6.7368,
+      "startFrame": 191,
+      "endFrame": 202,
+      "breakAfter": false
+    },
+    {
+      "word": "notices.",
+      "startSec": 6.75,
+      "endSec": 7.3816,
+      "startFrame": 202,
+      "endFrame": 221,
+      "breakAfter": true
+    },
+    {
+      "word": "Moments",
+      "startSec": 7.7632,
+      "endSec": 8.2764,
+      "startFrame": 233,
+      "endFrame": 248,
+      "breakAfter": false
+    },
+    {
+      "word": "later,",
+      "startSec": 8.2895,
+      "endSec": 8.6711,
+      "startFrame": 249,
+      "endFrame": 260,
+      "breakAfter": false
+    },
+    {
+      "word": "it",
+      "startSec": 8.8158,
+      "endSec": 8.9079,
+      "startFrame": 264,
+      "endFrame": 267,
+      "breakAfter": false
+    },
+    {
+      "word": "rewrites",
+      "startSec": 8.921,
+      "endSec": 9.3684,
+      "startFrame": 268,
+      "endFrame": 281,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 9.3816,
+      "endSec": 9.4737,
+      "startFrame": 281,
+      "endFrame": 284,
+      "breakAfter": false
+    },
+    {
+      "word": "title",
+      "startSec": 9.4868,
+      "endSec": 9.8815,
+      "startFrame": 285,
+      "endFrame": 296,
+      "breakAfter": false
+    },
+    {
+      "word": "for",
+      "startSec": 9.8948,
+      "endSec": 10.0922,
+      "startFrame": 297,
+      "endFrame": 303,
+      "breakAfter": false
+    },
+    {
+      "word": "everyone",
+      "startSec": 10.1316,
+      "endSec": 10.5526,
+      "startFrame": 304,
+      "endFrame": 317,
+      "breakAfter": false
+    },
+    {
+      "word": "watching.",
+      "startSec": 10.5658,
+      "endSec": 11.0132,
+      "startFrame": 317,
+      "endFrame": 330,
+      "breakAfter": true
+    },
+    {
+      "word": "Think",
+      "startSec": 14.0833,
+      "endSec": 14.3859,
+      "startFrame": 422,
+      "endFrame": 432,
+      "breakAfter": false
+    },
+    {
+      "word": "of",
+      "startSec": 14.3991,
+      "endSec": 14.4912,
+      "startFrame": 432,
+      "endFrame": 435,
+      "breakAfter": false
+    },
+    {
+      "word": "YouTube",
+      "startSec": 14.5043,
+      "endSec": 14.9385,
+      "startFrame": 435,
+      "endFrame": 448,
+      "breakAfter": false
+    },
+    {
+      "word": "like",
+      "startSec": 14.9517,
+      "endSec": 15.0964,
+      "startFrame": 449,
+      "endFrame": 453,
+      "breakAfter": false
+    },
+    {
+      "word": "a",
+      "startSec": 15.1096,
+      "endSec": 15.1896,
+      "startFrame": 453,
+      "endFrame": 456,
+      "breakAfter": false
+    },
+    {
+      "word": "busy",
+      "startSec": 15.1754,
+      "endSec": 15.5044,
+      "startFrame": 455,
+      "endFrame": 465,
+      "breakAfter": false
+    },
+    {
+      "word": "restaurant.",
+      "startSec": 15.5175,
+      "endSec": 16.0833,
+      "startFrame": 466,
+      "endFrame": 482,
+      "breakAfter": true
+    },
+    {
+      "word": "The",
+      "startSec": 16.4675,
+      "endSec": 16.6649,
+      "startFrame": 494,
+      "endFrame": 500,
+      "breakAfter": false
+    },
+    {
+      "word": "kitchen",
+      "startSec": 16.678,
+      "endSec": 17.0201,
+      "startFrame": 500,
+      "endFrame": 511,
+      "breakAfter": false
+    },
+    {
+      "word": "holds",
+      "startSec": 17.0333,
+      "endSec": 17.3491,
+      "startFrame": 511,
+      "endFrame": 520,
+      "breakAfter": false
+    },
+    {
+      "word": "your",
+      "startSec": 17.3623,
+      "endSec": 17.4675,
+      "startFrame": 521,
+      "endFrame": 524,
+      "breakAfter": false
+    },
+    {
+      "word": "live",
+      "startSec": 17.4807,
+      "endSec": 17.8097,
+      "startFrame": 524,
+      "endFrame": 534,
+      "breakAfter": false
+    },
+    {
+      "word": "view",
+      "startSec": 17.8228,
+      "endSec": 18.0991,
+      "startFrame": 535,
+      "endFrame": 543,
+      "breakAfter": false
+    },
+    {
+      "word": "and",
+      "startSec": 18.3885,
+      "endSec": 18.4937,
+      "startFrame": 552,
+      "endFrame": 555,
+      "breakAfter": false
+    },
+    {
+      "word": "like",
+      "startSec": 18.507,
+      "endSec": 18.678,
+      "startFrame": 555,
+      "endFrame": 560,
+      "breakAfter": false
+    },
+    {
+      "word": "counts.",
+      "startSec": 18.6912,
+      "endSec": 19.2307,
+      "startFrame": 561,
+      "endFrame": 577,
+      "breakAfter": true
+    },
+    {
+      "word": "A",
+      "startSec": 19.6123,
+      "endSec": 19.7833,
+      "startFrame": 588,
+      "endFrame": 594,
+      "breakAfter": false
+    },
+    {
+      "word": "tiny",
+      "startSec": 19.7965,
+      "endSec": 20.0991,
+      "startFrame": 594,
+      "endFrame": 603,
+      "breakAfter": false
+    },
+    {
+      "word": "waiter",
+      "startSec": 20.1123,
+      "endSec": 20.4413,
+      "startFrame": 603,
+      "endFrame": 613,
+      "breakAfter": false
+    },
+    {
+      "word": "runs",
+      "startSec": 20.4543,
+      "endSec": 20.6648,
+      "startFrame": 614,
+      "endFrame": 620,
+      "breakAfter": false
+    },
+    {
+      "word": "between",
+      "startSec": 20.678,
+      "endSec": 21.0596,
+      "startFrame": 620,
+      "endFrame": 632,
+      "breakAfter": false
+    },
+    {
+      "word": "your",
+      "startSec": 21.0728,
+      "endSec": 21.178,
+      "startFrame": 632,
+      "endFrame": 635,
+      "breakAfter": false
+    },
+    {
+      "word": "screen",
+      "startSec": 21.1912,
+      "endSec": 21.7044,
+      "startFrame": 636,
+      "endFrame": 651,
+      "breakAfter": false
+    },
+    {
+      "word": "and",
+      "startSec": 21.8623,
+      "endSec": 21.9807,
+      "startFrame": 656,
+      "endFrame": 659,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 21.9938,
+      "endSec": 22.0859,
+      "startFrame": 660,
+      "endFrame": 663,
+      "breakAfter": false
+    },
+    {
+      "word": "kitchen",
+      "startSec": 22.0991,
+      "endSec": 22.4675,
+      "startFrame": 663,
+      "endFrame": 674,
+      "breakAfter": false
+    },
+    {
+      "word": "carrying",
+      "startSec": 22.4807,
+      "endSec": 22.9412,
+      "startFrame": 674,
+      "endFrame": 688,
+      "breakAfter": false
+    },
+    {
+      "word": "short",
+      "startSec": 22.9543,
+      "endSec": 23.2175,
+      "startFrame": 689,
+      "endFrame": 697,
+      "breakAfter": false
+    },
+    {
+      "word": "notes.",
+      "startSec": 23.2307,
+      "endSec": 23.6386,
+      "startFrame": 697,
+      "endFrame": 709,
+      "breakAfter": true
+    },
+    {
+      "word": "We",
+      "startSec": 24.0201,
+      "endSec": 24.2306,
+      "startFrame": 721,
+      "endFrame": 727,
+      "breakAfter": false
+    },
+    {
+      "word": "call",
+      "startSec": 24.2438,
+      "endSec": 24.4806,
+      "startFrame": 727,
+      "endFrame": 734,
+      "breakAfter": false
+    },
+    {
+      "word": "that",
+      "startSec": 24.4938,
+      "endSec": 24.6648,
+      "startFrame": 735,
+      "endFrame": 740,
+      "breakAfter": false
+    },
+    {
+      "word": "waiter",
+      "startSec": 24.6781,
+      "endSec": 24.9544,
+      "startFrame": 740,
+      "endFrame": 749,
+      "breakAfter": false
+    },
+    {
+      "word": "an",
+      "startSec": 24.9675,
+      "endSec": 25.0596,
+      "startFrame": 749,
+      "endFrame": 752,
+      "breakAfter": false
+    },
+    {
+      "word": "API,",
+      "startSec": 25.0728,
+      "endSec": 25.7044,
+      "startFrame": 752,
+      "endFrame": 771,
+      "breakAfter": false
+    },
+    {
+      "word": "and",
+      "startSec": 25.9281,
+      "endSec": 26.0597,
+      "startFrame": 778,
+      "endFrame": 782,
+      "breakAfter": false
+    },
+    {
+      "word": "our",
+      "startSec": 26.0728,
+      "endSec": 26.2175,
+      "startFrame": 782,
+      "endFrame": 787,
+      "breakAfter": false
+    },
+    {
+      "word": "VIP",
+      "startSec": 26.2307,
+      "endSec": 26.8886,
+      "startFrame": 787,
+      "endFrame": 807,
+      "breakAfter": false
+    },
+    {
+      "word": "kitchen",
+      "startSec": 26.9017,
+      "endSec": 27.2701,
+      "startFrame": 807,
+      "endFrame": 818,
+      "breakAfter": false
+    },
+    {
+      "word": "pass",
+      "startSec": 27.2833,
+      "endSec": 27.6386,
+      "startFrame": 818,
+      "endFrame": 829,
+      "breakAfter": false
+    },
+    {
+      "word": "is",
+      "startSec": 27.6649,
+      "endSec": 27.8491,
+      "startFrame": 830,
+      "endFrame": 835,
+      "breakAfter": false
+    },
+    {
+      "word": "OAuth.",
+      "startSec": 27.8623,
+      "endSec": 28.4018,
+      "startFrame": 836,
+      "endFrame": 852,
+      "breakAfter": true
+    },
+    {
+      "word": "Next,",
+      "startSec": 30.2833,
+      "endSec": 30.8096,
+      "startFrame": 909,
+      "endFrame": 924,
+      "breakAfter": false
+    },
+    {
+      "word": "we",
+      "startSec": 30.9543,
+      "endSec": 31.0727,
+      "startFrame": 929,
+      "endFrame": 932,
+      "breakAfter": false
+    },
+    {
+      "word": "ring",
+      "startSec": 31.0859,
+      "endSec": 31.2438,
+      "startFrame": 933,
+      "endFrame": 937,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 31.257,
+      "endSec": 31.337,
+      "startFrame": 938,
+      "endFrame": 940,
+      "breakAfter": false
+    },
+    {
+      "word": "bell",
+      "startSec": 31.3491,
+      "endSec": 31.6254,
+      "startFrame": 940,
+      "endFrame": 949,
+      "breakAfter": false
+    },
+    {
+      "word": "every",
+      "startSec": 31.6385,
+      "endSec": 31.849,
+      "startFrame": 949,
+      "endFrame": 955,
+      "breakAfter": false
+    },
+    {
+      "word": "minute",
+      "startSec": 31.8623,
+      "endSec": 32.1123,
+      "startFrame": 956,
+      "endFrame": 963,
+      "breakAfter": false
+    },
+    {
+      "word": "to",
+      "startSec": 32.1254,
+      "endSec": 32.2054,
+      "startFrame": 964,
+      "endFrame": 966,
+      "breakAfter": false
+    },
+    {
+      "word": "check",
+      "startSec": 32.2175,
+      "endSec": 32.5333,
+      "startFrame": 967,
+      "endFrame": 976,
+      "breakAfter": false
+    },
+    {
+      "word": "if",
+      "startSec": 32.5465,
+      "endSec": 32.6517,
+      "startFrame": 976,
+      "endFrame": 980,
+      "breakAfter": false
+    },
+    {
+      "word": "anyone",
+      "startSec": 32.678,
+      "endSec": 33.007,
+      "startFrame": 980,
+      "endFrame": 990,
+      "breakAfter": false
+    },
+    {
+      "word": "new",
+      "startSec": 33.0201,
+      "endSec": 33.1911,
+      "startFrame": 991,
+      "endFrame": 996,
+      "breakAfter": false
+    },
+    {
+      "word": "walked",
+      "startSec": 33.2043,
+      "endSec": 33.4806,
+      "startFrame": 996,
+      "endFrame": 1004,
+      "breakAfter": false
+    },
+    {
+      "word": "in.",
+      "startSec": 33.4938,
+      "endSec": 33.6912,
+      "startFrame": 1005,
+      "endFrame": 1011,
+      "breakAfter": true
+    },
+    {
+      "word": "Asking",
+      "startSec": 34.0754,
+      "endSec": 34.5754,
+      "startFrame": 1022,
+      "endFrame": 1037,
+      "breakAfter": false
+    },
+    {
+      "word": "repeatedly",
+      "startSec": 34.5885,
+      "endSec": 35.1937,
+      "startFrame": 1038,
+      "endFrame": 1056,
+      "breakAfter": false
+    },
+    {
+      "word": "is",
+      "startSec": 35.207,
+      "endSec": 35.3254,
+      "startFrame": 1056,
+      "endFrame": 1060,
+      "breakAfter": false
+    },
+    {
+      "word": "called",
+      "startSec": 35.3385,
+      "endSec": 35.6411,
+      "startFrame": 1060,
+      "endFrame": 1069,
+      "breakAfter": false
+    },
+    {
+      "word": "polling.",
+      "startSec": 35.6543,
+      "endSec": 36.1148,
+      "startFrame": 1070,
+      "endFrame": 1083,
+      "breakAfter": true
+    },
+    {
+      "word": "Only",
+      "startSec": 36.4965,
+      "endSec": 36.8518,
+      "startFrame": 1095,
+      "endFrame": 1106,
+      "breakAfter": false
+    },
+    {
+      "word": "when",
+      "startSec": 36.8649,
+      "endSec": 36.9965,
+      "startFrame": 1106,
+      "endFrame": 1110,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 37.0096,
+      "endSec": 37.0896,
+      "startFrame": 1110,
+      "endFrame": 1113,
+      "breakAfter": false
+    },
+    {
+      "word": "counts",
+      "startSec": 37.1017,
+      "endSec": 37.4438,
+      "startFrame": 1113,
+      "endFrame": 1123,
+      "breakAfter": false
+    },
+    {
+      "word": "change",
+      "startSec": 37.457,
+      "endSec": 37.9044,
+      "startFrame": 1124,
+      "endFrame": 1137,
+      "breakAfter": false
+    },
+    {
+      "word": "does",
+      "startSec": 37.9175,
+      "endSec": 38.1017,
+      "startFrame": 1138,
+      "endFrame": 1143,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 38.1149,
+      "endSec": 38.207,
+      "startFrame": 1143,
+      "endFrame": 1146,
+      "breakAfter": false
+    },
+    {
+      "word": "waiter",
+      "startSec": 38.2201,
+      "endSec": 38.5227,
+      "startFrame": 1147,
+      "endFrame": 1156,
+      "breakAfter": false
+    },
+    {
+      "word": "grab",
+      "startSec": 38.5359,
+      "endSec": 38.7727,
+      "startFrame": 1156,
+      "endFrame": 1163,
+      "breakAfter": false
+    },
+    {
+      "word": "a",
+      "startSec": 38.7859,
+      "endSec": 38.8659,
+      "startFrame": 1164,
+      "endFrame": 1166,
+      "breakAfter": false
+    },
+    {
+      "word": "marker",
+      "startSec": 38.8517,
+      "endSec": 39.4307,
+      "startFrame": 1166,
+      "endFrame": 1183,
+      "breakAfter": false
+    },
+    {
+      "word": "and",
+      "startSec": 39.4701,
+      "endSec": 39.628,
+      "startFrame": 1184,
+      "endFrame": 1189,
+      "breakAfter": false
+    },
+    {
+      "word": "write",
+      "startSec": 39.6412,
+      "endSec": 39.8649,
+      "startFrame": 1189,
+      "endFrame": 1196,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 39.8781,
+      "endSec": 39.9702,
+      "startFrame": 1196,
+      "endFrame": 1199,
+      "breakAfter": false
+    },
+    {
+      "word": "new",
+      "startSec": 39.9833,
+      "endSec": 40.2465,
+      "startFrame": 1200,
+      "endFrame": 1207,
+      "breakAfter": false
+    },
+    {
+      "word": "title",
+      "startSec": 40.2596,
+      "endSec": 40.628,
+      "startFrame": 1208,
+      "endFrame": 1219,
+      "breakAfter": false
+    },
+    {
+      "word": "on",
+      "startSec": 40.6412,
+      "endSec": 40.7212,
+      "startFrame": 1219,
+      "endFrame": 1222,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 40.7333,
+      "endSec": 40.8133,
+      "startFrame": 1222,
+      "endFrame": 1224,
+      "breakAfter": false
+    },
+    {
+      "word": "menu.",
+      "startSec": 40.7991,
+      "endSec": 41.2333,
+      "startFrame": 1224,
+      "endFrame": 1237,
+      "breakAfter": true
+    },
+    {
+      "word": "Why",
+      "startSec": 43.1167,
+      "endSec": 43.3272,
+      "startFrame": 1294,
+      "endFrame": 1300,
+      "breakAfter": false
+    },
+    {
+      "word": "not",
+      "startSec": 43.3404,
+      "endSec": 43.5378,
+      "startFrame": 1300,
+      "endFrame": 1306,
+      "breakAfter": false
+    },
+    {
+      "word": "ask",
+      "startSec": 43.5509,
+      "endSec": 43.7877,
+      "startFrame": 1307,
+      "endFrame": 1314,
+      "breakAfter": false
+    },
+    {
+      "word": "every",
+      "startSec": 43.8009,
+      "endSec": 43.9456,
+      "startFrame": 1314,
+      "endFrame": 1318,
+      "breakAfter": false
+    },
+    {
+      "word": "second?",
+      "startSec": 43.9588,
+      "endSec": 44.4325,
+      "startFrame": 1319,
+      "endFrame": 1333,
+      "breakAfter": true
+    },
+    {
+      "word": "YouTube",
+      "startSec": 44.8167,
+      "endSec": 45.3693,
+      "startFrame": 1344,
+      "endFrame": 1361,
+      "breakAfter": false
+    },
+    {
+      "word": "gives",
+      "startSec": 45.3825,
+      "endSec": 45.593,
+      "startFrame": 1361,
+      "endFrame": 1368,
+      "breakAfter": false
+    },
+    {
+      "word": "us",
+      "startSec": 45.6062,
+      "endSec": 45.7114,
+      "startFrame": 1368,
+      "endFrame": 1371,
+      "breakAfter": false
+    },
+    {
+      "word": "a",
+      "startSec": 45.7246,
+      "endSec": 45.8046,
+      "startFrame": 1372,
+      "endFrame": 1374,
+      "breakAfter": false
+    },
+    {
+      "word": "daily",
+      "startSec": 45.8035,
+      "endSec": 46.1851,
+      "startFrame": 1374,
+      "endFrame": 1386,
+      "breakAfter": false
+    },
+    {
+      "word": "allowance",
+      "startSec": 46.1983,
+      "endSec": 46.6457,
+      "startFrame": 1386,
+      "endFrame": 1399,
+      "breakAfter": false
+    },
+    {
+      "word": "of",
+      "startSec": 46.6588,
+      "endSec": 46.7509,
+      "startFrame": 1400,
+      "endFrame": 1403,
+      "breakAfter": false
+    },
+    {
+      "word": "questions",
+      "startSec": 46.7641,
+      "endSec": 47.2509,
+      "startFrame": 1403,
+      "endFrame": 1418,
+      "breakAfter": false
+    },
+    {
+      "word": "called",
+      "startSec": 47.2641,
+      "endSec": 47.5141,
+      "startFrame": 1418,
+      "endFrame": 1425,
+      "breakAfter": false
+    },
+    {
+      "word": "a",
+      "startSec": 47.5272,
+      "endSec": 47.6072,
+      "startFrame": 1426,
+      "endFrame": 1428,
+      "breakAfter": false
+    },
+    {
+      "word": "quota.",
+      "startSec": 47.5799,
+      "endSec": 48.0009,
+      "startFrame": 1427,
+      "endFrame": 1440,
+      "breakAfter": true
+    },
+    {
+      "word": "Changing",
+      "startSec": 48.3825,
+      "endSec": 48.843,
+      "startFrame": 1451,
+      "endFrame": 1465,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 48.8562,
+      "endSec": 48.9362,
+      "startFrame": 1466,
+      "endFrame": 1468,
+      "breakAfter": false
+    },
+    {
+      "word": "title",
+      "startSec": 48.9483,
+      "endSec": 49.3299,
+      "startFrame": 1468,
+      "endFrame": 1480,
+      "breakAfter": false
+    },
+    {
+      "word": "costs",
+      "startSec": 49.343,
+      "endSec": 49.764,
+      "startFrame": 1480,
+      "endFrame": 1493,
+      "breakAfter": false
+    },
+    {
+      "word": "much",
+      "startSec": 49.7772,
+      "endSec": 50.1062,
+      "startFrame": 1493,
+      "endFrame": 1503,
+      "breakAfter": false
+    },
+    {
+      "word": "more",
+      "startSec": 50.1193,
+      "endSec": 50.3693,
+      "startFrame": 1504,
+      "endFrame": 1511,
+      "breakAfter": false
+    },
+    {
+      "word": "than",
+      "startSec": 50.3825,
+      "endSec": 50.5009,
+      "startFrame": 1511,
+      "endFrame": 1515,
+      "breakAfter": false
+    },
+    {
+      "word": "just",
+      "startSec": 50.5141,
+      "endSec": 50.7904,
+      "startFrame": 1515,
+      "endFrame": 1524,
+      "breakAfter": false
+    },
+    {
+      "word": "asking,",
+      "startSec": 50.8035,
+      "endSec": 51.3561,
+      "startFrame": 1524,
+      "endFrame": 1541,
+      "breakAfter": false
+    },
+    {
+      "word": "so",
+      "startSec": 51.7641,
+      "endSec": 51.8693,
+      "startFrame": 1553,
+      "endFrame": 1556,
+      "breakAfter": false
+    },
+    {
+      "word": "we",
+      "startSec": 51.8825,
+      "endSec": 52.0272,
+      "startFrame": 1556,
+      "endFrame": 1561,
+      "breakAfter": false
+    },
+    {
+      "word": "only",
+      "startSec": 52.0404,
+      "endSec": 52.2904,
+      "startFrame": 1561,
+      "endFrame": 1569,
+      "breakAfter": false
+    },
+    {
+      "word": "update",
+      "startSec": 52.3035,
+      "endSec": 52.6456,
+      "startFrame": 1569,
+      "endFrame": 1579,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 52.6588,
+      "endSec": 52.7388,
+      "startFrame": 1580,
+      "endFrame": 1582,
+      "breakAfter": false
+    },
+    {
+      "word": "menu",
+      "startSec": 52.7509,
+      "endSec": 53.1325,
+      "startFrame": 1583,
+      "endFrame": 1594,
+      "breakAfter": false
+    },
+    {
+      "word": "when",
+      "startSec": 53.1457,
+      "endSec": 53.2641,
+      "startFrame": 1594,
+      "endFrame": 1598,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 53.2772,
+      "endSec": 53.3572,
+      "startFrame": 1598,
+      "endFrame": 1601,
+      "breakAfter": false
+    },
+    {
+      "word": "numbers",
+      "startSec": 53.3562,
+      "endSec": 53.7378,
+      "startFrame": 1601,
+      "endFrame": 1612,
+      "breakAfter": false
+    },
+    {
+      "word": "actually",
+      "startSec": 53.7509,
+      "endSec": 54.2509,
+      "startFrame": 1613,
+      "endFrame": 1628,
+      "breakAfter": false
+    },
+    {
+      "word": "change.",
+      "startSec": 54.2641,
+      "endSec": 54.8562,
+      "startFrame": 1628,
+      "endFrame": 1646,
+      "breakAfter": true
+    },
+    {
+      "word": "Because",
+      "startSec": 56.75,
+      "endSec": 57.079,
+      "startFrame": 1703,
+      "endFrame": 1712,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 57.0921,
+      "endSec": 57.1973,
+      "startFrame": 1713,
+      "endFrame": 1716,
+      "breakAfter": false
+    },
+    {
+      "word": "kitchen",
+      "startSec": 57.2105,
+      "endSec": 57.5526,
+      "startFrame": 1716,
+      "endFrame": 1727,
+      "breakAfter": false
+    },
+    {
+      "word": "double-checks",
+      "startSec": 57.5658,
+      "endSec": 58.1579,
+      "startFrame": 1727,
+      "endFrame": 1745,
+      "breakAfter": false
+    },
+    {
+      "word": "every",
+      "startSec": 58.2632,
+      "endSec": 58.5132,
+      "startFrame": 1748,
+      "endFrame": 1755,
+      "breakAfter": false
+    },
+    {
+      "word": "view",
+      "startSec": 58.5263,
+      "endSec": 58.7895,
+      "startFrame": 1756,
+      "endFrame": 1764,
+      "breakAfter": false
+    },
+    {
+      "word": "to",
+      "startSec": 58.8026,
+      "endSec": 58.8826,
+      "startFrame": 1764,
+      "endFrame": 1766,
+      "breakAfter": false
+    },
+    {
+      "word": "block",
+      "startSec": 58.8816,
+      "endSec": 59.2106,
+      "startFrame": 1766,
+      "endFrame": 1776,
+      "breakAfter": false
+    },
+    {
+      "word": "fake",
+      "startSec": 59.2237,
+      "endSec": 59.4342,
+      "startFrame": 1777,
+      "endFrame": 1783,
+      "breakAfter": false
+    },
+    {
+      "word": "clicks,",
+      "startSec": 59.4474,
+      "endSec": 59.9737,
+      "startFrame": 1783,
+      "endFrame": 1799,
+      "breakAfter": false
+    },
+    {
+      "word": "there",
+      "startSec": 60.1579,
+      "endSec": 60.3026,
+      "startFrame": 1805,
+      "endFrame": 1809,
+      "breakAfter": false
+    },
+    {
+      "word": "is",
+      "startSec": 60.3158,
+      "endSec": 60.4342,
+      "startFrame": 1809,
+      "endFrame": 1813,
+      "breakAfter": false
+    },
+    {
+      "word": "a",
+      "startSec": 60.4474,
+      "endSec": 60.5274,
+      "startFrame": 1813,
+      "endFrame": 1816,
+      "breakAfter": false
+    },
+    {
+      "word": "small",
+      "startSec": 60.5132,
+      "endSec": 60.8553,
+      "startFrame": 1815,
+      "endFrame": 1826,
+      "breakAfter": false
+    },
+    {
+      "word": "pause.",
+      "startSec": 60.8684,
+      "endSec": 61.3947,
+      "startFrame": 1826,
+      "endFrame": 1842,
+      "breakAfter": true
+    },
+    {
+      "word": "It",
+      "startSec": 61.779,
+      "endSec": 61.9764,
+      "startFrame": 1853,
+      "endFrame": 1859,
+      "breakAfter": false
+    },
+    {
+      "word": "updates",
+      "startSec": 61.9895,
+      "endSec": 62.3579,
+      "startFrame": 1860,
+      "endFrame": 1871,
+      "breakAfter": false
+    },
+    {
+      "word": "within",
+      "startSec": 62.371,
+      "endSec": 62.6342,
+      "startFrame": 1871,
+      "endFrame": 1879,
+      "breakAfter": false
+    },
+    {
+      "word": "a",
+      "startSec": 62.6474,
+      "endSec": 62.7274,
+      "startFrame": 1879,
+      "endFrame": 1882,
+      "breakAfter": false
+    },
+    {
+      "word": "minute",
+      "startSec": 62.7,
+      "endSec": 63.1079,
+      "startFrame": 1881,
+      "endFrame": 1893,
+      "breakAfter": false
+    },
+    {
+      "word": "or",
+      "startSec": 63.1474,
+      "endSec": 63.2658,
+      "startFrame": 1894,
+      "endFrame": 1898,
+      "breakAfter": false
+    },
+    {
+      "word": "so,",
+      "startSec": 63.279,
+      "endSec": 63.7264,
+      "startFrame": 1898,
+      "endFrame": 1912,
+      "breakAfter": false
+    },
+    {
+      "word": "not",
+      "startSec": 64.0158,
+      "endSec": 64.1868,
+      "startFrame": 1920,
+      "endFrame": 1926,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 64.2,
+      "endSec": 64.28,
+      "startFrame": 1926,
+      "endFrame": 1928,
+      "breakAfter": false
+    },
+    {
+      "word": "exact",
+      "startSec": 64.2921,
+      "endSec": 64.7526,
+      "startFrame": 1929,
+      "endFrame": 1943,
+      "breakAfter": false
+    },
+    {
+      "word": "second.",
+      "startSec": 64.7658,
+      "endSec": 65.2395,
+      "startFrame": 1943,
+      "endFrame": 1957,
+      "breakAfter": true
+    },
+    {
+      "word": "Clean,",
+      "startSec": 65.621,
+      "endSec": 66.1605,
+      "startFrame": 1969,
+      "endFrame": 1985,
+      "breakAfter": false
+    },
+    {
+      "word": "simple,",
+      "startSec": 66.5684,
+      "endSec": 67.0158,
+      "startFrame": 1997,
+      "endFrame": 2010,
+      "breakAfter": false
+    },
+    {
+      "word": "and",
+      "startSec": 67.3448,
+      "endSec": 67.4248,
+      "startFrame": 2020,
+      "endFrame": 2023,
+      "breakAfter": false
+    },
+    {
+      "word": "zero",
+      "startSec": 67.45,
+      "endSec": 67.8053,
+      "startFrame": 2024,
+      "endFrame": 2034,
+      "breakAfter": false
+    },
+    {
+      "word": "wasted",
+      "startSec": 67.8184,
+      "endSec": 68.2131,
+      "startFrame": 2035,
+      "endFrame": 2046,
+      "breakAfter": false
+    },
+    {
+      "word": "effort.",
+      "startSec": 68.2263,
+      "endSec": 68.6079,
+      "startFrame": 2047,
+      "endFrame": 2058,
+      "breakAfter": true
+    },
+    {
+      "word": "Every",
+      "startSec": 70.5167,
+      "endSec": 70.8325,
+      "startFrame": 2116,
+      "endFrame": 2125,
+      "breakAfter": false
+    },
+    {
+      "word": "view",
+      "startSec": 70.8457,
+      "endSec": 71.201,
+      "startFrame": 2125,
+      "endFrame": 2136,
+      "breakAfter": false
+    },
+    {
+      "word": "and",
+      "startSec": 71.3851,
+      "endSec": 71.5298,
+      "startFrame": 2142,
+      "endFrame": 2146,
+      "breakAfter": false
+    },
+    {
+      "word": "every",
+      "startSec": 71.543,
+      "endSec": 71.793,
+      "startFrame": 2146,
+      "endFrame": 2154,
+      "breakAfter": false
+    },
+    {
+      "word": "like",
+      "startSec": 71.8062,
+      "endSec": 72.0299,
+      "startFrame": 2154,
+      "endFrame": 2161,
+      "breakAfter": false
+    },
+    {
+      "word": "becomes",
+      "startSec": 72.043,
+      "endSec": 72.4377,
+      "startFrame": 2161,
+      "endFrame": 2173,
+      "breakAfter": false
+    },
+    {
+      "word": "part",
+      "startSec": 72.4509,
+      "endSec": 72.7404,
+      "startFrame": 2174,
+      "endFrame": 2182,
+      "breakAfter": false
+    },
+    {
+      "word": "of",
+      "startSec": 72.7535,
+      "endSec": 72.8335,
+      "startFrame": 2183,
+      "endFrame": 2185,
+      "breakAfter": false
+    },
+    {
+      "word": "the",
+      "startSec": 72.8325,
+      "endSec": 72.9125,
+      "startFrame": 2185,
+      "endFrame": 2187,
+      "breakAfter": false
+    },
+    {
+      "word": "title",
+      "startSec": 72.9114,
+      "endSec": 73.2798,
+      "startFrame": 2187,
+      "endFrame": 2198,
+      "breakAfter": false
+    },
+    {
+      "word": "itself.",
+      "startSec": 73.293,
+      "endSec": 73.8325,
+      "startFrame": 2199,
+      "endFrame": 2215,
+      "breakAfter": true
+    },
+    {
+      "word": "So",
+      "startSec": 74.2167,
+      "endSec": 74.4667,
+      "startFrame": 2226,
+      "endFrame": 2234,
+      "breakAfter": false
+    },
+    {
+      "word": "go",
+      "startSec": 74.4799,
+      "endSec": 74.6509,
+      "startFrame": 2234,
+      "endFrame": 2240,
+      "breakAfter": false
+    },
+    {
+      "word": "ahead,",
+      "startSec": 74.6641,
+      "endSec": 74.9931,
+      "startFrame": 2240,
+      "endFrame": 2250,
+      "breakAfter": false
+    },
+    {
+      "word": "tap",
+      "startSec": 75.3219,
+      "endSec": 75.5851,
+      "startFrame": 2260,
+      "endFrame": 2268,
+      "breakAfter": false
+    },
+    {
+      "word": "that",
+      "startSec": 75.5983,
+      "endSec": 75.7167,
+      "startFrame": 2268,
+      "endFrame": 2272,
+      "breakAfter": false
+    },
+    {
+      "word": "like",
+      "startSec": 75.7299,
+      "endSec": 75.8878,
+      "startFrame": 2272,
+      "endFrame": 2277,
+      "breakAfter": false
+    },
+    {
+      "word": "button,",
+      "startSec": 75.9009,
+      "endSec": 76.3088,
+      "startFrame": 2277,
+      "endFrame": 2289,
+      "breakAfter": false
+    },
+    {
+      "word": "and",
+      "startSec": 76.6509,
+      "endSec": 76.7561,
+      "startFrame": 2300,
+      "endFrame": 2303,
+      "breakAfter": false
+    },
+    {
+      "word": "watch",
+      "startSec": 76.7693,
+      "endSec": 77.0061,
+      "startFrame": 2303,
+      "endFrame": 2310,
+      "breakAfter": false
+    },
+    {
+      "word": "me",
+      "startSec": 77.0193,
+      "endSec": 77.1245,
+      "startFrame": 2311,
+      "endFrame": 2314,
+      "breakAfter": false
+    },
+    {
+      "word": "change.",
+      "startSec": 77.1377,
+      "endSec": 77.6772,
+      "startFrame": 2314,
+      "endFrame": 2330,
+      "breakAfter": true
+    }
+  ]
+}

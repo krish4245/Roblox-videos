@@ -1,0 +1,47 @@
+narration:
+  style: "deep_energetic_male_storyteller"
+  experimental_speed: 1.4
+  experimental_pitch_semitones: 5.0
+  target_sample_rate: 44100
+  target_channels: 1
+  provider_priority:
+    - "fish_audio"   # Used if FISH_API_KEY is set ('roblox rant' community voice)
+    - "elevenlabs"   # Used only if ELEVENLABS_API_KEY is explicitly set
+    - "edge_tts"     # Free neural voice (requires internet)
+    - "sapi"         # Free offline Windows System.Speech fallback
+
+providers:
+  fish_audio:
+    default_reference_id: "5355e61fa47849b4bac5a3417837eb58" # 'roblox rant' by warari3772
+    model: "" # Leave blank for Fish Audio default or set e.g. s1 / s3-pro
+    format: "mp3"
+  elevenlabs:
+    model_id: "eleven_turbo_v2_5"
+    default_voice_id: "pNInz6obpgDQGcFmaJgB" # Adam (deep narrative male)
+    stability: 0.45
+    similarity_boost: 0.75
+  edge_tts:
+    default_voice: "en-US-AndrewMultilingualNeural"
+    candidate_voices:
+      - "en-US-AndrewMultilingualNeural"
+      - "en-US-GuyNeural"
+      - "en-US-BrianNeural"
+      - "en-US-ChristopherNeural"
+    rate: "+32%"
+    pitch: "+28Hz"
+  sapi:
+    default_voice: "Microsoft David Desktop"
+    rate: 1
+    apply_ffmpeg_speed_pitch: false
+
+audio_mix:
+  default_bgm: "custom_theme_bgm.wav"
+  narration_lufs: -14.0
+  music_base_volume: 0.26
+  music_ducked_volume: 0.12
+  music_duck_threshold: 0.025
+  music_duck_ratio: 5.0
+  sfx_volume: 0.34
+  ambience_volume: 0.0
+  fade_in_sec: 0.5
+  fade_out_sec: 1.2

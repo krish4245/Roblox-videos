@@ -1,0 +1,16 @@
+{
+  "asset_id": "burger_one_inch_tag",
+  "category": "prop",
+  "style": "roblox_blocky",
+  "blend_path": null,
+  "json_path": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\Roblox-Story-Studio\\assets\\props\\burger_one_inch_tag.json",
+  "dimensions_m": [
+    1.2,
+    1.2,
+    1.2
+  ],
+  "tags": [
+    "story_specific",
+    "pay_with_height"
+  ]
+}

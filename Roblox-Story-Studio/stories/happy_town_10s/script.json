@@ -1,0 +1,192 @@
+{
+  "story_id": "happy_town_10s",
+  "idea": {
+    "idea_id": "happy_town_10s",
+    "story_title": "In This Town, Everyone Is Happy",
+    "town_name": "Sunnyvale",
+    "strange_rule": "Everyone in town wakes up happy, and nothing bad ever happens.",
+    "rule_exact_wording": "No worries, no curses\u2014just pure happiness every single day.",
+    "rule_explanation": "Neighbors smile, laugh, and celebrate together in a safe bright town.",
+    "consequences": "Nothing bad ever happens here.",
+    "protagonist": "Alex, a cheerful resident",
+    "affected_person": "Maya, Alex's happy friend",
+    "antagonist": "Nobody\u2014everybody gets along",
+    "emotional_conflict": "Only pure joy and celebration.",
+    "hidden_secret": "The secret is kindness shared across every street.",
+    "clever_loophole": "Kindness multiplies every day.",
+    "ending": "Everyone waves together beneath a golden sky.",
+    "opening_narration_hook": "In this town, everyone is happy.",
+    "loophole_keywords": [
+      "happy",
+      "joy",
+      "bright"
+    ],
+    "environments": [
+      "residential_street",
+      "park"
+    ],
+    "props": [
+      "rule_sign",
+      "flower_bouquet"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 10,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 70,
+      "average_score": 10.0
+    },
+    "rank": 1,
+    "recommended": true
+  },
+  "lines": [
+    {
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In this town, everyone is happy.",
+      "visual_instruction": "Cinema showcase shot 1: crane_up",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "smiling"
+      },
+      "actions": {
+        "Alex": "wave_excited"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "sparkle_chime",
+      "music_mood": "joyful",
+      "estimated_duration_sec": 2.0,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 2,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "No curses, no monsters, zero fear.",
+      "visual_instruction": "Cinema showcase shot 2: drone_orbit",
+      "characters": [
+        "Alex",
+        "Maya"
+      ],
+      "expressions": {
+        "Alex": "smiling",
+        "Maya": "smiling"
+      },
+      "actions": {
+        "Alex": "walk",
+        "Maya": "react_happy"
+      },
+      "environment": "park",
+      "props": [
+        "flower_bouquet"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "whoosh_transition",
+      "music_mood": "joyful",
+      "estimated_duration_sec": 2.0,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 3,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Just warm smiles everywhere you look.",
+      "visual_instruction": "Cinema showcase shot 3: crash_zoom",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "smiling"
+      },
+      "actions": {
+        "Alex": "talk"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "sparkle_chime",
+      "music_mood": "joyful",
+      "estimated_duration_sec": 2.0,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 4,
+      "beat": "LOOPHOLE",
+      "narration_text": "Every day ends in pure joy.",
+      "visual_instruction": "Cinema showcase shot 4: dolly_zoom",
+      "characters": [
+        "Alex",
+        "Maya"
+      ],
+      "expressions": {
+        "Alex": "smiling",
+        "Maya": "smiling"
+      },
+      "actions": {
+        "Alex": "react_happy",
+        "Maya": "wave_excited"
+      },
+      "environment": "park",
+      "props": [
+        "flower_bouquet"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "triumphant_chord",
+      "music_mood": "joyful",
+      "estimated_duration_sec": 2.0,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "triumphant_dawn"
+    },
+    {
+      "line_number": 5,
+      "beat": "SAVE",
+      "narration_text": "And nothing bad ever happens.",
+      "visual_instruction": "Cinema showcase shot 5: orbit_right",
+      "characters": [
+        "Alex",
+        "Maya"
+      ],
+      "expressions": {
+        "Alex": "smiling",
+        "Maya": "smiling"
+      },
+      "actions": {
+        "Alex": "wave_excited",
+        "Maya": "wave_excited"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "triumphant_chord",
+      "music_mood": "joyful",
+      "estimated_duration_sec": 2.0,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "triumphant_dawn"
+    }
+  ],
+  "total_words": 29,
+  "estimated_duration_sec": 10.0,
+  "validation_report": {
+    "valid": true,
+    "issues": []
+  },
+  "approved": false
+}

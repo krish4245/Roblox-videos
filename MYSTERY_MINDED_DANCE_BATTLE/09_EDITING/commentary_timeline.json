@@ -1,0 +1,92 @@
+[
+  {
+    "id": "01_intro_rule",
+    "start": 0.35,
+    "max_end": 3.0,
+    "text": "ONE rule in this town! WIN... or get EXPOSED!",
+    "wav": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\MYSTERY_MINDED_DANCE_BATTLE\\09_EDITING\\voice_lines_rant\\01_intro_rule.wav",
+    "duration": 2.608771,
+    "end": 2.959
+  },
+  {
+    "id": "02_walk_huss",
+    "start": 3.15,
+    "max_end": 8.6,
+    "text": "WAIT\u2014 look at that CYAN spotlight! Coming STRAIGHT out of the dark... it's HUSS! HUSS! HUSS!",
+    "wav": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\MYSTERY_MINDED_DANCE_BATTLE\\09_EDITING\\voice_lines_rant\\02_walk_huss.wav",
+    "duration": 4.735438,
+    "end": 7.885
+  },
+  {
+    "id": "03_walk_patrick",
+    "start": 8.8,
+    "max_end": 14.4,
+    "text": "Hold on, HOLD ON! Stepping into the pink beam with ZERO hesitation... PATRICK the Rabbit is HERE!",
+    "wav": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\MYSTERY_MINDED_DANCE_BATTLE\\09_EDITING\\voice_lines_rant\\03_walk_patrick.wav",
+    "duration": 5.032563,
+    "end": 13.833
+  },
+  {
+    "id": "04_faceoff",
+    "start": 14.65,
+    "max_end": 19.65,
+    "text": "Nose to NOSE! Crowd locked IN! Round ONE... STARTS RIGHT NOW!",
+    "wav": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\MYSTERY_MINDED_DANCE_BATTLE\\09_EDITING\\voice_lines_rant\\04_faceoff.wav",
+    "duration": 3.446813,
+    "end": 18.097
+  },
+  {
+    "id": "05_react_a",
+    "start": 55.3,
+    "max_end": 64.55,
+    "text": "OHHHH!! Did you SEE THAT?! The CROWD just LOST IT, and the judges ALREADY grabbed TEN scorecards! Patrick... GOOD LUCK beating THAT!",
+    "wav": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\MYSTERY_MINDED_DANCE_BATTLE\\09_EDITING\\voice_lines_rant\\05_react_a.wav",
+    "duration": 6.492958,
+    "end": 61.793
+  },
+  {
+    "id": "06_react_b",
+    "start": 100.3,
+    "max_end": 109.55,
+    "text": "WAIT A SECOND\u2014 NO WAY!! Even the JUDGES are SHOOK! Listen to Patrick's crowd ERUPT! FINAL ROUND... BOTH DANCERS, AT ONCE!",
+    "wav": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\MYSTERY_MINDED_DANCE_BATTLE\\09_EDITING\\voice_lines_rant\\06_react_b.wav",
+    "duration": 7.09375,
+    "end": 107.394
+  },
+  {
+    "id": "07_decision_1",
+    "start": 155.3,
+    "max_end": 161.8,
+    "text": "TIME IS UP!! Lights DOWN... the WHOLE arena is DEAD SILENT!",
+    "wav": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\MYSTERY_MINDED_DANCE_BATTLE\\09_EDITING\\voice_lines_rant\\07_decision_1.wav",
+    "duration": 3.306521,
+    "end": 158.607
+  },
+  {
+    "id": "08_decision_2",
+    "start": 162.1,
+    "max_end": 169.55,
+    "text": "EVERY single move counted tonight. The judges are locking IN... the OFFICIAL FINAL SCORE!",
+    "wav": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\MYSTERY_MINDED_DANCE_BATTLE\\09_EDITING\\voice_lines_rant\\08_decision_2.wav",
+    "duration": 4.355667,
+    "end": 166.456
+  },
+  {
+    "id": "09_winner_1",
+    "start": 170.2,
+    "max_end": 174.6,
+    "text": "AND YOUR MYSTERY MINDED CHAMPION... HUSS! HUSS! HUSS!!",
+    "wav": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\MYSTERY_MINDED_DANCE_BATTLE\\09_EDITING\\voice_lines_rant\\09_winner_1.wav",
+    "duration": 2.982333,
+    "end": 173.182
+  },
+  {
+    "id": "10_winner_2",
+    "start": 174.85,
+    "max_end": 179.4,
+    "text": "CYAN CONFETTI EVERYWHERE! HUSS TAKES THE CROWN!",
+    "wav": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\MYSTERY_MINDED_DANCE_BATTLE\\09_EDITING\\voice_lines_rant\\10_winner_2.wav",
+    "duration": 2.567063,
+    "end": 177.417
+  }
+]

@@ -1,0 +1,47 @@
+studio:
+  name: "Longform YouTube Studio"
+  aspect_ratio: "16:9"
+  default_duration_sec: 300
+  min_duration_sec: 240
+  max_duration_sec: 720
+  min_chapters: 4
+  max_chapters: 6
+  visual_reset_interval_sec: 6.0
+
+video:
+  preview:
+    width: 1280
+    height: 720
+    fps: 24
+    crf: 24
+  final:
+    width: 1920
+    height: 1080
+    fps: 30
+    crf: 17
+
+remotion:
+  concurrency: 4
+  image_format: "jpeg"
+  crf_preview: 22
+  crf_final: 17
+  default_theme: "dark_atelier"
+
+blender:
+  engine: "BLENDER_EEVEE"
+  eevee_samples_preview: 8
+  eevee_samples_final: 24
+  max_texture_size: 1024
+  view_transform: "AgX"
+
+editing:
+  transition_type: "fade"
+  transition_sec: 0.45
+  jl_cut_overlap_sec: 0.35
+  default_lut: "slay-04-film.cube"
+  film_grain_strength: 8
+  target_lufs: -14.0
+  burn_subtitles: true
+
+hardware:
+  min_free_disk_gb: 5.0

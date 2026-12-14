@@ -1,0 +1,180 @@
+{
+  "story_id": "happy_town_10s",
+  "story_title": "In This Town, Everyone Is Happy",
+  "total_shots": 5,
+  "total_duration_sec": 9.3,
+  "shots": [
+    {
+      "shot_number": 1,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In this town, everyone is happy.",
+      "visual_description": "Cinema showcase shot 1: crane_up",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Alex": "wave_excited"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "crane_up",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "sparkle_chime"
+      ],
+      "music_mood": "joyful",
+      "duration_sec": 1.672,
+      "start_time_sec": 0.0,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 2,
+      "line_number": 2,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "No curses, no monsters, zero fear.",
+      "visual_description": "Cinema showcase shot 2: drone_orbit",
+      "characters": [
+        "Alex",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Alex": "smiling",
+        "Maya": "smiling"
+      },
+      "character_actions": {
+        "Alex": "walk",
+        "Maya": "react_happy"
+      },
+      "environment": "park",
+      "props": [
+        "flower_bouquet"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "drone_orbit",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "whoosh_transition"
+      ],
+      "music_mood": "joyful",
+      "duration_sec": 2.325,
+      "start_time_sec": 1.67,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 3,
+      "line_number": 3,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Just warm smiles everywhere you look.",
+      "visual_description": "Cinema showcase shot 3: crash_zoom",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Alex": "talk"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "closeup_face",
+      "camera_movement": "crash_zoom",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "sparkle_chime"
+      ],
+      "music_mood": "joyful",
+      "duration_sec": 1.933,
+      "start_time_sec": 4.0,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 4,
+      "line_number": 4,
+      "beat": "LOOPHOLE",
+      "narration_text": "Every day ends in pure joy.",
+      "visual_description": "Cinema showcase shot 4: dolly_zoom",
+      "characters": [
+        "Alex",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Alex": "smiling",
+        "Maya": "smiling"
+      },
+      "character_actions": {
+        "Alex": "react_happy",
+        "Maya": "wave_excited"
+      },
+      "environment": "park",
+      "props": [
+        "flower_bouquet"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "dolly_zoom",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "triumphant_chord"
+      ],
+      "music_mood": "joyful",
+      "duration_sec": 1.802,
+      "start_time_sec": 5.93,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 5,
+      "line_number": 5,
+      "beat": "SAVE",
+      "narration_text": "And nothing bad ever happens.",
+      "visual_description": "Cinema showcase shot 5: orbit_right",
+      "characters": [
+        "Alex",
+        "Maya"
+      ],
+      "character_expressions": {
+        "Alex": "smiling",
+        "Maya": "smiling"
+      },
+      "character_actions": {
+        "Alex": "wave_excited",
+        "Maya": "wave_excited"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "orbit_right",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "triumphant_chord"
+      ],
+      "music_mood": "joyful",
+      "duration_sec": 1.567,
+      "start_time_sec": 7.73,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [],
+      "body_states": {}
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "story_id": "pay_with_height",
+  "approved": true,
+  "idea": {
+    "idea_id": "pay_with_height",
+    "story_title": "In This Town, You Pay With Your HEIGHT!",
+    "town_name": "Inchville",
+    "strange_rule": "Money doesn't exist\u2014you pay for everything with your height!",
+    "rule_exact_wording": "In this town, money doesn't exist. You pay for everything with your height!",
+    "rule_explanation": "Every burger costs two inches and every car costs two feet, shrinking citizens shorter with every purchase.",
+    "consequences": "People vanish completely\u2014until you realize they became tiny enough to live inside walls.",
+    "protagonist": "Alex, a hungry burger buyer",
+    "affected_person": "Maya, the richest woman in town",
+    "antagonist": "Businessman, our tallest shopper",
+    "emotional_conflict": "Rich townspeople keep buying luxuries until they shrink into wall-dwelling specks.",
+    "hidden_secret": "They weren't kidnapped\u2014they shrank so small they live inside the walls and floorboards.",
+    "clever_loophole": "HORROR_TWIST: The tiny businessman begs from Alex's shoe not to buy anything, right as Alex's burger price tag reads ONE MORE INCH.",
+    "ending": "Alex looks at the price tag on his burger: ONE MORE INCH.",
+    "opening_narration_hook": "In this town, money doesn't exist. You pay for EVERYTHING with your height!",
+    "loophole_keywords": [
+      "height",
+      "inches",
+      "feet",
+      "small",
+      "inch"
+    ],
+    "environments": [
+      "residential_street",
+      "house",
+      "bank_cctv",
+      "park",
+      "secret_room"
+    ],
+    "props": [
+      "height_rule_sign",
+      "height_burger_counter",
+      "car",
+      "luxury_mansion_bags",
+      "floorboard_wall_hideout",
+      "shoe_closeup_stage",
+      "burger_one_inch_tag"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 10,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 70,
+      "average_score": 10.0
+    },
+    "rank": 1,
+    "recommended": true
+  }
+}

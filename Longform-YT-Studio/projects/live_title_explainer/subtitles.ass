@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: RightSub,Inter,36,&H00F4F6FA,&H000000FF,&H00090B10,&H9905070B,1,0,0,0,100,100,0,0,1,2.2,0,3,520,76,44,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.45,0:00:02.67,RightSub,,0,0,0,,Look at this video's title right now. The
+Dialogue: 0,0:00:02.67,0:00:05.15,RightSub,,0,0,0,,moment someone views or likes it, a background
+Dialogue: 0,0:00:05.15,0:00:07.74,RightSub,,0,0,0,,script catches the change and rewrites the title
+Dialogue: 0,0:00:07.74,0:00:08.50,RightSub,,0,0,0,,automatically.
+Dialogue: 0,0:00:09.42,0:00:12.64,RightSub,,0,0,0,,There's no hack here. Everything runs through the
+Dialogue: 0,0:00:12.64,0:00:16.20,RightSub,,0,0,0,,official YouTube Data API v3 over HTTPS, authenticated
+Dialogue: 0,0:00:16.20,0:00:18.97,RightSub,,0,0,0,,with an OAuth 2.0 offline refresh token so
+Dialogue: 0,0:00:18.97,0:00:22.00,RightSub,,0,0,0,,a cloud worker can edit metadata autonomously.
+Dialogue: 0,0:00:22.85,0:00:25.89,RightSub,,0,0,0,,Every few seconds, the worker fires a videos.list
+Dialogue: 0,0:00:25.89,0:00:29.60,RightSub,,0,0,0,,GET request to read live statistics—viewCount and likeCount.
+Dialogue: 0,0:00:29.60,0:00:33.44,RightSub,,0,0,0,,Whenever either number moves, it executes a Read-Modify-Write:
+Dialogue: 0,0:00:33.44,0:00:37.41,RightSub,,0,0,0,,preserving categoryId, description, and tags, formatting the new
+Dialogue: 0,0:00:37.41,0:00:40.81,RightSub,,0,0,0,,title under 100 characters, and sending a videos.update
+Dialogue: 0,0:00:40.81,0:00:41.56,RightSub,,0,0,0,,PUT request.
+Dialogue: 0,0:00:42.45,0:00:45.45,RightSub,,0,0,0,,Now here's the catch: Google caps every project
+Dialogue: 0,0:00:45.45,0:00:48.64,RightSub,,0,0,0,,at 10,000 quota units per day. Reading videos.list
+Dialogue: 0,0:00:48.64,0:00:51.96,RightSub,,0,0,0,,costs just 1 unit, while updating with videos.update
+Dialogue: 0,0:00:51.96,0:00:54.39,RightSub,,0,0,0,,costs 50. That gives a hard ceiling of
+Dialogue: 0,0:00:54.39,0:00:57.45,RightSub,,0,0,0,,196 title updates per day until midnight Pacific
+Dialogue: 0,0:00:57.45,0:00:57.77,RightSub,,0,0,0,,Time.
+Dialogue: 0,0:00:58.62,0:01:00.88,RightSub,,0,0,0,,So why doesn't one click flip the title
+Dialogue: 0,0:01:00.88,0:01:04.26,RightSub,,0,0,0,,in one millisecond? YouTube routes clicks through anti-bot
+Dialogue: 0,0:01:04.26,0:01:07.57,RightSub,,0,0,0,,view verification and distributed edge CDN caching. Smart
+Dialogue: 0,0:01:07.57,0:01:11.70,RightSub,,0,0,0,,scripts add change-detection, adaptive polling, and exponential backoff
+Dialogue: 0,0:01:11.70,0:01:13.09,RightSub,,0,0,0,,so zero quota is wasted.
+Dialogue: 0,0:01:13.90,0:01:16.94,RightSub,,0,0,0,,One view, one like, one Read-Modify-Write loop running
+Dialogue: 0,0:01:16.94,0:01:19.87,RightSub,,0,0,0,,on autopilot. Now you know how live-updating YouTube
+Dialogue: 0,0:01:19.87,0:01:21.06,RightSub,,0,0,0,,titles actually work.

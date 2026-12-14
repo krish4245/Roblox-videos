@@ -1,0 +1,732 @@
+{
+  "story_id": "fourth_floor_library",
+  "idea": {
+    "idea_id": "fourth_floor_library",
+    "story_title": "In This Town, The Library Has A Secret Fourth Floor",
+    "town_name": "Hollowbrook",
+    "strange_rule": "The town library has only three floors\u2014unless you visit between 2 AM and 3 AM, when a secret fourth floor appears.",
+    "rule_exact_wording": "Count every step. If 32 steps, leave. Otherwise someone follows you.",
+    "rule_explanation": "Between 2 AM and 3 AM a hidden staircase appears leading up to a forbidden fourth floor where you must count every step.",
+    "consequences": "If you count anything other than 32 steps, an entity begins following you in the dark.",
+    "protagonist": "Alex, who sneaks into the library at 2:17 AM with five friends",
+    "affected_person": "Leo, Maya, Noah, Chloe, and Ethan (Alex's five friends)",
+    "antagonist": "Shadow, the tall glowing-eyed entity counting footsteps inside the fourth floor",
+    "emotional_conflict": "They stop counting at 31 and step onto the fourth floor; the lights cut out and everyone vanishes one by one.",
+    "hidden_secret": "At dawn only one friend returns to talk to the police\u2014because Alex never escaped the dark library.",
+    "clever_loophole": "HORROR_TWIST: Only one friend returned to the police the next morning\u2014Alex was still trapped inside the dark fourth floor as something counted his footsteps.",
+    "ending": "Cut from the morning police scene straight back into the pitch-black library where something looms behind Alex counting his footsteps.",
+    "opening_narration_hook": "In this town, there's a rumour about the library.",
+    "loophole_keywords": [
+      "fourth floor",
+      "32 steps",
+      "library",
+      "counting",
+      "footsteps"
+    ],
+    "environments": [
+      "library_plaza",
+      "library_foyer",
+      "library_staircase",
+      "library_fourth_floor",
+      "police_street"
+    ],
+    "props": [
+      "rule_sign",
+      "library_clock_217",
+      "step_counter_sign",
+      "flashlight",
+      "thought_32",
+      "fourth_floor_door",
+      "exit_door_locked",
+      "police_cruiser"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 10,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 70,
+      "average_score": 10.0
+    },
+    "rank": 1,
+    "recommended": true
+  },
+  "lines": [
+    {
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In this town, there's a rumour about the library.",
+      "visual_instruction": "High establishing crane over the lively cobblestone town square and grand 3-story Library with mountains and clouds.",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "suspicious"
+      },
+      "actions": {
+        "Alex": "point"
+      },
+      "environment": "library_plaza",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "",
+      "music_mood": "suspense",
+      "estimated_duration_sec": 2.65,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "It has only THREE floors\u2026 unless you visit between 2 AM and 3 AM.",
+      "visual_instruction": "Sky darkens to eerie midnight as the clock tower reads 2:17 AM and upper windows glow.",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "scared"
+      },
+      "actions": {
+        "Alex": "react_shock"
+      },
+      "environment": "library_plaza",
+      "props": [
+        "library_clock_217"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 4.12,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {},
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "They say a fourth floor appears.",
+      "visual_instruction": "Low dramatic angle looking up at a ghostly violet-lit forbidden fourth floor window above the library.",
+      "characters": [
+        "Alex",
+        "Leo",
+        "Maya"
+      ],
+      "expressions": {
+        "Alex": "surprised",
+        "Leo": "confused",
+        "Maya": "scared"
+      },
+      "actions": {
+        "Alex": "point",
+        "Leo": "point",
+        "Maya": "stand"
+      },
+      "environment": "library_plaza",
+      "props": [
+        "library_clock_217"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 1.76,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "But there's one rule: COUNT EVERY STEP.",
+      "visual_instruction": "Inside the dimly lit mahogany staircase hall, Alex points upward beside a glowing step counter tablet and thought cloud.",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "scared"
+      },
+      "actions": {
+        "Alex": "point"
+      },
+      "environment": "library_staircase",
+      "props": [
+        "step_counter_sign",
+        "thought_32"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "footsteps_heavy",
+      "music_mood": "suspense",
+      "estimated_duration_sec": 2.06,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 5,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "If there are exactly 32 steps, turn around and leave.",
+      "visual_instruction": "Top-down view of the numbered 32-step staircase as Alex pauses halfway and turns back toward safety.",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "suspicious"
+      },
+      "actions": {
+        "Alex": "walk"
+      },
+      "environment": "library_staircase",
+      "props": [
+        "step_counter_sign"
+      ],
+      "camera_hint": "top_down_clue",
+      "sfx_hint": "",
+      "music_mood": "tense",
+      "estimated_duration_sec": 2.94,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "warm_interior"
+    },
+    {
+      "line_number": 6,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "If there's more\u2026 or less\u2026 SOMEONE IS FOLLOWING YOU.",
+      "visual_instruction": "Over-shoulder Vertigo shot as a towering glowing-eyed shadow figure materializes behind Alex on the stairs.",
+      "characters": [
+        "Alex",
+        "Shadow"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Shadow": "angry"
+      },
+      "actions": {
+        "Alex": "panic_look",
+        "Shadow": "stand"
+      },
+      "environment": "library_staircase",
+      "props": [
+        "flashlight",
+        "step_counter_sign"
+      ],
+      "camera_hint": "over_shoulder",
+      "sfx_hint": "",
+      "music_mood": "tense",
+      "estimated_duration_sec": 2.65,
+      "env_actions": [
+        "light_flicker",
+        "screen_shake"
+      ],
+      "body_states": {
+        "Shadow": "ghost_glitch"
+      },
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 7,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "One night, I went there with my five friends.",
+      "visual_instruction": "Midnight square outside the library as Alex and five friends approach the swinging oak doors with flashlights.",
+      "characters": [
+        "Alex",
+        "Leo",
+        "Maya",
+        "Noah",
+        "Chloe",
+        "Ethan"
+      ],
+      "expressions": {
+        "Alex": "suspicious",
+        "Leo": "smiling",
+        "Maya": "scared",
+        "Noah": "suspicious",
+        "Chloe": "confused",
+        "Ethan": "smiling"
+      },
+      "actions": {
+        "Alex": "walk",
+        "Leo": "walk",
+        "Maya": "walk",
+        "Noah": "walk",
+        "Chloe": "walk",
+        "Ethan": "walk"
+      },
+      "environment": "library_plaza",
+      "props": [
+        "flashlight"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "footsteps_fast",
+      "music_mood": "suspense",
+      "estimated_duration_sec": 2.65,
+      "env_actions": [
+        "door_cycle"
+      ],
+      "body_states": {},
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 8,
+      "beat": "PRICE",
+      "narration_text": "At 2:17 AM, we found the staircase.",
+      "visual_instruction": "Grand dark-wood foyer with tall bookshelves, grandfather clock struck at 2:17 AM, and all six friends facing the stairs.",
+      "characters": [
+        "Alex",
+        "Leo",
+        "Maya",
+        "Noah",
+        "Chloe",
+        "Ethan"
+      ],
+      "expressions": {
+        "Alex": "surprised",
+        "Leo": "surprised",
+        "Maya": "scared",
+        "Noah": "confused",
+        "Chloe": "scared",
+        "Ethan": "suspicious"
+      },
+      "actions": {
+        "Alex": "point",
+        "Leo": "stand",
+        "Maya": "stand",
+        "Noah": "stand",
+        "Chloe": "stand",
+        "Ethan": "stand"
+      },
+      "environment": "library_foyer",
+      "props": [
+        "library_clock_217",
+        "flashlight"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "creak_door",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 2.06,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 9,
+      "beat": "PRICE",
+      "narration_text": "We counted\u2026 29\u2026 30\u2026 31\u2026",
+      "visual_instruction": "Low tense tracking shot up the creaking wooden stairs past glowing step markers 29, 30, 31.",
+      "characters": [
+        "Alex",
+        "Leo",
+        "Maya",
+        "Noah"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Leo": "scared",
+        "Maya": "scared",
+        "Noah": "confused"
+      },
+      "actions": {
+        "Alex": "walk",
+        "Leo": "walk",
+        "Maya": "walk",
+        "Noah": "walk"
+      },
+      "environment": "library_staircase",
+      "props": [
+        "step_counter_sign",
+        "flashlight"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "footsteps_heavy",
+      "music_mood": "tense",
+      "estimated_duration_sec": 1.47,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 10,
+      "beat": "PRICE",
+      "narration_text": "Then we reached the top.",
+      "visual_instruction": "Tight reaction close-up as heavy Floor 4 oak doors swing wide spilling eerie crimson light.",
+      "characters": [
+        "Alex",
+        "Leo",
+        "Maya"
+      ],
+      "expressions": {
+        "Alex": "surprised",
+        "Leo": "scared",
+        "Maya": "surprised"
+      },
+      "actions": {
+        "Alex": "react_shock",
+        "Leo": "react_shock",
+        "Maya": "panic_look"
+      },
+      "environment": "library_staircase",
+      "props": [
+        "fourth_floor_door",
+        "flashlight"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "creak_door",
+      "music_mood": "tense",
+      "estimated_duration_sec": 1.47,
+      "env_actions": [
+        "door_cycle"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 11,
+      "beat": "DARK_SECRET",
+      "narration_text": "There were FOUR floors.",
+      "visual_instruction": "Dramatic low-angle reveal inside the crooked fourth floor hall with Shadow looming behind distant shelves.",
+      "characters": [
+        "Alex",
+        "Leo",
+        "Maya",
+        "Shadow"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Leo": "scared",
+        "Maya": "crying",
+        "Shadow": "angry"
+      },
+      "actions": {
+        "Alex": "react_shock",
+        "Leo": "panic_look",
+        "Maya": "react_shock",
+        "Shadow": "stand"
+      },
+      "environment": "library_fourth_floor",
+      "props": [
+        "fourth_floor_door",
+        "flashlight"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "impact_boom",
+      "music_mood": "climax",
+      "estimated_duration_sec": 1.2,
+      "env_actions": [
+        "screen_shake"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 12,
+      "beat": "DARK_SECRET",
+      "narration_text": "Suddenly, the lights went out.",
+      "visual_instruction": "Overhead library lamps violently flicker and plunge into darkness illuminated only by emergency red glow and flashlights.",
+      "characters": [
+        "Alex",
+        "Leo",
+        "Maya",
+        "Noah",
+        "Chloe",
+        "Ethan"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Leo": "scared",
+        "Maya": "scared",
+        "Noah": "scared",
+        "Chloe": "scared",
+        "Ethan": "scared"
+      },
+      "actions": {
+        "Alex": "panic_look",
+        "Leo": "panic_look",
+        "Maya": "panic_look",
+        "Noah": "panic_look",
+        "Chloe": "panic_look",
+        "Ethan": "panic_look"
+      },
+      "environment": "library_fourth_floor",
+      "props": [
+        "flashlight"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "",
+      "music_mood": "tense",
+      "estimated_duration_sec": 1.47,
+      "env_actions": [
+        "light_flicker",
+        "cut_to_black"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 13,
+      "beat": "DARK_SECRET",
+      "narration_text": "One by one, my friends started disappearing.",
+      "visual_instruction": "Over-shoulder terror shot as Noah, Chloe, and Ethan dissolve and glitch out into empty air inside the dark stacks.",
+      "characters": [
+        "Alex",
+        "Noah",
+        "Chloe",
+        "Ethan"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Noah": "scared",
+        "Chloe": "crying",
+        "Ethan": "scared"
+      },
+      "actions": {
+        "Alex": "panic_look",
+        "Noah": "react_shock",
+        "Chloe": "react_shock",
+        "Ethan": "react_shock"
+      },
+      "environment": "library_fourth_floor",
+      "props": [
+        "flashlight"
+      ],
+      "camera_hint": "over_shoulder",
+      "sfx_hint": "",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 2.06,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Noah": "turning_invisible",
+        "Chloe": "ghost_glitch",
+        "Ethan": "transparent_feet"
+      },
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 14,
+      "beat": "LOOPHOLE",
+      "narration_text": "We screamed, searched, and ran\u2026",
+      "visual_instruction": "Snorricam sprint through the crooked fourth floor bookshelves as Shadow chases closely behind.",
+      "characters": [
+        "Alex",
+        "Maya",
+        "Shadow"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Maya": "crying",
+        "Shadow": "angry"
+      },
+      "actions": {
+        "Alex": "run",
+        "Maya": "run",
+        "Shadow": "run"
+      },
+      "environment": "library_fourth_floor",
+      "props": [
+        "flashlight"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "footsteps_fast",
+      "music_mood": "climax",
+      "estimated_duration_sec": 1.47,
+      "env_actions": [
+        "screen_shake",
+        "light_flicker"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 15,
+      "beat": "LOOPHOLE",
+      "narration_text": "But nobody could find the exit.",
+      "visual_instruction": "Alex and Maya slam helplessly against chained steel exit doors beneath a flickering NO EXIT sign.",
+      "characters": [
+        "Alex",
+        "Maya"
+      ],
+      "expressions": {
+        "Alex": "crying",
+        "Maya": "crying"
+      },
+      "actions": {
+        "Alex": "door_stuck_bounce",
+        "Maya": "panic_look"
+      },
+      "environment": "library_fourth_floor",
+      "props": [
+        "exit_door_locked",
+        "flashlight"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "heavy_lock",
+      "music_mood": "tense",
+      "estimated_duration_sec": 1.76,
+      "env_actions": [
+        "screen_shake"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 16,
+      "beat": "SAVE",
+      "narration_text": "The next morning, only ONE of us returned.",
+      "visual_instruction": "Crisp dawn outside the library plaza cordoned off with police tape, flashing police cruiser, and Leo standing shaken alone.",
+      "characters": [
+        "Leo",
+        "Guard"
+      ],
+      "expressions": {
+        "Leo": "sad",
+        "Guard": "suspicious"
+      },
+      "actions": {
+        "Leo": "stand",
+        "Guard": "point"
+      },
+      "environment": "police_street",
+      "props": [
+        "police_cruiser"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "",
+      "music_mood": "sad",
+      "estimated_duration_sec": 2.35,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "triumphant_dawn"
+    },
+    {
+      "line_number": 17,
+      "beat": "SAVE",
+      "narration_text": "The police asked what happened.",
+      "visual_instruction": "Close-up morning confrontation as the officer questions traumatized Leo beside the flashing patrol car.",
+      "characters": [
+        "Guard",
+        "Leo"
+      ],
+      "expressions": {
+        "Guard": "angry",
+        "Leo": "crying"
+      },
+      "actions": {
+        "Guard": "point",
+        "Leo": "sad"
+      },
+      "environment": "police_street",
+      "props": [
+        "police_cruiser"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "",
+      "music_mood": "tense",
+      "estimated_duration_sec": 1.47,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "triumphant_dawn"
+    },
+    {
+      "line_number": 18,
+      "beat": "SAVE",
+      "narration_text": "I couldn't explain\u2026 Because I was still inside the library.",
+      "visual_instruction": "Shock slam-cut back inside the pitch-black fourth floor where trapped Alex trembles behind a flashlight beam.",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "crying"
+      },
+      "actions": {
+        "Alex": "panic_look"
+      },
+      "environment": "library_fourth_floor",
+      "props": [
+        "flashlight",
+        "exit_door_locked"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "heartbeat",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 2.94,
+      "env_actions": [
+        "tone_dark",
+        "light_flicker"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 19,
+      "beat": "SAVE",
+      "narration_text": "And something was counting MY footsteps.",
+      "visual_instruction": "Final crash-zoom behind Alex as Shadow materializes inches from his back, counting out footsteps in the dark.",
+      "characters": [
+        "Alex",
+        "Shadow"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Shadow": "angry"
+      },
+      "actions": {
+        "Alex": "react_shock",
+        "Shadow": "point"
+      },
+      "environment": "library_fourth_floor",
+      "props": [
+        "step_counter_sign"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "impact_boom",
+      "music_mood": "climax",
+      "estimated_duration_sec": 1.76,
+      "env_actions": [
+        "screen_shake",
+        "tone_dark"
+      ],
+      "body_states": {
+        "Shadow": "ghost_fade_in"
+      },
+      "lighting_hint": "dark_secret"
+    }
+  ],
+  "total_words": 137,
+  "estimated_duration_sec": 40.31,
+  "validation_report": {
+    "valid": true,
+    "beats_found": [
+      "RULE",
+      "NORMAL_LIFE",
+      "PERSONAL_STAKES",
+      "PRICE",
+      "DARK_SECRET",
+      "LOOPHOLE",
+      "SAVE"
+    ],
+    "missing_beats": [],
+    "matched_loophole_keywords": [
+      "fourth floor",
+      "library",
+      "counting",
+      "footsteps"
+    ],
+    "total_words": 137,
+    "estimated_duration_sec": 40.31,
+    "issues": []
+  },
+  "approved": true
+}

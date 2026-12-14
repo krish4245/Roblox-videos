@@ -1,0 +1,58 @@
+{
+  "story_id": "everyone_farts",
+  "approved": true,
+  "idea": {
+    "idea_id": "everyone_farts",
+    "story_title": "In This Town, EVERYONE FARTS",
+    "town_name": "Tootsville",
+    "strange_rule": "In this town, EVERYONE farts\u2014babies, teachers, doctors, even the mayor\u2014and banning it threatens to launch the town into space.",
+    "rule_exact_wording": "In this town, EVERYONE farts\u2014and the government banned farting.",
+    "rule_explanation": "Everyone farts casually everywhere until the government outlaws it, forcing everyone to waddle and hold it in until the mayor triggers a mass eruption.",
+    "consequences": "Anyone caught farting gets thrown into prison until critical pressure builds.",
+    "protagonist": "Alex, a bewildered citizen",
+    "affected_person": "Maya, a penguin-waddling neighbor",
+    "antagonist": "Mayor, declaring NO MORE FARTING",
+    "emotional_conflict": "Everyone sweats, shakes, and waddles like penguins holding it in until hospitals overflow.",
+    "hidden_secret": "Holding all that gas inside the whole town acts like rocket fuel when released together.",
+    "clever_loophole": "HORROR_TWIST: Everyone farts at the exact same moment after the mayor's blast, launching the entire town into space without a rocket.",
+    "ending": "The combined town fart blasts Tootsville into orbit past Earth. PART 2: THE ALIENS SMELLED US COMING.",
+    "opening_narration_hook": "In this town, EVERYONE farts. And I mean EVERYONE. Even babies fart before they cry.",
+    "loophole_keywords": [
+      "fart",
+      "farts",
+      "everyone",
+      "mayor",
+      "space"
+    ],
+    "environments": [
+      "residential_street",
+      "park",
+      "house",
+      "school",
+      "hospital",
+      "town_hall",
+      "secret_room"
+    ],
+    "props": [
+      "rule_sign",
+      "no_farting_sign",
+      "prison_bars",
+      "mayor_podium_boom",
+      "town_launch_space",
+      "aliens_smelled_card"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 10,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 70,
+      "average_score": 10.0
+    },
+    "rank": 1,
+    "recommended": true
+  }
+}

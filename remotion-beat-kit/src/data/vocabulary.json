@@ -1,0 +1,4 @@
+{
+  "animations": ["punch-zoom", "text-pop", "hard-cut", "shake", "slow-push", "none"],
+  "assetTypes": ["image", "video", "none"]
+}

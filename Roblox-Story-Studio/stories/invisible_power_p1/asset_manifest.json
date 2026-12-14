@@ -1,0 +1,41 @@
+{
+  "story_id": "invisible_power_p1",
+  "environments": [
+    "residential_street",
+    "kitchen",
+    "school",
+    "shop",
+    "house",
+    "news_studio",
+    "bank_cctv",
+    "secret_room"
+  ],
+  "props": [
+    "rule_sign",
+    "idea_spark",
+    "fridge_raid",
+    "homework_desk",
+    "floating_snack",
+    "cafe_scare",
+    "floating_exam",
+    "floating_pizza",
+    "sofa_couch",
+    "news_tv_breaking",
+    "news_tv",
+    "floating_money_bag",
+    "window_message",
+    "black_tbc_card"
+  ],
+  "characters": [
+    "Alex",
+    "Mom",
+    "Dad",
+    "Teacher",
+    "Friend",
+    "SmartKid",
+    "NewsAnchor",
+    "Guard"
+  ],
+  "newly_generated_assets": [],
+  "missing_assets": []
+}

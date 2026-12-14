@@ -1,0 +1,16 @@
+{
+  "asset_id": "bank_cctv",
+  "category": "environment",
+  "style": "roblox_blocky",
+  "blend_path": null,
+  "json_path": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\Roblox-Story-Studio\\assets\\environments\\bank_cctv.json",
+  "dimensions_m": [
+    24.0,
+    24.0,
+    8.0
+  ],
+  "tags": [
+    "standard",
+    "roblox_town"
+  ]
+}

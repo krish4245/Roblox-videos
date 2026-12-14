@@ -1,0 +1,685 @@
+{
+  "story_id": "invisible_power_p1",
+  "idea": {
+    "idea_id": "invisible_power_p1",
+    "story_title": "In This Town, I Have The Power To Become Invisible (Part 1)",
+    "town_name": "Powerton",
+    "strange_rule": "Everyone in town has a superpower\u2014and I have the power to become invisible.",
+    "rule_exact_wording": "Every citizen develops one superpower, and mine turns me completely invisible.",
+    "rule_explanation": "At first invisibility seemed useless, until sneaking into the kitchen, cutting queues, copying exams, and stealing pizza made life awesome.",
+    "consequences": "Someone else is using invisibility to rob banks\u2014and somehow knows when I am standing right in the room.",
+    "protagonist": "Alex, a mischievous teen who turns shimmering invisible",
+    "affected_person": "Friend, Alex's startled best friend in town",
+    "antagonist": "Suspect, an unseen invisible bank robber watching Alex's window",
+    "emotional_conflict": "Breaking news blames THE INVISIBLE MAN for three bank robberies while Alex sits innocent at home.",
+    "hidden_secret": "Someone else in town can either see invisible people or shares the exact same invisibility power.",
+    "clever_loophole": "HORROR_TWIST: While Alex is invisible in his bedroom, someone knocks on his window and writes: I KNOW YOU CAN SEE ME.",
+    "ending": "Written on the bedroom glass: I KNOW YOU CAN SEE ME. Cut to black: TO BE CONTINUED...",
+    "opening_narration_hook": "In this town, everyone has a superpower. Wait\u2026 not everyone. I have the power to become INVISIBLE!",
+    "loophole_keywords": [
+      "invisible",
+      "superpower",
+      "banks",
+      "window",
+      "see"
+    ],
+    "environments": [
+      "residential_street",
+      "kitchen",
+      "school",
+      "shop",
+      "house",
+      "news_studio",
+      "bank_cctv",
+      "secret_room"
+    ],
+    "props": [
+      "rule_sign",
+      "idea_spark",
+      "fridge_raid",
+      "floating_snack",
+      "cafe_scare",
+      "floating_exam",
+      "floating_pizza",
+      "sofa_couch",
+      "news_tv_breaking",
+      "news_tv",
+      "floating_money_bag",
+      "window_message",
+      "black_tbc_card"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 9,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 69,
+      "average_score": 9.86
+    },
+    "rank": 1,
+    "recommended": true
+  },
+  "lines": [
+    {
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In this town, everyone has a superpower.",
+      "visual_instruction": "Wide slow dolly across vibrant Powerton: 12+ citizens walking, 2 cars driving, swaying trees, one NPC flying overhead, one shooting flames, and one lifting a car!",
+      "characters": [],
+      "expressions": {},
+      "actions": {},
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "power_up_chime",
+      "music_mood": "upbeat",
+      "estimated_duration_sec": 1.94,
+      "env_actions": [
+        "superpower_town"
+      ],
+      "body_states": {},
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "Wait\u2026 not everyone.",
+      "visual_instruction": "Push in on Alex in an orange hoodie standing still with sad shoulders among powered citizens, then looking up with a lightbulb spark!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "sad"
+      },
+      "actions": {
+        "Alex": "sad_spark_idea"
+      },
+      "environment": "residential_street",
+      "props": [
+        "idea_spark"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "lightbulb_ding",
+      "music_mood": "upbeat",
+      "estimated_duration_sec": 1.5,
+      "env_actions": [
+        "orange_hoodie",
+        "hero_clear_front"
+      ],
+      "body_states": {},
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 3,
+      "beat": "RULE",
+      "narration_text": "I have the power to become INVISIBLE!",
+      "visual_instruction": "Ten-frame feet-up cyan shimmer dissolve with screen shake and whoosh until Alex vanishes completely from his spot!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "happy"
+      },
+      "actions": {
+        "Alex": "victory_jump"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "whoosh",
+      "music_mood": "upbeat",
+      "estimated_duration_sec": 1.94,
+      "env_actions": [
+        "orange_hoodie",
+        "screen_shake",
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "turning_invisible"
+      },
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "At first, I thought my power was useless. Until I snuck into the kitchen at midnight without my parents catching me.",
+      "visual_instruction": "Dark midnight kitchen: glowing fridge opens by itself, snack floats out while Mom and Dad peek out of the opening back door confused!",
+      "characters": [
+        "Mom",
+        "Dad"
+      ],
+      "expressions": {
+        "Mom": "surprised",
+        "Dad": "confused"
+      },
+      "actions": {
+        "Mom": "react_shock",
+        "Dad": "stand"
+      },
+      "environment": "kitchen",
+      "props": [
+        "fridge_raid"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "fridge_hum",
+      "music_mood": "playful",
+      "estimated_duration_sec": 5.83,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 5,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "I could skip school,",
+      "visual_instruction": "School hallway crowded with students: Teacher checks attendance while translucent glass-ghost Alex tiptoes quietly right past!",
+      "characters": [
+        "Alex",
+        "Teacher"
+      ],
+      "expressions": {
+        "Alex": "happy",
+        "Teacher": "confused"
+      },
+      "actions": {
+        "Alex": "sneak_tiptoe",
+        "Teacher": "stand"
+      },
+      "environment": "school",
+      "props": [
+        "homework_desk"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "floor_creak",
+      "music_mood": "playful",
+      "estimated_duration_sec": 1.5,
+      "env_actions": [],
+      "body_states": {
+        "Alex": "invisible"
+      },
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 6,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "cut queues,",
+      "visual_instruction": "True invisible prank: a glowing bag of CHIPS floats straight ahead of a surprised line of NPCs to the store counter!",
+      "characters": [],
+      "expressions": {},
+      "actions": {},
+      "environment": "shop",
+      "props": [
+        "floating_snack"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "whoosh",
+      "music_mood": "playful",
+      "estimated_duration_sec": 1.5,
+      "env_actions": [
+        "queue_line"
+      ],
+      "body_states": {},
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 7,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "and scare my friends. Honestly, being invisible was the best thing ever.",
+      "visual_instruction": "Cafe table drinks slide away and a chair scoots backward as Friend bolts in terror (full run cycle) and glass-ghost Alex celebrates!",
+      "characters": [
+        "Friend",
+        "Alex"
+      ],
+      "expressions": {
+        "Friend": "scared",
+        "Alex": "happy"
+      },
+      "actions": {
+        "Friend": "run_flee",
+        "Alex": "victory_jump"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cafe_scare"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "funny_boing",
+      "music_mood": "upbeat",
+      "estimated_duration_sec": 3.33,
+      "env_actions": [],
+      "body_states": {
+        "Alex": "invisible"
+      },
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 8,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "One day, I decided to become invisible during an exam.",
+      "visual_instruction": "Wide exam classroom with ticking wall clock: glasses-wearing SmartKid writes fast while a yellow pencil floats and writes by itself above Alex's blank desk!",
+      "characters": [
+        "SmartKid",
+        "Alex"
+      ],
+      "expressions": {
+        "SmartKid": "neutral",
+        "Alex": "smiling"
+      },
+      "actions": {
+        "SmartKid": "sit_write",
+        "Alex": "stand"
+      },
+      "environment": "school",
+      "props": [
+        "floating_exam"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "tick_tock",
+      "music_mood": "quirky",
+      "estimated_duration_sec": 2.78,
+      "env_actions": [],
+      "body_states": {
+        "Alex": "fully_invisible"
+      },
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 9,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "I copied all the answers from the smartest kid in class.",
+      "visual_instruction": "Over-the-shoulder on SmartKid as faint shimmer resolves into glass-ghost Alex peeking at his paper; SmartKid does a comedic double-take and shrugs!",
+      "characters": [
+        "SmartKid",
+        "Alex"
+      ],
+      "expressions": {
+        "SmartKid": "confused",
+        "Alex": "happy"
+      },
+      "actions": {
+        "SmartKid": "double_take_shrug",
+        "Alex": "peek_copy"
+      },
+      "environment": "school",
+      "props": [
+        "floating_exam"
+      ],
+      "camera_hint": "over_shoulder",
+      "sfx_hint": "page_flip",
+      "music_mood": "quirky",
+      "estimated_duration_sec": 3.06,
+      "env_actions": [],
+      "body_states": {
+        "Alex": "ghost_fade_in"
+      },
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 10,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "The teacher was so confused because my paper was getting filled by itself!",
+      "visual_instruction": "Teacher walks down the classroom aisle, stops beside the self-writing paper, tilts her head in shock, and slowly scans the empty room!",
+      "characters": [
+        "Teacher"
+      ],
+      "expressions": {
+        "Teacher": "surprised"
+      },
+      "actions": {
+        "Teacher": "confused_look_around"
+      },
+      "environment": "school",
+      "props": [
+        "floating_exam"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "pencil_scratch",
+      "music_mood": "quirky",
+      "estimated_duration_sec": 3.61,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 11,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "I even stole the last slice of pizza at a party without anyone knowing.",
+      "visual_instruction": "Colorful house party with dancing friends: pizza box flips open, the last pepperoni slice lifts and vanishes into thin air while Friend grabs empty air!",
+      "characters": [
+        "Friend"
+      ],
+      "expressions": {
+        "Friend": "sad"
+      },
+      "actions": {
+        "Friend": "react_shock"
+      },
+      "environment": "house",
+      "props": [
+        "floating_pizza"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "comedy_pop",
+      "music_mood": "upbeat",
+      "estimated_duration_sec": 3.89,
+      "env_actions": [
+        "party_room"
+      ],
+      "body_states": {},
+      "lighting_hint": "warm_interior"
+    },
+    {
+      "line_number": 12,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Life was perfect.",
+      "visual_instruction": "Warm bright living room: translucent glass-ghost Alex leans back on the plush red sofa with feet kicked up in pure bliss!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "happy"
+      },
+      "actions": {
+        "Alex": "sit_chill_feet_up"
+      },
+      "environment": "house",
+      "props": [
+        "sofa_couch"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "soft_chime",
+      "music_mood": "warm",
+      "estimated_duration_sec": 1.5,
+      "env_actions": [],
+      "body_states": {
+        "Alex": "invisible"
+      },
+      "lighting_hint": "warm_interior"
+    },
+    {
+      "line_number": 13,
+      "beat": "PRICE",
+      "narration_text": "But that evening, every TV interrupted its broadcast. BREAKING NEWS:",
+      "visual_instruction": "Cool desaturated evening living room: TV flashes white static before snapping to a glaring crimson BREAKING NEWS banner as camera pushes in!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "surprised"
+      },
+      "actions": {
+        "Alex": "sit"
+      },
+      "environment": "house",
+      "props": [
+        "news_tv_breaking",
+        "sofa_couch"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "tv_static",
+      "music_mood": "music_cut",
+      "estimated_duration_sec": 2.78,
+      "env_actions": [
+        "light_flicker",
+        "tone_dark",
+        "orange_hoodie"
+      ],
+      "body_states": {},
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 14,
+      "beat": "PRICE",
+      "narration_text": "A mysterious invisible robber has robbed three banks. Police suspect\u2026 THE INVISIBLE MAN.",
+      "visual_instruction": "Live broadcast news studio: serious NewsAnchor behind the glowing desk gesturing beside red BREAKING NEWS and THE INVISIBLE MAN banner!",
+      "characters": [
+        "NewsAnchor"
+      ],
+      "expressions": {
+        "NewsAnchor": "serious"
+      },
+      "actions": {
+        "NewsAnchor": "talk_anchor"
+      },
+      "environment": "news_studio",
+      "props": [],
+      "camera_hint": "medium_action",
+      "sfx_hint": "alarm_beep",
+      "music_mood": "suspense",
+      "estimated_duration_sec": 3.61,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {},
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 15,
+      "beat": "PRICE",
+      "narration_text": "I started laughing.",
+      "visual_instruction": "Glass-ghost Alex laughs amused on the dark living room couch beside the glowing TV\u2014before his laugh suddenly falters!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "happy"
+      },
+      "actions": {
+        "Alex": "laugh_then_falter"
+      },
+      "environment": "house",
+      "props": [
+        "sofa_couch",
+        "news_tv"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "gasp_sting",
+      "music_mood": "suspense",
+      "estimated_duration_sec": 1.5,
+      "env_actions": [
+        "tone_dark"
+      ],
+      "body_states": {
+        "Alex": "invisible"
+      },
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 16,
+      "beat": "DARK_SECRET",
+      "narration_text": "Then the news showed CCTV footage. A floating bag of money. Doors opening by themselves. Nobody can catch me.",
+      "visual_instruction": "Grainy green-tinted security CCTV with scanlines: guards freeze in shock as vault doors swing open by themselves and a green money bag floats down the hall!",
+      "characters": [
+        "Guard"
+      ],
+      "expressions": {
+        "Guard": "scared"
+      },
+      "actions": {
+        "Guard": "react_shock"
+      },
+      "environment": "bank_cctv",
+      "props": [
+        "floating_money_bag"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "creak_door",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 5.28,
+      "env_actions": [
+        "door_open",
+        "light_flicker",
+        "bank_guards",
+        "tone_dark"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 17,
+      "beat": "LOOPHOLE",
+      "narration_text": "My smile disappeared. Because I was sitting at home the entire time.",
+      "visual_instruction": "Tight dark closeup on orange-hoodie Alex: smile slowly fades into dawning dread to a heavy thumping heartbeat!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "scared"
+      },
+      "actions": {
+        "Alex": "react_smile_fade"
+      },
+      "environment": "house",
+      "props": [
+        "sofa_couch"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "heartbeat",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 3.33,
+      "env_actions": [
+        "tone_dark",
+        "orange_hoodie"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 18,
+      "beat": "LOOPHOLE",
+      "narration_text": "Then someone knocked on my bedroom window. I turned around.",
+      "visual_instruction": "Moonlit dark bedroom with swaying curtains: window glass rattles on a loud knock as glass-ghost Alex executes a slow tense full-body turn toward it!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "surprised"
+      },
+      "actions": {
+        "Alex": "turn_slow_horror"
+      },
+      "environment": "house",
+      "props": [],
+      "camera_hint": "over_shoulder",
+      "sfx_hint": "knock_window",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 2.78,
+      "env_actions": [
+        "bed_scene",
+        "window_knock",
+        "light_flicker",
+        "tone_dark",
+        "screen_shake"
+      ],
+      "body_states": {
+        "Alex": "invisible"
+      },
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 19,
+      "beat": "SAVE",
+      "narration_text": "And written on the glass were five words: I KNOW YOU CAN SEE ME.",
+      "visual_instruction": "Frost fog forms across the dark bedroom window pane as five crimson words appear one by one (I KNOW YOU CAN SEE ME.) with zero figure outside!",
+      "characters": [],
+      "expressions": {},
+      "actions": {},
+      "environment": "house",
+      "props": [
+        "window_message"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "window_fog_hiss",
+      "music_mood": "music_cut",
+      "estimated_duration_sec": 3.89,
+      "env_actions": [
+        "bed_scene",
+        "light_flicker",
+        "tone_dark"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 20,
+      "beat": "SAVE",
+      "narration_text": "But I was invisible. So how did they know I was there?",
+      "visual_instruction": "Glitching flickering glass-ghost Alex backs away in pure terror beneath the glowing bedroom window!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "scared"
+      },
+      "actions": {
+        "Alex": "walk_backward_scared"
+      },
+      "environment": "house",
+      "props": [],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "heartbeat",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 3.33,
+      "env_actions": [
+        "bed_scene",
+        "light_flicker",
+        "tone_dark"
+      ],
+      "body_states": {
+        "Alex": "ghost_glitch"
+      },
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 21,
+      "beat": "SAVE",
+      "narration_text": "To be continued\u2026",
+      "visual_instruction": "Cut to pure black frame with resonant heartbeat and centered white text: TO BE CONTINUED\u2026",
+      "characters": [],
+      "expressions": {},
+      "actions": {},
+      "environment": "secret_room",
+      "props": [
+        "black_tbc_card"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "heartbeat",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 1.5,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    }
+  ],
+  "total_words": 203,
+  "estimated_duration_sec": 60.38,
+  "validation_report": {
+    "valid": true,
+    "beats_found": [
+      "RULE",
+      "NORMAL_LIFE",
+      "PERSONAL_STAKES",
+      "PRICE",
+      "DARK_SECRET",
+      "LOOPHOLE",
+      "SAVE"
+    ],
+    "missing_beats": [],
+    "matched_loophole_keywords": [
+      "invisible",
+      "window",
+      "see"
+    ],
+    "total_words": 203,
+    "estimated_duration_sec": 60.38,
+    "issues": []
+  },
+  "approved": true
+}

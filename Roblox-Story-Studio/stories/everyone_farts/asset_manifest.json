@@ -1,0 +1,34 @@
+{
+  "story_id": "everyone_farts",
+  "environments": [
+    "residential_street",
+    "park",
+    "house",
+    "school",
+    "hospital",
+    "town_hall",
+    "secret_room"
+  ],
+  "props": [
+    "rule_sign",
+    "bed",
+    "mailbox",
+    "book",
+    "mayor_podium_boom",
+    "emergency_alert_sign",
+    "no_farting_sign",
+    "prison_bars",
+    "town_launch_space",
+    "aliens_smelled_card"
+  ],
+  "characters": [
+    "Alex",
+    "Maya",
+    "Baby",
+    "Teacher",
+    "Doctor",
+    "Mayor"
+  ],
+  "newly_generated_assets": [],
+  "missing_assets": []
+}

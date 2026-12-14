@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialogue,Inter,37,&H00F8FAFC,&H00F8FAFC,&H00080A10,&HB006080E,0,0,0,0,100,100,0.4,0,1,2.5,1,2,140,140,52,1
+Style: Ancient,Inter,37,&H0078E6FF,&H0078E6FF,&H000A1420,&HB006080E,1,1,0,0,100,100,0.6,0,1,2.8,2,2,140,140,52,1
+Style: Narrator,Inter,37,&H00D8E2F0,&H00D8E2F0,&H00080A10,&HB006080E,0,1,0,0,100,100,0.4,0,1,2.2,1,2,140,140,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.60,0:00:07.66,Narrator,,0,0,0,,Long before kingdoms, technology, and civilization, the world belonged to tribes.
+Dialogue: 0,0:00:08.96,0:00:15.74,Narrator,,0,0,0,,Everyone had a place in society. Some were hunters, some were warriors, and some were born to rule.
+Dialogue: 0,0:00:18.24,0:00:21.77,Narrator,,0,0,0,,Unfortunately, I was born into none of those positions.
+Dialogue: 0,0:00:24.17,0:00:25.38,Narrator,,0,0,0,,I was just a servant.
+Dialogue: 0,0:00:33.60,0:00:37.18,Dialogue,,0,0,0,,MASTER DARIUS: Hey, servant! Where is my food? I've been waiting forever!
+Dialogue: 0,0:00:38.28,0:00:39.67,Dialogue,,0,0,0,,I'm bringing it, Master.
+Dialogue: 0,0:00:40.97,0:00:44.73,Dialogue,,0,0,0,,MASTER DARIUS: You're useless. Even a wild animal would be more helpful than you.
+Dialogue: 0,0:00:46.73,0:00:49.52,Dialogue,,0,0,0,,MARCUS: You really should get yourself a better servant.
+Dialogue: 0,0:00:50.62,0:00:54.19,Dialogue,,0,0,0,,MASTER DARIUS: Why? This one is useful enough to carry my things.
+Dialogue: 0,0:01:04.20,0:01:07.73,Dialogue,,0,0,0,,MARCUS: Darius... do you remember the legend of the Chosen Swordsman?
+Dialogue: 0,0:01:08.83,0:01:10.69,Dialogue,,0,0,0,,MASTER DARIUS: The old story? What about it?
+Dialogue: 0,0:01:11.79,0:01:17.64,Dialogue,,0,0,0,,MARCUS: They say a legendary sword was buried inside a rock, at the very top of Mount Veyron.
+Dialogue: 0,0:01:20.84,0:01:29.01,Dialogue,,0,0,0,,MARCUS: Only the true chosen warrior can pull it out. Whoever does will receive ancient armour and power beyond imagination.
+Dialogue: 0,0:01:31.21,0:01:33.58,Dialogue,,0,0,0,,MASTER DARIUS: If that sword is real, it belongs to ME!
+Dialogue: 0,0:01:34.78,0:01:38.17,Dialogue,,0,0,0,,MARCUS: Many warriors have tried. None have succeeded.
+Dialogue: 0,0:01:39.07,0:01:40.56,Dialogue,,0,0,0,,MASTER DARIUS: Then I'll be the first.
+Dialogue: 0,0:01:42.06,0:01:45.86,Dialogue,,0,0,0,,MASTER DARIUS: You! Get our supplies ready. We're climbing that mountain tomorrow.
+Dialogue: 0,0:01:46.76,0:01:49.83,Dialogue,,0,0,0,,But Master, the mountain is extremely dangerous.
+Dialogue: 0,0:01:50.53,0:01:52.11,Dialogue,,0,0,0,,MASTER DARIUS: Did I ask for your opinion?
+Dialogue: 0,0:02:12.81,0:02:16.01,Dialogue,,0,0,0,,MASTER DARIUS: Hurry up! I didn't bring you here to admire the scenery!
+Dialogue: 0,0:02:17.11,0:02:18.50,Dialogue,,0,0,0,,I'm trying, Master!
+Dialogue: 0,0:02:38.51,0:02:42.13,Dialogue,,0,0,0,,MASTER DARIUS: Finally! The power of the chosen warrior will be mine!
+Dialogue: 0,0:02:49.43,0:02:53.75,Dialogue,,0,0,0,,MARCUS: Perhaps the legend is true. Perhaps you're not the chosen one.
+Dialogue: 0,0:02:54.45,0:02:55.38,Dialogue,,0,0,0,,MASTER DARIUS: SILENCE!
+Dialogue: 0,0:03:00.18,0:03:03.57,Dialogue,,0,0,0,,MASTER DARIUS: Stupid weapon! This whole journey was a waste of time!
+Dialogue: 0,0:03:04.87,0:03:06.26,Dialogue,,0,0,0,,MASTER DARIUS: We're leaving. Now!
+Dialogue: 0,0:03:08.16,0:03:12.06,Dialogue,,0,0,0,,MASTER DARIUS: You stay here and collect our remaining supplies. Don't waste my time.
+Dialogue: 0,0:03:18.76,0:03:20.39,Dialogue,,0,0,0,,What a beautiful sword...
+Dialogue: 0,0:03:23.39,0:03:25.06,Dialogue,,0,0,0,,Wait... is it reacting to me?
+Dialogue: 0,0:03:28.66,0:03:31.76,Ancient,,0,0,0,,At last... the chosen one has arrived.
+Dialogue: 0,0:03:32.96,0:03:33.89,Dialogue,,0,0,0,,Who's there?
+Dialogue: 0,0:03:34.99,0:03:39.41,Ancient,,0,0,0,,The sword does not choose the strongest. It chooses the worthy.
+Dialogue: 0,0:03:41.11,0:03:43.62,Dialogue,,0,0,0,,Then... let me try.
+Dialogue: 0,0:04:06.82,0:04:10.07,Narrator,,0,0,0,,For my entire life, everyone had told me that I was nothing.
+Dialogue: 0,0:04:11.57,0:04:14.50,Narrator,,0,0,0,,But that day... the mountain told me otherwise.
+Dialogue: 0,0:04:21.02,0:04:22.28,Dialogue,,0,0,0,,MASTER DARIUS: What... was that?

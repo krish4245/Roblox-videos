@@ -1,0 +1,481 @@
+{
+  "story_id": "cursed_dvd",
+  "idea": {
+    "idea_id": "cursed_dvd",
+    "story_title": "In This Town, A Mysterious DVD Brainwashes Everyone",
+    "town_name": "Signalton",
+    "strange_rule": "A mysterious DVD brainwashes anyone who watches it\u2014and once you are brainwashed, there is no going back.",
+    "rule_exact_wording": "Never watch the mysterious DVD\u2014anyone who sees it becomes brainwashed forever.",
+    "rule_explanation": "People who watch the DVD walk around with blank faces and glowing symbol eyes repeating: THE DVD IS EVERYTHING.",
+    "consequences": "Switching off the TV changes nothing; the brainwashing only breaks if the physical DVD is shattered.",
+    "protagonist": "Alex, a curious teenager in a bright cyan hoodie",
+    "affected_person": "Mom, Alex's mother caught in the town-wide trance",
+    "antagonist": "Girl, a creepy little girl holding the real cursed DVD",
+    "emotional_conflict": "Everyone in town including Alex's mother and neighbors are trapped in a zombie-like trance.",
+    "hidden_secret": "The mind control stays active as long as the DVD remains intact\u2014and there is a fake decoy DVD.",
+    "clever_loophole": "HORROR_TWIST: Alex smashes the electronics store DVD with a hammer to free everyone, only for a little girl to whisper: Why did you destroy the fake one?",
+    "ending": "A little girl walks up holding another glowing DVD and whispers: Why did you destroy the fake one? Cut to black.",
+    "opening_narration_hook": "In this town, a mysterious DVD brainwashes anyone who watches it.",
+    "loophole_keywords": [
+      "dvd",
+      "brainwashed",
+      "intact",
+      "fake",
+      "eyes"
+    ],
+    "environments": [
+      "residential_street",
+      "house",
+      "electronics_store"
+    ],
+    "props": [
+      "rule_sign",
+      "cursed_dvd",
+      "retro_tv",
+      "hypno_tv",
+      "tv_off",
+      "dvd_throw",
+      "dvd_smash"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 9,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 69,
+      "average_score": 9.86
+    },
+    "rank": 1,
+    "recommended": true
+  },
+  "lines": [
+    {
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In this town, a mysterious DVD brainwashes anyone who watches it. And once you are brainwashed, there is no going back.",
+      "visual_instruction": "Vibrant town street as Alex stares at a floating spinning Cursed DVD beside the rule sign while a brainwashed Neighbor marches past.",
+      "characters": [
+        "Alex",
+        "Neighbor"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Neighbor": "confused"
+      },
+      "actions": {
+        "Alex": "point",
+        "Neighbor": "zombie_march"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd",
+        "rule_sign"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "impact_boom",
+      "music_mood": "suspense",
+      "estimated_duration_sec": 5.83,
+      "env_actions": [],
+      "body_states": {
+        "Neighbor": "brainwashed"
+      },
+      "lighting_hint": "sunny_day"
+    },
+    {
+      "line_number": 2,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "One morning, Alex finds a strange DVD outside his house. Curious, he plays it on his TV.",
+      "visual_instruction": "Inside Alex's living room, the hinged door opens as Alex inserts the glowing DVD into the retro TV.",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "surprised"
+      },
+      "actions": {
+        "Alex": "insert_dvd"
+      },
+      "environment": "house",
+      "props": [
+        "retro_tv",
+        "cursed_dvd"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "creak_door",
+      "music_mood": "quirky",
+      "estimated_duration_sec": 4.72,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {},
+      "lighting_hint": "warm_interior"
+    },
+    {
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Suddenly, strange symbols flash across the screen.",
+      "visual_instruction": "Hypnotic glowing magenta and cyan symbols spin rapidly across the TV screen as the room lights flicker!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "scared"
+      },
+      "actions": {
+        "Alex": "react_shock"
+      },
+      "environment": "house",
+      "props": [
+        "hypno_tv"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "gasp_sting",
+      "music_mood": "tense",
+      "estimated_duration_sec": 1.94,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "The next day, Alex notices everyone in town acting weird. His parents, friends, and neighbors are walking around with blank faces, repeating: THE DVD IS EVERYTHING.",
+      "visual_instruction": "On the town street, Mom and Neighbor march stiffly with glowing symbol eyes as Alex backs away in shock.",
+      "characters": [
+        "Alex",
+        "Mom",
+        "Neighbor"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Mom": "confused",
+        "Neighbor": "confused"
+      },
+      "actions": {
+        "Alex": "panic_look",
+        "Mom": "zombie_march",
+        "Neighbor": "zombie_march"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_hint": "establishing_wide",
+      "sfx_hint": "crowd_murmur",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 7.22,
+      "env_actions": [],
+      "body_states": {
+        "Mom": "brainwashed",
+        "Neighbor": "brainwashed"
+      },
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Alex discovers that the DVD has brainwashed the entire town. He tries switching off the TV, but nothing changes.",
+      "visual_instruction": "Inside the house, Alex rushes to switch off the TV\u2014the screen snaps black, yet brainwashed Neighbor remains entranced!",
+      "characters": [
+        "Alex",
+        "Neighbor"
+      ],
+      "expressions": {
+        "Alex": "scared",
+        "Neighbor": "confused"
+      },
+      "actions": {
+        "Alex": "tv_switch_off",
+        "Neighbor": "zombie_march"
+      },
+      "environment": "house",
+      "props": [
+        "tv_off"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "heavy_lock",
+      "music_mood": "tense",
+      "estimated_duration_sec": 5.28,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Neighbor": "brainwashed"
+      },
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 6,
+      "beat": "PRICE",
+      "narration_text": "Then he notices something strange\u2026 Everyone who watched the DVD has a tiny symbol in their eyes.",
+      "visual_instruction": "Chilling close-up on Mom's face revealing the spinning glowing hypnotic symbols inside both eyes.",
+      "characters": [
+        "Mom",
+        "Alex"
+      ],
+      "expressions": {
+        "Mom": "confused",
+        "Alex": "surprised"
+      },
+      "actions": {
+        "Mom": "zombie_march",
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "heartbeat",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 4.72,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Mom": "brainwashed"
+      },
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 7,
+      "beat": "DARK_SECRET",
+      "narration_text": "Alex remembers something from the DVD. The brainwashing only works while the DVD remains intact!",
+      "visual_instruction": "Alex stares at the flashing TV clue and realizes how to break the spell!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "surprised"
+      },
+      "actions": {
+        "Alex": "point"
+      },
+      "environment": "house",
+      "props": [
+        "hypno_tv",
+        "cursed_dvd"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "lightbulb_ding",
+      "music_mood": "clever",
+      "estimated_duration_sec": 4.17,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "warm_interior"
+    },
+    {
+      "line_number": 8,
+      "beat": "LOOPHOLE",
+      "narration_text": "He rushes to the town electronics store, grabs the DVD, and throws it onto the ground. But it does not break.",
+      "visual_instruction": "Inside the neon electronics store, the door bursts open as Alex hurls the glowing DVD onto the floor\u2014it bounces intact!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "angry"
+      },
+      "actions": {
+        "Alex": "throw_dvd"
+      },
+      "environment": "electronics_store",
+      "props": [
+        "dvd_throw"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "whoosh",
+      "music_mood": "climax",
+      "estimated_duration_sec": 5.83,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {},
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 9,
+      "beat": "LOOPHOLE",
+      "narration_text": "So he grabs a hammer and smashes it into tiny pieces!",
+      "visual_instruction": "Alex raises a heavy hammer high overhead and slams it down, shattering the cursed DVD into flying glowing shards!",
+      "characters": [
+        "Alex"
+      ],
+      "expressions": {
+        "Alex": "angry"
+      },
+      "actions": {
+        "Alex": "hammer_smash_act"
+      },
+      "environment": "electronics_store",
+      "props": [
+        "dvd_smash"
+      ],
+      "camera_hint": "low_angle_dramatic",
+      "sfx_hint": "impact_boom",
+      "music_mood": "climax",
+      "estimated_duration_sec": 3.06,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {},
+      "lighting_hint": "tense_dusk"
+    },
+    {
+      "line_number": 10,
+      "beat": "SAVE",
+      "narration_text": "Suddenly, every brainwashed person stops moving. Their eyes return to normal. People start remembering who they are.",
+      "visual_instruction": "In bright golden morning light, the glowing symbols fade out of Mom's and Neighbor's eyes as they wake up smiling!",
+      "characters": [
+        "Mom",
+        "Neighbor",
+        "Alex"
+      ],
+      "expressions": {
+        "Mom": "surprised",
+        "Neighbor": "happy",
+        "Alex": "happy"
+      },
+      "actions": {
+        "Mom": "react_happy",
+        "Neighbor": "wave",
+        "Alex": "react_happy"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "sparkle_chime",
+      "music_mood": "triumphant",
+      "estimated_duration_sec": 4.72,
+      "env_actions": [],
+      "body_states": {
+        "Mom": "eyes_restore",
+        "Neighbor": "eyes_restore"
+      },
+      "lighting_hint": "triumphant_dawn"
+    },
+    {
+      "line_number": 11,
+      "beat": "SAVE",
+      "narration_text": "His mother runs towards him and hugs him. Alex smiles, thinking he has saved everyone.",
+      "visual_instruction": "Mom runs joyfully up to Alex in warm sunlight and wraps him in a hug while Alex grins in relief.",
+      "characters": [
+        "Mom",
+        "Alex"
+      ],
+      "expressions": {
+        "Mom": "happy",
+        "Alex": "happy"
+      },
+      "actions": {
+        "Mom": "hug_embrace",
+        "Alex": "react_happy"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox"
+      ],
+      "camera_hint": "medium_action",
+      "sfx_hint": "soft_chime",
+      "music_mood": "warm",
+      "estimated_duration_sec": 4.17,
+      "env_actions": [],
+      "body_states": {},
+      "lighting_hint": "triumphant_dawn"
+    },
+    {
+      "line_number": 12,
+      "beat": "SAVE",
+      "narration_text": "But then\u2026 A little girl walks up to him holding another DVD.",
+      "visual_instruction": "Sudden shift to eerie dark twilight as a creepy little Girl approaches Alex holding a glowing purple DVD!",
+      "characters": [
+        "Girl",
+        "Alex"
+      ],
+      "expressions": {
+        "Girl": "smiling",
+        "Alex": "scared"
+      },
+      "actions": {
+        "Girl": "creepy_approach",
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_hint": "over_shoulder",
+      "sfx_hint": "suspense_riser",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 3.33,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    },
+    {
+      "line_number": 13,
+      "beat": "SAVE",
+      "narration_text": "She whispers: Why did you destroy the fake one?",
+      "visual_instruction": "Chilling close-up on the little Girl smiling eerily beside the glowing DVD before cutting to pure black!",
+      "characters": [
+        "Girl",
+        "Alex"
+      ],
+      "expressions": {
+        "Girl": "smiling",
+        "Alex": "scared"
+      },
+      "actions": {
+        "Girl": "whisper_lean",
+        "Alex": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_hint": "closeup_face",
+      "sfx_hint": "gasp_sting",
+      "music_mood": "dark_mystery",
+      "estimated_duration_sec": 2.5,
+      "env_actions": [
+        "light_flicker",
+        "cut_to_black"
+      ],
+      "body_states": {},
+      "lighting_hint": "dark_secret"
+    }
+  ],
+  "total_words": 207,
+  "estimated_duration_sec": 57.49,
+  "validation_report": {
+    "valid": true,
+    "beats_found": [
+      "RULE",
+      "NORMAL_LIFE",
+      "PERSONAL_STAKES",
+      "PRICE",
+      "DARK_SECRET",
+      "LOOPHOLE",
+      "SAVE"
+    ],
+    "missing_beats": [],
+    "matched_loophole_keywords": [
+      "dvd",
+      "brainwashed",
+      "fake",
+      "eyes"
+    ],
+    "total_words": 207,
+    "estimated_duration_sec": 57.49,
+    "issues": []
+  },
+  "approved": true
+}

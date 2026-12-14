@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "title": "How In This Town videos are made",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "audio": "audio/voiceover.mp3",
+    "music": "audio/music.mp3",
+    "musicVolume": 0.12,
+    "captions": true,
+    "maxBeatSec": 3.0
+  },
+  "style": {
+    "bg": "#0b0b12",
+    "text": "#ffffff",
+    "accent": "#ffd400",
+    "font": "Inter, 'Arial Black', system-ui, sans-serif"
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "startSec": 0,
+      "endSec": 1.54,
+      "triggerWord": "sentence",
+      "assetType": "image",
+      "asset": "images/hook-roblox-clip.png",
+      "assetNote": "Blocky Roblox-style character mid-story, bold and clear",
+      "animation": "punch-zoom",
+      "sfx": "sfx/hit.mp3",
+      "reason": "Hook: open on the promise; zoom lands on the first key noun"
+    },
+    {
+      "id": "b02",
+      "startSec": 1.54,
+      "endSec": 3.5,
+      "triggerWord": "roblox",
+      "assetType": "image",
+      "asset": "images/basic-roblox-clip.png",
+      "assetNote": "A plain, ordinary Roblox clip",
+      "animation": "slow-push",
+      "sfx": "sfx/swipe.mp3",
+      "reason": "Shows the 'basic clip' being talked about"
+    },
+    {
+      "id": "b03",
+      "startSec": 3.5,
+      "endSec": 5.1,
+      "triggerWord": "millions",
+      "assetType": "image",
+      "asset": "images/views-counter.png",
+      "assetNote": "Huge view counter",
+      "animation": "text-pop",
+      "caption": "MILLIONS OF VIEWS",
+      "sfx": "sfx/pop.mp3",
+      "reason": "Payoff number pops exactly when spoken"
+    },
+    {
+      "id": "b04",
+      "startSec": 5.1,
+      "endSec": 6.27,
+      "assetType": "none",
+      "animation": "hard-cut",
+      "sfx": "sfx/whoosh.mp3",
+      "reason": "New idea starts, so hard cut to a clean card"
+    },
+    {
+      "id": "b05",
+      "startSec": 6.27,
+      "endSec": 8.47,
+      "triggerWord": "town",
+      "assetType": "none",
+      "animation": "text-pop",
+      "caption": "IN THIS TOWN",
+      "sfx": "sfx/hit.mp3",
+      "reason": "The four words appear as they are spoken"
+    },
+    {
+      "id": "b06",
+      "startSec": 8.47,
+      "endSec": 10.86,
+      "triggerWord": "rule",
+      "assetType": "image",
+      "asset": "images/one-rule.png",
+      "assetNote": "Diagram: ONE RULE = one question in the viewer's head",
+      "animation": "punch-zoom",
+      "sfx": "sfx/hit.mp3",
+      "reason": "Narration names the key concept; emphasise it"
+    },
+    {
+      "id": "b07",
+      "startSec": 10.86,
+      "endSec": 13.2,
+      "triggerWord": "scroll",
+      "assetType": "video",
+      "asset": "video/scroll-thumb.mp4",
+      "assetNote": "Thumb scrolling a phone feed",
+      "animation": "slow-push",
+      "sfx": "sfx/swipe.mp3",
+      "reason": "Slow push builds tension about scrolling away"
+    },
+    {
+      "id": "b08",
+      "startSec": 13.2,
+      "endSec": 15.86,
+      "triggerWord": "except",
+      "assetType": "image",
+      "asset": "images/party-town.png",
+      "assetNote": "Whole blocky town partying, one character alone",
+      "animation": "shake",
+      "caption": "EXCEPT HIM",
+      "sfx": "sfx/impact.mp3",
+      "reason": "The twist word is the emotional hook; shake sells it"
+    },
+    {
+      "id": "b09",
+      "startSec": 15.86,
+      "endSec": 18.27,
+      "triggerWord": "why",
+      "assetType": "none",
+      "animation": "text-pop",
+      "caption": "WHY?",
+      "sfx": "sfx/pop.mp3",
+      "reason": "Open loop: the question itself is the visual"
+    },
+    {
+      "id": "b10",
+      "startSec": 18.27,
+      "endSec": 20.75,
+      "triggerWord": "twist",
+      "assetType": "image",
+      "asset": "images/story-twist.png",
+      "assetNote": "Diagram: setup, twist, question",
+      "animation": "punch-zoom",
+      "sfx": "sfx/hit.mp3",
+      "reason": "Key word twist gets the punch"
+    },
+    {
+      "id": "b11",
+      "startSec": 20.75,
+      "endSec": 23.25,
+      "triggerWord": "pays",
+      "assetType": "image",
+      "asset": "images/payoff.png",
+      "assetNote": "The payoff moment answering the open question",
+      "animation": "slow-push",
+      "sfx": "sfx/riser.mp3",
+      "reason": "Slow push toward the payoff line"
+    },
+    {
+      "id": "b12",
+      "startSec": 23.25,
+      "endSec": 24.47,
+      "triggerWord": "exactly",
+      "assetType": "none",
+      "animation": "text-pop",
+      "caption": "HOW IT'S MADE",
+      "sfx": "sfx/hit.mp3",
+      "reason": "Transition into the main breakdown"
+    },
+    {
+      "id": "b13",
+      "startSec": 24.47,
+      "endSec": 26.81,
+      "triggerWord": "made",
+      "assetType": "image",
+      "asset": "images/making-of.png",
+      "assetNote": "Behind-the-scenes of making the video",
+      "animation": "punch-zoom",
+      "sfx": "sfx/hit.mp3",
+      "reason": "Final key word lands the transition"
+    }
+  ]
+}

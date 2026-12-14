@@ -1,0 +1,59 @@
+{
+  "story_id": "gyatt_every_step",
+  "approved": true,
+  "idea": {
+    "idea_id": "gyatt_every_step",
+    "story_title": "In This Town, Every Step Makes Your GYATT BIGGER",
+    "town_name": "Strideville",
+    "strange_rule": "Every single step you take makes your gyatt bigger\u2014forever.",
+    "rule_exact_wording": "In this town, every step you take makes your gyatt bigger.",
+    "rule_explanation": "Walking anywhere triggers comical BOOM growth until you outgrow entire buildings.",
+    "consequences": "If you refuse to stop walking, it threatens the entire planet.",
+    "protagonist": "Alex, an energetic walker",
+    "affected_person": "Maya, a worried friend evacuating",
+    "antagonist": "Mayor, declaring national emergency",
+    "emotional_conflict": "Alex can't stop walking everywhere until he becomes bigger than a building.",
+    "hidden_secret": "Stopping completely ends the growth before critical mass.",
+    "clever_loophole": "HORROR_TWIST: Alex never stops walking and destroys the Earth with one cosmic BRRRRRRT.",
+    "ending": "Alex whispers to the camera, unleashes BRRRRRRRRRRRRRRRRRT, and the entire Earth explodes. THE END.",
+    "opening_narration_hook": "In this town, every step you take makes your gyatt bigger. And Alex was about to make the biggest mistake of his life.",
+    "loophole_keywords": [
+      "step",
+      "gyatt",
+      "bigger",
+      "stop",
+      "earth"
+    ],
+    "environments": [
+      "residential_street",
+      "house",
+      "school",
+      "park",
+      "town_hall",
+      "news_studio",
+      "secret_room"
+    ],
+    "props": [
+      "rule_sign",
+      "bed",
+      "mountain_trail",
+      "emergency_alert_sign",
+      "news_tv_breaking",
+      "earth_planet_boom",
+      "the_end_skull_card"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 10,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 70,
+      "average_score": 10.0
+    },
+    "rank": 1,
+    "recommended": true
+  }
+}

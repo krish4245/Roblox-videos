@@ -1,0 +1,18 @@
+[project]
+name = "longform-yt-studio"
+version = "0.1.0"
+description = "16:9 (1920x1080) 4+ minute AI YouTube Explainer & Short-Movie Studio (Remotion + Blender 5.3 + FFmpeg)"
+requires-python = ">=3.11"
+dependencies = [
+    "PyYAML>=6.0",
+    "Pillow>=10.0",
+    "edge-tts>=6.1",
+    "pyttsx3>=2.90",
+    "python-dotenv>=1.0",
+    "requests>=2.31",
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,16 @@
+{
+  "asset_id": "fridge_raid",
+  "category": "prop",
+  "style": "roblox_blocky",
+  "blend_path": null,
+  "json_path": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\Roblox-Story-Studio\\assets\\props\\fridge_raid.json",
+  "dimensions_m": [
+    1.2,
+    1.2,
+    1.2
+  ],
+  "tags": [
+    "story_specific",
+    "invisible_power_p1"
+  ]
+}

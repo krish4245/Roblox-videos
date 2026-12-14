@@ -1,0 +1,62 @@
+{
+  "character_id": "neighbor",
+  "name": "Neighbor",
+  "role": "citizen",
+  "age_appearance": "adult",
+  "proportions": {
+    "height_scale": 1.0,
+    "torso_width": 1.0,
+    "limb_thickness": 1.0,
+    "head_scale": 1.0
+  },
+  "skin_tone": [
+    0.95,
+    0.78,
+    0.62
+  ],
+  "eye_color": [
+    0.1,
+    0.28,
+    0.56
+  ],
+  "eye_scale": 1.05,
+  "freckles": true,
+  "hair": {
+    "style": "spiky",
+    "color": [
+      0.14,
+      0.09,
+      0.05
+    ]
+  },
+  "clothing": {
+    "shirt_color": [
+      0.98,
+      0.76,
+      0.18
+    ],
+    "shirt_pattern": "star_badge",
+    "accent_color": [
+      0.98,
+      0.8,
+      0.16
+    ],
+    "pants_color": [
+      0.14,
+      0.18,
+      0.28
+    ],
+    "shoes_color": [
+      0.12,
+      0.12,
+      0.14
+    ]
+  },
+  "accessories": [
+    "backpack"
+  ],
+  "default_expression": "smiling",
+  "voice_profile": "energetic_story",
+  "blend_asset_path": null,
+  "face_sheet_path": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\Roblox-Story-Studio\\assets\\textures\\faces\\neighbor_faces.png"
+}

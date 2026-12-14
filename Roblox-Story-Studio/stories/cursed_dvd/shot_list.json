@@ -1,0 +1,1326 @@
+{
+  "story_id": "cursed_dvd",
+  "story_title": "In This Town, A Mysterious DVD Brainwashes Everyone",
+  "total_shots": 36,
+  "total_duration_sec": 62.23,
+  "shots": [
+    {
+      "shot_number": 1,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In this town, a mysterious DVD brainwashes",
+      "visual_description": "Vibrant town street as Alex stares at a floating spinning Cursed DVD beside the rule sign while a brainwashed Neighbor marches past.",
+      "characters": [
+        "Alex",
+        "Neighbor"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Neighbor": "confused"
+      },
+      "character_actions": {
+        "Alex": "point",
+        "Neighbor": "zombie_march"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd",
+        "rule_sign"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "suspense",
+      "duration_sec": 1.983,
+      "start_time_sec": 0.0,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {
+        "Neighbor": "brainwashed"
+      }
+    },
+    {
+      "shot_number": 2,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "anyone who watches it. And once you",
+      "visual_description": "Vibrant town street as Alex stares at a floating spinning Cursed DVD beside the rule sign while a brainwashed Neighbor marches past. (Focus on action & reaction)",
+      "characters": [
+        "Alex",
+        "Neighbor"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Neighbor": "confused"
+      },
+      "character_actions": {
+        "Alex": "point",
+        "Neighbor": "zombie_march"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd",
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.983,
+      "start_time_sec": 1.98,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {
+        "Neighbor": "brainwashed"
+      }
+    },
+    {
+      "shot_number": 3,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "are brainwashed, there is no going back.",
+      "visual_description": "Vibrant town street as Alex stares at a floating spinning Cursed DVD beside the rule sign while a brainwashed Neighbor marches past. (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex",
+        "Neighbor"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Neighbor": "confused"
+      },
+      "character_actions": {
+        "Alex": "point",
+        "Neighbor": "zombie_march"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd",
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.983,
+      "start_time_sec": 3.97,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {
+        "Neighbor": "brainwashed"
+      }
+    },
+    {
+      "shot_number": 4,
+      "line_number": 2,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "One morning, Alex finds a",
+      "visual_description": "Inside Alex's living room, the hinged door opens as Alex inserts the glowing DVD into the retro TV.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "insert_dvd"
+      },
+      "environment": "house",
+      "props": [
+        "retro_tv",
+        "cursed_dvd"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_right",
+      "lighting": "warm_interior",
+      "sound_effects": [
+        "creak_door"
+      ],
+      "music_mood": "quirky",
+      "duration_sec": 1.734,
+      "start_time_sec": 5.95,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 5,
+      "line_number": 2,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "strange DVD outside his house.",
+      "visual_description": "Inside Alex's living room, the hinged door opens as Alex inserts the glowing DVD into the retro TV. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "insert_dvd"
+      },
+      "environment": "house",
+      "props": [
+        "retro_tv",
+        "cursed_dvd"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "quirky",
+      "duration_sec": 1.734,
+      "start_time_sec": 7.68,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 6,
+      "line_number": 2,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Curious, he plays it on his TV.",
+      "visual_description": "Inside Alex's living room, the hinged door opens as Alex inserts the glowing DVD into the retro TV. (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "insert_dvd"
+      },
+      "environment": "house",
+      "props": [
+        "retro_tv",
+        "cursed_dvd"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "quirky",
+      "duration_sec": 1.734,
+      "start_time_sec": 9.42,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 7,
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "Suddenly, strange symbols",
+      "visual_description": "Hypnotic glowing magenta and cyan symbols spin rapidly across the TV screen as the room lights flicker!",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Alex": "react_shock"
+      },
+      "environment": "house",
+      "props": [
+        "hypno_tv"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "dolly_in",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "gasp_sting"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.181,
+      "start_time_sec": 11.15,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 8,
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "flash across the screen.",
+      "visual_description": "Hypnotic glowing magenta and cyan symbols spin rapidly across the TV screen as the room lights flicker! (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Alex": "react_shock"
+      },
+      "environment": "house",
+      "props": [
+        "hypno_tv"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "handheld_tense",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.181,
+      "start_time_sec": 12.33,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 9,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "The next day, Alex notices everyone in town",
+      "visual_description": "On the town street, Mom and Neighbor march stiffly with glowing symbol eyes as Alex backs away in shock.",
+      "characters": [
+        "Alex",
+        "Mom",
+        "Neighbor"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Mom": "confused",
+        "Neighbor": "confused"
+      },
+      "character_actions": {
+        "Alex": "panic_look",
+        "Mom": "zombie_march",
+        "Neighbor": "zombie_march"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "snap_zoom",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "crowd_murmur"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 2.847,
+      "start_time_sec": 13.51,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {
+        "Mom": "brainwashed",
+        "Neighbor": "brainwashed"
+      }
+    },
+    {
+      "shot_number": 10,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "acting weird. His parents, friends, and neighbors are",
+      "visual_description": "On the town street, Mom and Neighbor march stiffly with glowing symbol eyes as Alex backs away in shock. (Focus on action & reaction)",
+      "characters": [
+        "Alex",
+        "Mom",
+        "Neighbor"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Mom": "confused",
+        "Neighbor": "confused"
+      },
+      "character_actions": {
+        "Alex": "panic_look",
+        "Mom": "zombie_march",
+        "Neighbor": "zombie_march"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 2.847,
+      "start_time_sec": 16.36,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {
+        "Mom": "brainwashed",
+        "Neighbor": "brainwashed"
+      }
+    },
+    {
+      "shot_number": 11,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "walking around with blank faces, repeating: THE DVD IS EVERYTHING.",
+      "visual_description": "On the town street, Mom and Neighbor march stiffly with glowing symbol eyes as Alex backs away in shock. (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex",
+        "Mom",
+        "Neighbor"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Mom": "confused",
+        "Neighbor": "confused"
+      },
+      "character_actions": {
+        "Alex": "panic_look",
+        "Mom": "zombie_march",
+        "Neighbor": "zombie_march"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 2.847,
+      "start_time_sec": 19.21,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {
+        "Mom": "brainwashed",
+        "Neighbor": "brainwashed"
+      }
+    },
+    {
+      "shot_number": 12,
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Alex discovers that the DVD has",
+      "visual_description": "Inside the house, Alex rushes to switch off the TV\u2014the screen snaps black, yet brainwashed Neighbor remains entranced!",
+      "characters": [
+        "Alex",
+        "Neighbor"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Neighbor": "confused"
+      },
+      "character_actions": {
+        "Alex": "tv_switch_off",
+        "Neighbor": "zombie_march"
+      },
+      "environment": "house",
+      "props": [
+        "tv_off"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_left",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "heavy_lock"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 2.102,
+      "start_time_sec": 22.05,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Neighbor": "brainwashed"
+      }
+    },
+    {
+      "shot_number": 13,
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "brainwashed the entire town. He tries",
+      "visual_description": "Inside the house, Alex rushes to switch off the TV\u2014the screen snaps black, yet brainwashed Neighbor remains entranced! (Focus on action & reaction)",
+      "characters": [
+        "Alex",
+        "Neighbor"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Neighbor": "confused"
+      },
+      "character_actions": {
+        "Alex": "tv_switch_off",
+        "Neighbor": "zombie_march"
+      },
+      "environment": "house",
+      "props": [
+        "tv_off"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 2.102,
+      "start_time_sec": 24.16,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Neighbor": "brainwashed"
+      }
+    },
+    {
+      "shot_number": 14,
+      "line_number": 5,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "switching off the TV, but nothing changes.",
+      "visual_description": "Inside the house, Alex rushes to switch off the TV\u2014the screen snaps black, yet brainwashed Neighbor remains entranced! (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex",
+        "Neighbor"
+      ],
+      "character_expressions": {
+        "Alex": "scared",
+        "Neighbor": "confused"
+      },
+      "character_actions": {
+        "Alex": "tv_switch_off",
+        "Neighbor": "zombie_march"
+      },
+      "environment": "house",
+      "props": [
+        "tv_off"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 2.102,
+      "start_time_sec": 26.26,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Neighbor": "brainwashed"
+      }
+    },
+    {
+      "shot_number": 15,
+      "line_number": 6,
+      "beat": "PRICE",
+      "narration_text": "Then he notices something strange\u2026",
+      "visual_description": "Chilling close-up on Mom's face revealing the spinning glowing hypnotic symbols inside both eyes.",
+      "characters": [
+        "Mom",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Mom": "confused",
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Mom": "zombie_march",
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "whip_tilt",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "heartbeat"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.695,
+      "start_time_sec": 28.36,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Mom": "brainwashed"
+      }
+    },
+    {
+      "shot_number": 16,
+      "line_number": 6,
+      "beat": "PRICE",
+      "narration_text": "Everyone who watched the DVD",
+      "visual_description": "Chilling close-up on Mom's face revealing the spinning glowing hypnotic symbols inside both eyes. (Focus on action & reaction)",
+      "characters": [
+        "Mom",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Mom": "confused",
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Mom": "zombie_march",
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "dolly_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.695,
+      "start_time_sec": 30.06,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Mom": "brainwashed"
+      }
+    },
+    {
+      "shot_number": 17,
+      "line_number": 6,
+      "beat": "PRICE",
+      "narration_text": "has a tiny symbol in their eyes.",
+      "visual_description": "Chilling close-up on Mom's face revealing the spinning glowing hypnotic symbols inside both eyes. (Cutaway to key prop & environment)",
+      "characters": [
+        "Mom",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Mom": "confused",
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Mom": "zombie_march",
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.695,
+      "start_time_sec": 31.75,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {
+        "Mom": "brainwashed"
+      }
+    },
+    {
+      "shot_number": 18,
+      "line_number": 7,
+      "beat": "DARK_SECRET",
+      "narration_text": "Alex remembers something from the",
+      "visual_description": "Alex stares at the flashing TV clue and realizes how to break the spell!",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "point"
+      },
+      "environment": "house",
+      "props": [
+        "hypno_tv",
+        "cursed_dvd"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "snap_zoom",
+      "lighting": "warm_interior",
+      "sound_effects": [
+        "lightbulb_ding"
+      ],
+      "music_mood": "clever",
+      "duration_sec": 1.668,
+      "start_time_sec": 33.45,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 19,
+      "line_number": 7,
+      "beat": "DARK_SECRET",
+      "narration_text": "DVD. The brainwashing only works",
+      "visual_description": "Alex stares at the flashing TV clue and realizes how to break the spell! (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "point"
+      },
+      "environment": "house",
+      "props": [
+        "hypno_tv",
+        "cursed_dvd"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "clever",
+      "duration_sec": 1.668,
+      "start_time_sec": 35.11,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 20,
+      "line_number": 7,
+      "beat": "DARK_SECRET",
+      "narration_text": "while the DVD remains intact!",
+      "visual_description": "Alex stares at the flashing TV clue and realizes how to break the spell! (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "point"
+      },
+      "environment": "house",
+      "props": [
+        "hypno_tv",
+        "cursed_dvd"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "clever",
+      "duration_sec": 1.668,
+      "start_time_sec": 36.78,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 21,
+      "line_number": 8,
+      "beat": "LOOPHOLE",
+      "narration_text": "He rushes to the town electronics store,",
+      "visual_description": "Inside the neon electronics store, the door bursts open as Alex hurls the glowing DVD onto the floor\u2014it bounces intact!",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "angry"
+      },
+      "character_actions": {
+        "Alex": "throw_dvd"
+      },
+      "environment": "electronics_store",
+      "props": [
+        "dvd_throw"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_left",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "whoosh"
+      ],
+      "music_mood": "climax",
+      "duration_sec": 1.837,
+      "start_time_sec": 38.45,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 22,
+      "line_number": 8,
+      "beat": "LOOPHOLE",
+      "narration_text": "grabs the DVD, and throws it onto",
+      "visual_description": "Inside the neon electronics store, the door bursts open as Alex hurls the glowing DVD onto the floor\u2014it bounces intact! (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "angry"
+      },
+      "character_actions": {
+        "Alex": "throw_dvd"
+      },
+      "environment": "electronics_store",
+      "props": [
+        "dvd_throw"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "climax",
+      "duration_sec": 1.837,
+      "start_time_sec": 40.29,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 23,
+      "line_number": 8,
+      "beat": "LOOPHOLE",
+      "narration_text": "the ground. But it does not break.",
+      "visual_description": "Inside the neon electronics store, the door bursts open as Alex hurls the glowing DVD onto the floor\u2014it bounces intact! (Cutaway to key prop & environment)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "angry"
+      },
+      "character_actions": {
+        "Alex": "throw_dvd"
+      },
+      "environment": "electronics_store",
+      "props": [
+        "dvd_throw"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "climax",
+      "duration_sec": 1.837,
+      "start_time_sec": 42.12,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "door_open"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 24,
+      "line_number": 9,
+      "beat": "LOOPHOLE",
+      "narration_text": "So he grabs a hammer",
+      "visual_description": "Alex raises a heavy hammer high overhead and slams it down, shattering the cursed DVD into flying glowing shards!",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "angry"
+      },
+      "character_actions": {
+        "Alex": "hammer_smash_act"
+      },
+      "environment": "electronics_store",
+      "props": [
+        "dvd_smash"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "whip_tilt",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "climax",
+      "duration_sec": 1.281,
+      "start_time_sec": 43.96,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 25,
+      "line_number": 9,
+      "beat": "LOOPHOLE",
+      "narration_text": "and smashes it into tiny pieces!",
+      "visual_description": "Alex raises a heavy hammer high overhead and slams it down, shattering the cursed DVD into flying glowing shards! (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "angry"
+      },
+      "character_actions": {
+        "Alex": "hammer_smash_act"
+      },
+      "environment": "electronics_store",
+      "props": [
+        "dvd_smash"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "climax",
+      "duration_sec": 1.281,
+      "start_time_sec": 45.24,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 26,
+      "line_number": 10,
+      "beat": "SAVE",
+      "narration_text": "Suddenly, every brainwashed person stops",
+      "visual_description": "In bright golden morning light, the glowing symbols fade out of Mom's and Neighbor's eyes as they wake up smiling!",
+      "characters": [
+        "Mom",
+        "Neighbor",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Mom": "surprised",
+        "Neighbor": "happy",
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Mom": "react_happy",
+        "Neighbor": "wave",
+        "Alex": "react_happy"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "handheld_tense",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "sparkle_chime"
+      ],
+      "music_mood": "triumphant",
+      "duration_sec": 2.025,
+      "start_time_sec": 46.52,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {
+        "Mom": "eyes_restore",
+        "Neighbor": "eyes_restore"
+      }
+    },
+    {
+      "shot_number": 27,
+      "line_number": 10,
+      "beat": "SAVE",
+      "narration_text": "moving. Their eyes return to",
+      "visual_description": "In bright golden morning light, the glowing symbols fade out of Mom's and Neighbor's eyes as they wake up smiling! (Focus on action & reaction)",
+      "characters": [
+        "Mom",
+        "Neighbor",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Mom": "surprised",
+        "Neighbor": "happy",
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Mom": "react_happy",
+        "Neighbor": "wave",
+        "Alex": "react_happy"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 2.025,
+      "start_time_sec": 48.55,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {
+        "Mom": "eyes_restore",
+        "Neighbor": "eyes_restore"
+      }
+    },
+    {
+      "shot_number": 28,
+      "line_number": 10,
+      "beat": "SAVE",
+      "narration_text": "normal. People start remembering who they are.",
+      "visual_description": "In bright golden morning light, the glowing symbols fade out of Mom's and Neighbor's eyes as they wake up smiling! (Cutaway to key prop & environment)",
+      "characters": [
+        "Mom",
+        "Neighbor",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Mom": "surprised",
+        "Neighbor": "happy",
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Mom": "react_happy",
+        "Neighbor": "wave",
+        "Alex": "react_happy"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "triumphant",
+      "duration_sec": 2.025,
+      "start_time_sec": 50.57,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {
+        "Mom": "eyes_restore",
+        "Neighbor": "eyes_restore"
+      }
+    },
+    {
+      "shot_number": 29,
+      "line_number": 11,
+      "beat": "SAVE",
+      "narration_text": "His mother runs towards him",
+      "visual_description": "Mom runs joyfully up to Alex in warm sunlight and wraps him in a hug while Alex grins in relief.",
+      "characters": [
+        "Mom",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Mom": "happy",
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Mom": "hug_embrace",
+        "Alex": "react_happy"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "pan_across",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [
+        "soft_chime"
+      ],
+      "music_mood": "warm",
+      "duration_sec": 1.394,
+      "start_time_sec": 52.6,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 30,
+      "line_number": 11,
+      "beat": "SAVE",
+      "narration_text": "and hugs him. Alex smiles,",
+      "visual_description": "Mom runs joyfully up to Alex in warm sunlight and wraps him in a hug while Alex grins in relief. (Focus on action & reaction)",
+      "characters": [
+        "Mom",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Mom": "happy",
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Mom": "hug_embrace",
+        "Alex": "react_happy"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "warm",
+      "duration_sec": 1.394,
+      "start_time_sec": 53.99,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 31,
+      "line_number": 11,
+      "beat": "SAVE",
+      "narration_text": "thinking he has saved everyone.",
+      "visual_description": "Mom runs joyfully up to Alex in warm sunlight and wraps him in a hug while Alex grins in relief. (Cutaway to key prop & environment)",
+      "characters": [
+        "Mom",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Mom": "happy",
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Mom": "hug_embrace",
+        "Alex": "react_happy"
+      },
+      "environment": "residential_street",
+      "props": [
+        "mailbox"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "triumphant_dawn",
+      "sound_effects": [],
+      "music_mood": "warm",
+      "duration_sec": 1.394,
+      "start_time_sec": 55.39,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [],
+      "body_states": {}
+    },
+    {
+      "shot_number": 32,
+      "line_number": 12,
+      "beat": "SAVE",
+      "narration_text": "But then\u2026 A little",
+      "visual_description": "Sudden shift to eerie dark twilight as a creepy little Girl approaches Alex holding a glowing purple DVD!",
+      "characters": [
+        "Girl",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Girl": "smiling",
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Girl": "creepy_approach",
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_angle": "over_shoulder",
+      "camera_movement": "pull_back",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "suspense_riser"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.079,
+      "start_time_sec": 56.78,
+      "sub_shot_index": 1,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 33,
+      "line_number": 12,
+      "beat": "SAVE",
+      "narration_text": "girl walks up to",
+      "visual_description": "Sudden shift to eerie dark twilight as a creepy little Girl approaches Alex holding a glowing purple DVD! (Focus on action & reaction)",
+      "characters": [
+        "Girl",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Girl": "smiling",
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Girl": "creepy_approach",
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.079,
+      "start_time_sec": 57.86,
+      "sub_shot_index": 2,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 34,
+      "line_number": 12,
+      "beat": "SAVE",
+      "narration_text": "him holding another DVD.",
+      "visual_description": "Sudden shift to eerie dark twilight as a creepy little Girl approaches Alex holding a glowing purple DVD! (Cutaway to key prop & environment)",
+      "characters": [
+        "Girl",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Girl": "smiling",
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Girl": "creepy_approach",
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_angle": "top_down_clue",
+      "camera_movement": "pan_follow",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.079,
+      "start_time_sec": 58.94,
+      "sub_shot_index": 3,
+      "sub_shot_total": 3,
+      "env_actions": [
+        "light_flicker"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 35,
+      "line_number": 13,
+      "beat": "SAVE",
+      "narration_text": "She whispers: Why did",
+      "visual_description": "Chilling close-up on the little Girl smiling eerily beside the glowing DVD before cutting to pure black!",
+      "characters": [
+        "Girl",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Girl": "smiling",
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Girl": "whisper_lean",
+        "Alex": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "handheld_tense",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "gasp_sting"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.105,
+      "start_time_sec": 60.02,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "light_flicker",
+        "cut_to_black"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 36,
+      "line_number": 13,
+      "beat": "SAVE",
+      "narration_text": "you destroy the fake one?",
+      "visual_description": "Chilling close-up on the little Girl smiling eerily beside the glowing DVD before cutting to pure black! (Focus on action & reaction)",
+      "characters": [
+        "Girl",
+        "Alex"
+      ],
+      "character_expressions": {
+        "Girl": "smiling",
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Girl": "whisper_lean",
+        "Alex": "stand"
+      },
+      "environment": "residential_street",
+      "props": [
+        "cursed_dvd"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "dolly_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.105,
+      "start_time_sec": 61.12,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "light_flicker",
+        "cut_to_black"
+      ],
+      "body_states": {}
+    }
+  ]
+}

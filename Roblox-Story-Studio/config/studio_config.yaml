@@ -1,0 +1,63 @@
+studio:
+  name: "Roblox Story Studio"
+  version: "1.0.0"
+  default_fps: 60
+  target_duration_min_sec: 120
+  target_duration_max_sec: 180
+
+hardware:
+  target_gpu: "NVIDIA GeForce RTX 3050 Laptop GPU"
+  vram_mb: 4096
+  system_ram_gb: 16
+  cpu_cores: 6
+  cpu_threads: 12
+  min_free_disk_gb: 5.0
+  recommended_free_disk_gb: 15.0
+
+blender:
+  executable: "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe"
+  preferred_engine: "BLENDER_EEVEE"
+  fallback_engines:
+    - "BLENDER_EEVEE_NEXT"
+    - "BLENDER_WORKBENCH"
+  eevee_samples_preview: 6
+  eevee_samples_final: 14
+  max_texture_size: 1024
+  use_scene_by_scene_render: true
+  resumable_rendering: true
+  factory_startup: true
+
+video:
+  aspect_ratio: "9:16"
+  preview:
+    width: 480
+    height: 854
+    fps: 24
+    crf: 26
+    preset: "veryfast"
+  final:
+    width: 1080
+    height: 1920
+    fps: 30
+    video_codec: "libx264"
+    pixel_format: "yuv420p"
+    crf: 19
+    preset: "medium"
+    audio_codec: "aac"
+    audio_bitrate: "192k"
+
+shots:
+  min_shots: 60
+  max_shots: 90
+  default_shot_duration_sec: 2.0
+  min_shot_duration_sec: 1.2
+  max_shot_duration_sec: 4.0
+  storyboard_columns: 5
+  storyboard_thumb_width: 240
+  storyboard_thumb_height: 427
+
+paths:
+  assets_dir: "assets"
+  stories_dir: "stories"
+  output_dir: "output"
+  blender_dir: "blender"

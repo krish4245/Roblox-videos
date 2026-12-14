@@ -1,0 +1,1039 @@
+{
+  "story_id": "gyatt_every_step",
+  "story_title": "In This Town, Every Step Makes Your GYATT BIGGER",
+  "total_shots": 30,
+  "total_duration_sec": 50.18,
+  "shots": [
+    {
+      "shot_number": 1,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "In this town, every step",
+      "visual_description": "Player-camera low-angle opening on Alex pointing at the Strideville rule billboard.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "suspense",
+      "duration_sec": 1.437,
+      "start_time_sec": 0.0,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_1"
+      }
+    },
+    {
+      "shot_number": 2,
+      "line_number": 1,
+      "beat": "RULE",
+      "narration_text": "you take makes your gyatt bigger.",
+      "visual_description": "Player-camera low-angle opening on Alex pointing at the Strideville rule billboard. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "point"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.437,
+      "start_time_sec": 1.44,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_1"
+      }
+    },
+    {
+      "shot_number": 3,
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "And Alex was about to make",
+      "visual_description": "Alex struts confidently down sunny street completely ignoring the warning.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Alex": "confident_strut"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "slow_push_in",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "whoosh_transition"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.293,
+      "start_time_sec": 2.87,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_1"
+      }
+    },
+    {
+      "shot_number": 4,
+      "line_number": 2,
+      "beat": "RULE",
+      "narration_text": "the biggest mistake of his life.",
+      "visual_description": "Alex struts confidently down sunny street completely ignoring the warning. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Alex": "confident_strut"
+      },
+      "environment": "residential_street",
+      "props": [
+        "rule_sign"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.293,
+      "start_time_sec": 4.17,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_1"
+      }
+    },
+    {
+      "shot_number": 5,
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "One morning, Alex",
+      "visual_description": "Sunny bedroom morning as Alex sits up and steps out onto the floor.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Alex": "get_out_of_bed"
+      },
+      "environment": "house",
+      "props": [
+        "bed"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "pan_across",
+      "lighting": "warm_interior",
+      "sound_effects": [
+        "floor_creak"
+      ],
+      "music_mood": "playful",
+      "duration_sec": 0.875,
+      "start_time_sec": 5.46,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "bed_scene"
+      ],
+      "body_states": {
+        "Alex": "normal"
+      }
+    },
+    {
+      "shot_number": 6,
+      "line_number": 3,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "gets out of bed.",
+      "visual_description": "Sunny bedroom morning as Alex sits up and steps out onto the floor. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "smiling"
+      },
+      "character_actions": {
+        "Alex": "get_out_of_bed"
+      },
+      "environment": "house",
+      "props": [
+        "bed"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "warm_interior",
+      "sound_effects": [],
+      "music_mood": "playful",
+      "duration_sec": 0.875,
+      "start_time_sec": 6.33,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "bed_scene"
+      ],
+      "body_states": {
+        "Alex": "normal"
+      }
+    },
+    {
+      "shot_number": 7,
+      "line_number": 4,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "BOOM! His gyatt gets bigger.",
+      "visual_description": "Alex takes one deliberate step forward\u2014sudden comedic scale pop with camera punch!",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "step_boom"
+      },
+      "environment": "house",
+      "props": [],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "pan_across",
+      "lighting": "warm_interior",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "playful",
+      "duration_sec": 1.672,
+      "start_time_sec": 7.21,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "screen_shake"
+      ],
+      "body_states": {
+        "Alex": "gyatt_1"
+      }
+    },
+    {
+      "shot_number": 8,
+      "line_number": 5,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "He takes another step.",
+      "visual_description": "Curious Alex looks down and takes a second test step across the bedroom floor.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "confused"
+      },
+      "character_actions": {
+        "Alex": "walk"
+      },
+      "environment": "house",
+      "props": [],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_left",
+      "lighting": "warm_interior",
+      "sound_effects": [
+        "footsteps_heavy"
+      ],
+      "music_mood": "playful",
+      "duration_sec": 1.071,
+      "start_time_sec": 8.88,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [],
+      "body_states": {
+        "Alex": "gyatt_1"
+      }
+    },
+    {
+      "shot_number": 9,
+      "line_number": 6,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "BOOM! It gets even BIGGER.",
+      "visual_description": "Second stomp lands\u2014his rear inflates double size with bouncy spring impact.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "step_boom"
+      },
+      "environment": "house",
+      "props": [],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "pan_across",
+      "lighting": "warm_interior",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "playful",
+      "duration_sec": 1.698,
+      "start_time_sec": 9.95,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "screen_shake"
+      ],
+      "body_states": {
+        "Alex": "gyatt_2"
+      }
+    },
+    {
+      "shot_number": 10,
+      "line_number": 7,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "He realizes that every step makes",
+      "visual_description": "Grinning Alex happily marches out along Strideville sidewalk growing step by step.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Alex": "walk"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_left",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "comedy_pop"
+      ],
+      "music_mood": "playful",
+      "duration_sec": 1.711,
+      "start_time_sec": 11.65,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_2"
+      }
+    },
+    {
+      "shot_number": 11,
+      "line_number": 7,
+      "beat": "NORMAL_LIFE",
+      "narration_text": "it grow, so he starts walking everywhere.",
+      "visual_description": "Grinning Alex happily marches out along Strideville sidewalk growing step by step. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Alex": "walk"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "playful",
+      "duration_sec": 1.711,
+      "start_time_sec": 13.36,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_2"
+      }
+    },
+    {
+      "shot_number": 12,
+      "line_number": 8,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "He walks to school, runs around",
+      "visual_description": "Dynamic park-and-mountain wide arc as Alex sprints joyfully with huge comical bounce.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Alex": "run"
+      },
+      "environment": "park",
+      "props": [
+        "mountain_trail"
+      ],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "handheld_tense",
+      "lighting": "sunny_day",
+      "sound_effects": [
+        "whoosh_transition"
+      ],
+      "music_mood": "playful",
+      "duration_sec": 1.502,
+      "start_time_sec": 15.07,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_3"
+      }
+    },
+    {
+      "shot_number": 13,
+      "line_number": 8,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "the park and even climbs a mountain.",
+      "visual_description": "Dynamic park-and-mountain wide arc as Alex sprints joyfully with huge comical bounce. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "happy"
+      },
+      "character_actions": {
+        "Alex": "run"
+      },
+      "environment": "park",
+      "props": [
+        "mountain_trail"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "sunny_day",
+      "sound_effects": [],
+      "music_mood": "playful",
+      "duration_sec": 1.502,
+      "start_time_sec": 16.57,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_3"
+      }
+    },
+    {
+      "shot_number": 14,
+      "line_number": 9,
+      "beat": "PERSONAL_STAKES",
+      "narration_text": "Within hours, his gyatt becomes so massive that he can't fit through buildings anymore.",
+      "visual_description": "Alex tries squeezing into the school doorway and comical boing-rebounds backward.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Alex": "door_stuck_bounce"
+      },
+      "environment": "school",
+      "props": [],
+      "camera_angle": "medium_action",
+      "camera_movement": "handheld_tense",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "funny_boing"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 3.84,
+      "start_time_sec": 18.08,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "hero_clear_front",
+        "screen_shake"
+      ],
+      "body_states": {
+        "Alex": "gyatt_stuck"
+      }
+    },
+    {
+      "shot_number": 15,
+      "line_number": 10,
+      "beat": "PRICE",
+      "narration_text": "The government declares a national emergency",
+      "visual_description": "Mayor shouts into microphone beneath flashing red STOP WALKING emergency sign.",
+      "characters": [
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Mayor": "angry"
+      },
+      "character_actions": {
+        "Mayor": "talk"
+      },
+      "environment": "town_hall",
+      "props": [
+        "emergency_alert_sign",
+        "microphone"
+      ],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "crash_zoom",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "alarm_beep"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.894,
+      "start_time_sec": 21.92,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 16,
+      "line_number": 10,
+      "beat": "PRICE",
+      "narration_text": "and begs everyone to STOP WALKING.",
+      "visual_description": "Mayor shouts into microphone beneath flashing red STOP WALKING emergency sign. (Focus on action & reaction)",
+      "characters": [
+        "Mayor"
+      ],
+      "character_expressions": {
+        "Mayor": "angry"
+      },
+      "character_actions": {
+        "Mayor": "talk"
+      },
+      "environment": "town_hall",
+      "props": [
+        "emergency_alert_sign",
+        "microphone"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.894,
+      "start_time_sec": 23.81,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 17,
+      "line_number": 11,
+      "beat": "DARK_SECRET",
+      "narration_text": "But Alex can't stop.",
+      "visual_description": "Tense closeup on panicked Alex still compulsively marching down dusk street.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Alex": "run"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "dolly_zoom",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "heartbeat"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.28,
+      "start_time_sec": 25.7,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_stuck"
+      }
+    },
+    {
+      "shot_number": 18,
+      "line_number": 12,
+      "beat": "DARK_SECRET",
+      "narration_text": "His gyatt is now",
+      "visual_description": "Medium-low reveal of Alex towering wider than the neighborhood houses behind him.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Alex": "stand"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_right",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "impact_boom"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.137,
+      "start_time_sec": 26.98,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_building"
+      }
+    },
+    {
+      "shot_number": 19,
+      "line_number": 12,
+      "beat": "DARK_SECRET",
+      "narration_text": "bigger than an entire building.",
+      "visual_description": "Medium-low reveal of Alex towering wider than the neighborhood houses behind him. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Alex": "stand"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.137,
+      "start_time_sec": 28.12,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_building"
+      }
+    },
+    {
+      "shot_number": 20,
+      "line_number": 13,
+      "beat": "DARK_SECRET",
+      "narration_text": "Scientists discover that it's growing so",
+      "visual_description": "News broadcast desk warns of planetary destruction as alarms flash in studio.",
+      "characters": [
+        "Scientist"
+      ],
+      "character_expressions": {
+        "Scientist": "scared"
+      },
+      "character_actions": {
+        "Scientist": "react_shock"
+      },
+      "environment": "news_studio",
+      "props": [
+        "news_tv_breaking"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "orbit_right",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "alarm_beep"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.829,
+      "start_time_sec": 29.26,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "news_desk"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 21,
+      "line_number": 13,
+      "beat": "DARK_SECRET",
+      "narration_text": "fast that it could destroy the planet.",
+      "visual_description": "News broadcast desk warns of planetary destruction as alarms flash in studio. (Focus on action & reaction)",
+      "characters": [
+        "Scientist"
+      ],
+      "character_expressions": {
+        "Scientist": "scared"
+      },
+      "character_actions": {
+        "Scientist": "react_shock"
+      },
+      "environment": "news_studio",
+      "props": [
+        "news_tv_breaking"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "dark_mystery",
+      "duration_sec": 1.829,
+      "start_time_sec": 31.09,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "news_desk"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 22,
+      "line_number": 14,
+      "beat": "DARK_SECRET",
+      "narration_text": "Everyone starts evacuating.",
+      "visual_description": "Maya and background citizens sprint across Strideville street in frantic evacuation.",
+      "characters": [
+        "Maya"
+      ],
+      "character_expressions": {
+        "Maya": "scared"
+      },
+      "character_actions": {
+        "Maya": "run"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "establishing_wide",
+      "camera_movement": "orbit_right",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "whoosh_transition"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.332,
+      "start_time_sec": 32.92,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 23,
+      "line_number": 15,
+      "beat": "LOOPHOLE",
+      "narration_text": "Suddenly, Alex",
+      "visual_description": "Dramatic closeup as Alex freezes mid-street holding his breath with wide confused eyes.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "confused"
+      },
+      "character_actions": {
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "closeup_face",
+      "camera_movement": "crash_zoom",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "heartbeat"
+      ],
+      "music_mood": "suspense",
+      "duration_sec": 1.163,
+      "start_time_sec": 34.25,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_whisper"
+      }
+    },
+    {
+      "shot_number": 24,
+      "line_number": 15,
+      "beat": "LOOPHOLE",
+      "narration_text": "feels something strange.",
+      "visual_description": "Dramatic closeup as Alex freezes mid-street holding his breath with wide confused eyes. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "confused"
+      },
+      "character_actions": {
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "dolly_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "suspense",
+      "duration_sec": 1.163,
+      "start_time_sec": 35.41,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_whisper"
+      }
+    },
+    {
+      "shot_number": 25,
+      "line_number": 16,
+      "beat": "LOOPHOLE",
+      "narration_text": "He looks at the camera and whispers\u2026",
+      "visual_description": "Tight deadpan snorricam stare straight into the camera as Alex whispers his confession.",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Alex": "talk"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "closeup_face",
+      "camera_movement": "crash_zoom",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "comedy_pop"
+      ],
+      "music_mood": "music_cut",
+      "duration_sec": 1.619,
+      "start_time_sec": 36.57,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_whisper"
+      }
+    },
+    {
+      "shot_number": 26,
+      "line_number": 16,
+      "beat": "LOOPHOLE",
+      "narration_text": "Guys\u2026 I think I need to fart.",
+      "visual_description": "Tight deadpan snorricam stare straight into the camera as Alex whispers his confession. (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "scared"
+      },
+      "character_actions": {
+        "Alex": "talk"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "low_angle_dramatic",
+      "camera_movement": "dolly_in",
+      "lighting": "dark_secret",
+      "sound_effects": [],
+      "music_mood": "music_cut",
+      "duration_sec": 1.619,
+      "start_time_sec": 38.19,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front"
+      ],
+      "body_states": {
+        "Alex": "gyatt_whisper"
+      }
+    },
+    {
+      "shot_number": 27,
+      "line_number": 17,
+      "beat": "SAVE",
+      "narration_text": "Before anyone",
+      "visual_description": "Massive green-gold shockwave ring blasts outward behind Alex with violent camera shake!",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "over_shoulder",
+      "camera_movement": "drone_orbit",
+      "lighting": "tense_dusk",
+      "sound_effects": [
+        "fart_brrrt"
+      ],
+      "music_mood": "tense",
+      "duration_sec": 1.175,
+      "start_time_sec": 39.81,
+      "sub_shot_index": 1,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front",
+        "screen_shake"
+      ],
+      "body_states": {
+        "Alex": "gyatt_boom"
+      }
+    },
+    {
+      "shot_number": 28,
+      "line_number": 17,
+      "beat": "SAVE",
+      "narration_text": "can react\u2026 BRRRRRRRRRRRRRRRRRT!",
+      "visual_description": "Massive green-gold shockwave ring blasts outward behind Alex with violent camera shake! (Focus on action & reaction)",
+      "characters": [
+        "Alex"
+      ],
+      "character_expressions": {
+        "Alex": "surprised"
+      },
+      "character_actions": {
+        "Alex": "react_shock"
+      },
+      "environment": "residential_street",
+      "props": [],
+      "camera_angle": "closeup_face",
+      "camera_movement": "dolly_in",
+      "lighting": "tense_dusk",
+      "sound_effects": [],
+      "music_mood": "tense",
+      "duration_sec": 1.175,
+      "start_time_sec": 40.99,
+      "sub_shot_index": 2,
+      "sub_shot_total": 2,
+      "env_actions": [
+        "hero_clear_front",
+        "screen_shake"
+      ],
+      "body_states": {
+        "Alex": "gyatt_boom"
+      }
+    },
+    {
+      "shot_number": 29,
+      "line_number": 18,
+      "beat": "SAVE",
+      "narration_text": "The fart creates a shockwave so powerful that the entire Earth EXPLODES.",
+      "visual_description": "Orbital shot in dark space as the Earth shakes and explodes into fiery debris!",
+      "characters": [],
+      "character_expressions": {},
+      "character_actions": {},
+      "environment": "secret_room",
+      "props": [
+        "earth_planet_boom"
+      ],
+      "camera_angle": "medium_action",
+      "camera_movement": "crash_zoom",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "earth_explode"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 4.023,
+      "start_time_sec": 42.16,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [
+        "screen_shake"
+      ],
+      "body_states": {}
+    },
+    {
+      "shot_number": 30,
+      "line_number": 19,
+      "beat": "SAVE",
+      "narration_text": "And that's how humanity ended\u2026 because Alex couldn't hold it in. THE END.",
+      "visual_description": "Pure black closing card reading THE END with blocky white skull.",
+      "characters": [],
+      "character_expressions": {},
+      "character_actions": {},
+      "environment": "secret_room",
+      "props": [
+        "the_end_skull_card"
+      ],
+      "camera_angle": "closeup_face",
+      "camera_movement": "slow_push_in",
+      "lighting": "dark_secret",
+      "sound_effects": [
+        "outro_chime"
+      ],
+      "music_mood": "dark_mystery",
+      "duration_sec": 3.997,
+      "start_time_sec": 46.19,
+      "sub_shot_index": 1,
+      "sub_shot_total": 1,
+      "env_actions": [],
+      "body_states": {}
+    }
+  ]
+}

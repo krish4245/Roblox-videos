@@ -1,26 +1,28 @@
-# Roblox Story Studio — Agent Guidelines
+# Unified AI Video Studio — Agent Operating Rules (Shorts + Long-Form)
 
-This repository implements an autonomous AI-powered Roblox-style 3D animated storytelling studio targeting vertical 9:16 (1080×1920 @ 30 FPS) 2–3 minute town-rule videos.
+This repository contains complete automated Blender 5.3 Eevee + FFmpeg + Remotion + TTS production pipelines for **both** viral vertical Shorts (`9:16`) and cinematic widescreen YouTube Long-Form videos (`16:9`).
 
-## Core Rules for AI Agents
+Discoverable skills for Antigravity and compatible agents live in `.agents/skills/`.
 
-1. **Three Primary Workflows**
-   - `/setup-kit`: Inspect hardware/dependencies, configure `.venv`, generate sample characters & test environment, run Blender Eevee + camera + animation + voice + FFmpeg tests, and report verified pass/fail results.
-   - `/find-town-rule`: Generate 10 original 7-beat town-rule story ideas, score each on 7 dimensions (1–10), rank the top 3, recommend the #1 choice, and **WAIT for explicit user selection**. Never start producing a video before story approval.
-   - `/make-town-video`: Convert the approved story into script → characters/assets → 60–90 shots + storyboard → voice + audio mix → **480×854 preview**. **WAIT for explicit user preview approval** before rendering the 1080×1920 final video.
+---
 
-2. **Hardware & Reliability Guardrails (RTX 3050 4 GB VRAM + 16 GB RAM)**
-   - Always use Blender `BLENDER_EEVEE` (with `--factory-startup`) for rendering.
-   - Keep procedural/generated textures `<= 1024 px` and geometry lightweight.
-   - Always render scene-by-scene / shot-by-shot with resumable checkpoints in `output/renders/<story_id>/`.
-   - Check disk space before rendering; preserve completed shots if a render is interrupted.
+## 1. Choose the Right Studio for the User's Request
 
-3. **Creative Integrity**
-   - Every story must contain all 7 beats: `RULE`, `NORMAL_LIFE`, `PERSONAL_STAKES`, `PRICE`, `DARK_SECRET`, `LOOPHOLE`, `SAVE`.
-   - The protagonist must win through intelligence and the exact wording of the town law — never superpowers.
-   - Characters must be persistent and reusable across shots and stories (`assets/characters/`).
-   - Never leave unexplained placeholders in final renders; auto-generate missing props/environments via Blender Python.
+| Video Format | Workspace | Aspect / Target | Core Skills |
+|---|---|---|---|
+| **Roblox Story Shorts** ("In this town...", 7-beat law/twist) | `Roblox-Story-Studio/` | `9:16` (`1080×1920`, 30 FPS, 60–180s) | `setup-kit`, `find-town-rule`, `make-town-video`, `living-town-animation`, `roblox-in-this-town`, `cinema-camera-fx` |
+| **Long-Form Explainers & Short Movies** (4+ min YouTube) | `Longform-YT-Studio/` | `16:9` (`1920×1080`, 30/60 FPS, 240–600s+) | `longform-yt-architect`, `framer-motion-explainer`, `cinema-edit-longform` |
+| **3D Animated Dance Battles** (Rokoko FBX + Arena + Commentary) | `MYSTERY_MINDED_DANCE_BATTLE/` | `16:9` (`1920×1080`, 30 FPS, ~180s reusable template) | `cinema-camera-fx`, `cinema-edit-longform` |
 
-4. **Security & Verification**
-   - Never hardcode API keys (use environment variables / `.env` excluded from VCS).
-   - Never mark setup, preview, or QC as passed unless automated checks actually executed and passed.
+**Hard Separation Rule:** Never mix `9:16` Shorts render settings or asset folders into `Longform-YT-Studio/` (`16:9`) or vice versa. Always keep each studio isolated inside its own folder.
+
+---
+
+## 2. Mandatory Approval Gates & Verification
+
+1. **Pre-Production Approval:**
+   - **Shorts:** Follow `Roblox-Story-Studio/AGENTS.md` — pitch/rank town-rule concepts and get explicit approval before building shots; always render `480×854` preview before `1080×1920` final.
+   - **Long-Form:** Follow `Longform-YT-Studio/AGENTS.md` — validate 4+ min multi-chapter script and render `1280×720` preview + QC contact sheet before `1920×1080` final.
+   - **Dance Battles:** Build canonical rigs & cleaned dance loops first (`7s`–`10s` dance PoC clips), get user approval on choreography fidelity, then assemble the full arena/lighting/audio pass.
+2. **Quality Control:** Inspect rendered contact sheets/frames visually, run `ffprobe` stream checks, and verify `-14 LUFS` EBU R128 loudness normalization before declaring any export done.
+3. **Secrets & Media Hygiene:** Never hardcode or commit `.env` API keys, `.venv/`, `node_modules/`, frame sequences (`frames_*/`), or multi-hundred-MB render files. Keep `.env` strictly local using `Roblox-Story-Studio/.env.example`.

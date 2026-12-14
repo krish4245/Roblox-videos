@@ -1,0 +1,32 @@
+{
+  "story_id": "fourth_floor_library",
+  "environments": [
+    "library_plaza",
+    "library_staircase",
+    "library_foyer",
+    "library_fourth_floor",
+    "police_street"
+  ],
+  "props": [
+    "rule_sign",
+    "library_clock_217",
+    "step_counter_sign",
+    "thought_32",
+    "flashlight",
+    "fourth_floor_door",
+    "exit_door_locked",
+    "police_cruiser"
+  ],
+  "characters": [
+    "Alex",
+    "Leo",
+    "Maya",
+    "Shadow",
+    "Noah",
+    "Chloe",
+    "Ethan",
+    "Guard"
+  ],
+  "newly_generated_assets": [],
+  "missing_assets": []
+}

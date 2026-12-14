@@ -1,0 +1,24 @@
+{
+  "name": "remotion-beat-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion starter where every animation is driven by word-level timestamps and a reviewed beat sheet (scenes.json).",
+  "scripts": {
+    "validate": "node scripts/validate-scenes.mjs",
+    "dev": "node scripts/validate-scenes.mjs && remotion studio src/index.ts",
+    "preview": "node scripts/validate-scenes.mjs && remotion render src/index.ts Video out/preview.mp4 --scale=0.5 --crf=30",
+    "render": "node scripts/validate-scenes.mjs --strict && remotion render src/index.ts Video out/video.mp4",
+    "still": "remotion still src/index.ts Video out/frame.png --frame=45",
+    "transcribe": "python3 scripts/transcribe.py"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "typescript": "^5.5.0"
+  }
+}

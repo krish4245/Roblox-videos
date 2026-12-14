@@ -1,0 +1,66 @@
+{
+  "story_id": "invisible_power_p1",
+  "approved": true,
+  "idea": {
+    "idea_id": "invisible_power_p1",
+    "story_title": "In This Town, I Have The Power To Become Invisible (Part 1)",
+    "town_name": "Powerton",
+    "strange_rule": "Everyone in town has a superpower\u2014and I have the power to become invisible.",
+    "rule_exact_wording": "Every citizen develops one superpower, and mine turns me completely invisible.",
+    "rule_explanation": "At first invisibility seemed useless, until sneaking into the kitchen, cutting queues, copying exams, and stealing pizza made life awesome.",
+    "consequences": "Someone else is using invisibility to rob banks\u2014and somehow knows when I am standing right in the room.",
+    "protagonist": "Alex, a mischievous teen who turns shimmering invisible",
+    "affected_person": "Friend, Alex's startled best friend in town",
+    "antagonist": "Suspect, an unseen invisible bank robber watching Alex's window",
+    "emotional_conflict": "Breaking news blames THE INVISIBLE MAN for three bank robberies while Alex sits innocent at home.",
+    "hidden_secret": "Someone else in town can either see invisible people or shares the exact same invisibility power.",
+    "clever_loophole": "HORROR_TWIST: While Alex is invisible in his bedroom, someone knocks on his window and writes: I KNOW YOU CAN SEE ME.",
+    "ending": "Written on the bedroom glass: I KNOW YOU CAN SEE ME. Cut to black: TO BE CONTINUED...",
+    "opening_narration_hook": "In this town, everyone has a superpower. Wait\u2026 not everyone. I have the power to become INVISIBLE!",
+    "loophole_keywords": [
+      "invisible",
+      "superpower",
+      "banks",
+      "window",
+      "see"
+    ],
+    "environments": [
+      "residential_street",
+      "kitchen",
+      "school",
+      "shop",
+      "house",
+      "news_studio",
+      "bank_cctv",
+      "secret_room"
+    ],
+    "props": [
+      "rule_sign",
+      "idea_spark",
+      "fridge_raid",
+      "floating_snack",
+      "cafe_scare",
+      "floating_exam",
+      "floating_pizza",
+      "sofa_couch",
+      "news_tv_breaking",
+      "news_tv",
+      "floating_money_bag",
+      "window_message",
+      "black_tbc_card"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 9,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 69,
+      "average_score": 9.86
+    },
+    "rank": 1,
+    "recommended": true
+  }
+}

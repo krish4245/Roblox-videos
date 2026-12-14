@@ -1,0 +1,58 @@
+{
+  "story_id": "fourth_floor_library",
+  "approved": true,
+  "idea": {
+    "idea_id": "fourth_floor_library",
+    "story_title": "In This Town, The Library Has A Secret Fourth Floor",
+    "town_name": "Hollowbrook",
+    "strange_rule": "The town library has only three floors\u2014unless you visit between 2 AM and 3 AM, when a secret fourth floor appears.",
+    "rule_exact_wording": "Count every step. If 32 steps, leave. Otherwise someone follows you.",
+    "rule_explanation": "Between 2 AM and 3 AM a hidden staircase appears leading up to a forbidden fourth floor where you must count every step.",
+    "consequences": "If you count anything other than 32 steps, an entity begins following you in the dark.",
+    "protagonist": "Alex, who sneaks into the library at 2:17 AM with five friends",
+    "affected_person": "Leo, Maya, Noah, Chloe, and Ethan (Alex's five friends)",
+    "antagonist": "Shadow, the tall glowing-eyed entity counting footsteps inside the fourth floor",
+    "emotional_conflict": "They stop counting at 31 and step onto the fourth floor; the lights cut out and everyone vanishes one by one.",
+    "hidden_secret": "At dawn only one friend returns to talk to the police\u2014because Alex never escaped the dark library.",
+    "clever_loophole": "HORROR_TWIST: Only one friend returned to the police the next morning\u2014Alex was still trapped inside the dark fourth floor as something counted his footsteps.",
+    "ending": "Cut from the morning police scene straight back into the pitch-black library where something looms behind Alex counting his footsteps.",
+    "opening_narration_hook": "In this town, there's a rumour about the library.",
+    "loophole_keywords": [
+      "fourth floor",
+      "32 steps",
+      "library",
+      "counting",
+      "footsteps"
+    ],
+    "environments": [
+      "library_plaza",
+      "library_foyer",
+      "library_staircase",
+      "library_fourth_floor",
+      "police_street"
+    ],
+    "props": [
+      "rule_sign",
+      "library_clock_217",
+      "step_counter_sign",
+      "flashlight",
+      "thought_32",
+      "fourth_floor_door",
+      "exit_door_locked",
+      "police_cruiser"
+    ],
+    "scores": {
+      "hook_strength": 10,
+      "originality": 10,
+      "curiosity": 10,
+      "emotional_impact": 10,
+      "loophole_creativity": 10,
+      "visual_potential": 10,
+      "ending_satisfaction": 10,
+      "total_score": 70,
+      "average_score": 10.0
+    },
+    "rank": 1,
+    "recommended": true
+  }
+}

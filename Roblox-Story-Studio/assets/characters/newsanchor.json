@@ -1,0 +1,60 @@
+{
+  "character_id": "newsanchor",
+  "name": "NewsAnchor",
+  "role": "citizen",
+  "age_appearance": "adult",
+  "proportions": {
+    "height_scale": 1.06,
+    "torso_width": 1.06,
+    "limb_thickness": 1.0,
+    "head_scale": 1.0
+  },
+  "skin_tone": [
+    0.92,
+    0.74,
+    0.58
+  ],
+  "eye_color": [
+    0.22,
+    0.45,
+    0.22
+  ],
+  "eye_scale": 1.05,
+  "freckles": false,
+  "hair": {
+    "style": "slick",
+    "color": [
+      0.12,
+      0.12,
+      0.16
+    ]
+  },
+  "clothing": {
+    "shirt_color": [
+      0.14,
+      0.18,
+      0.34
+    ],
+    "shirt_pattern": "suit",
+    "accent_color": [
+      0.92,
+      0.14,
+      0.2
+    ],
+    "pants_color": [
+      0.1,
+      0.12,
+      0.2
+    ],
+    "shoes_color": [
+      0.12,
+      0.12,
+      0.14
+    ]
+  },
+  "accessories": [],
+  "default_expression": "smiling",
+  "voice_profile": "energetic_story",
+  "blend_asset_path": null,
+  "face_sheet_path": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\Roblox-Story-Studio\\assets\\textures\\faces\\newsanchor_faces.png"
+}

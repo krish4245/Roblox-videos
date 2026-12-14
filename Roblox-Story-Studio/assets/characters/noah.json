@@ -1,0 +1,62 @@
+{
+  "character_id": "noah",
+  "name": "Noah",
+  "role": "protagonist",
+  "age_appearance": "teen",
+  "proportions": {
+    "height_scale": 0.96,
+    "torso_width": 0.98,
+    "limb_thickness": 0.96,
+    "head_scale": 1.04
+  },
+  "skin_tone": [
+    0.95,
+    0.78,
+    0.62
+  ],
+  "eye_color": [
+    0.22,
+    0.45,
+    0.22
+  ],
+  "eye_scale": 1.18,
+  "freckles": true,
+  "hair": {
+    "style": "curly",
+    "color": [
+      0.14,
+      0.09,
+      0.05
+    ]
+  },
+  "clothing": {
+    "shirt_color": [
+      0.18,
+      0.78,
+      0.44
+    ],
+    "shirt_pattern": "hoodie",
+    "accent_color": [
+      0.98,
+      0.96,
+      0.9
+    ],
+    "pants_color": [
+      0.14,
+      0.18,
+      0.28
+    ],
+    "shoes_color": [
+      0.12,
+      0.12,
+      0.14
+    ]
+  },
+  "accessories": [
+    "backpack"
+  ],
+  "default_expression": "smiling",
+  "voice_profile": "energetic_story",
+  "blend_asset_path": null,
+  "face_sheet_path": "C:\\Users\\krish\\OneDrive\\Desktop\\roblox video\\Roblox-Story-Studio\\assets\\textures\\faces\\noah_faces.png"
+}
